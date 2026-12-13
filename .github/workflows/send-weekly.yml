@@ -1,0 +1,49 @@
+name: 每周群发 AI 要闻周报
+
+# 每周六北京时间 09:00（UTC 01:00）生成并群发周报。
+# 周报脚本默认干跑：只有配置了 WECHAT_* Secrets 且环境变量 SEND=1 时才真发；
+# credentials 一律走 Secrets，不进仓库；脚本内置每月 4 次额度控制。
+on:
+  schedule:
+    - cron: '0 1 * * 6'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 配置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 生成周报并按需群发
+        env:
+          # 未配置 Secrets 时 SEND 为空 → 脚本只生成预览、跳过群发，不报错
+          SEND: ${{ secrets.WECHAT_APPID != '' && secrets.WECHAT_APPSECRET != '' && secrets.WECHAT_THUMB_MEDIA_ID != '' && '1' || '0' }}
+          WECHAT_APPID: ${{ secrets.WECHAT_APPID }}
+          WECHAT_APPSECRET: ${{ secrets.WECHAT_APPSECRET }}
+          WECHAT_THUMB_MEDIA_ID: ${{ secrets.WECHAT_THUMB_MEDIA_ID }}
+          WECHAT_TAG_ID: ${{ secrets.WECHAT_TAG_ID }}
+        run: node scripts/send_weekly.js
+
+      - name: 提交预览与额度记录
+        run: |
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          # 两个文件不一定同时存在（未真发时无 wechat-send-log.json），必须分别判断，
+          # 否则 git add 会因一个 pathspec 不匹配而拒绝添加全部，导致步骤失败
+          if [ -f weekly-preview.html ]; then git add weekly-preview.html; fi
+          if [ -f wechat-send-log.json ]; then git add wechat-send-log.json; fi
+          if git diff --cached --quiet; then
+            echo "预览与额度记录无变化，跳过提交"
+          else
+            git commit -m "chore: 生成 AI 要闻周报预览 $(date -u +%Y-%m-%d)"
+            git push
+          fi
