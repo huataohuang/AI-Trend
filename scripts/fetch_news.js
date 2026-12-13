@@ -81,15 +81,29 @@ const AI_GATE = [
 // 中文源里"模型/智能体/数据"等词太泛，不作为闸门，只在已命中 AI_GATE 后参与分类评分
 
 function stripTags(s) {
-  return String(s || '')
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/<[^>]*>/g, ' ')
-    .replace(/&nbsp;|&#160;/g, ' ')
-    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
-    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
-    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-    .replace(/&quot;/g, '"').replace(/&apos;/g, "'")
-    .replace(/\s+/g, ' ').trim();
+  let out = String(s || '');
+  // 多轮"解码实体 → 剥标签"：RSS 里的 HTML 常被实体转义（&lt;div&gt;）甚至双重转义，
+  // 必须先解码再剥标签，否则解码出来的 <div> 会漏到前端变成可见源码。
+  for (let i = 0; i < 3; i++) {
+    const before = out;
+    out = out.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+      .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+      .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16)))
+      .replace(/&nbsp;|&#160;/gi, ' ')
+      .replace(/&lt;/gi, '<').replace(/&gt;/gi, '>')
+      .replace(/&quot;/gi, '"').replace(/&apos;/gi, "'")
+      .replace(/&amp;/gi, '&')
+      .replace(/<[^>]*>/g, ' ');
+    if (out === before) break;
+  }
+  return out.replace(/\s+/g, ' ').trim();
+}
+// 剥完标签后只剩"点击查看原文"这类无信息量文案的，直接弃用摘要
+function cleanSummary(s) {
+  let t = stripTags(s).replace(/^[\s>]+|[\s>]+$/g, '').trim();
+  // 截断可能切在标签中间（如 <p style="cent），形成无闭合 > 的半截标签，剥不掉；直接丢弃
+  t = t.replace(/\s*<[^>]*$/, '').trim();
+  return /^(点击查看原文|阅读全文|阅读原文|查看全文|原文链接|more|read more)$/i.test(t) ? '' : t;
 }
 function pick(str, names) {
   for (const n of names) {
@@ -111,8 +125,9 @@ function parseFeed(xml) {
     let link = atom ? pickAttr(b, 'link', 'href') : pick(b, ['link', 'guid']);
     if (!link && atom) link = pick(b, ['link']);
     const date = pick(b, ['published', 'updated', 'pubDate', 'dc:date']) || new Date().toISOString();
-    const summary = pick(b, ['description', 'summary', 'content:encoded', 'content']);
-    return { title, link, date, summary: summary.slice(0, 240) };
+    const summary = cleanSummary(pick(b, ['description', 'summary', 'content:encoded', 'content']));
+    // 先完整清洗再截断；cleanSummary 已处理半截标签，这里再兜底去掉尾部 <...
+    return { title, link, date, summary: summary.slice(0, 240).replace(/\s*<[^>]*$/, '').trim() };
   }).filter(x => x.title && x.link);
 }
 function classify(title, summary) {
@@ -225,7 +240,8 @@ async function fetchWithRetry(src) {
     const k = normUrl(o.url);
     if (seen.has(k)) return;
     if (pool.some(x => jaccard(x.title, o.title) >= cfg.dedupThreshold)) return;
-    seen.add(k); pool.push({ ...o, _u: k });
+    // 旧条目可能来自修复前的版本（摘要含漏网 HTML），合并时重新清洗一遍
+    seen.add(k); pool.push({ ...o, summary: cleanSummary(o.summary), _u: k });
   });
 
   // 合并同源多源报道的来源标记 + 补齐区域（旧数据可能没有 region 字段）

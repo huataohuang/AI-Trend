@@ -11,6 +11,12 @@ on:
 permissions:
   contents: write
 
+# 与抓取 workflow 共用同一个并发组：两者都写 main，必须排队，
+# 否则并发 push 会因基点过期被拒（表现为提交步骤红叉）。
+concurrency:
+  group: ai-news-write
+  cancel-in-progress: false
+
 jobs:
   send:
     runs-on: ubuntu-latest
@@ -45,5 +51,7 @@ jobs:
             echo "预览与额度记录无变化，跳过提交"
           else
             git commit -m "chore: 生成 AI 要闻周报预览 $(date -u +%Y-%m-%d)"
+            # 保险：push 前先变基本地新提交，避免并发时因基点过期被拒
+            git pull --rebase origin main
             git push
           fi
