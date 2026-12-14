@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T09:39:28.721Z",
+  "updated": "2026-12-14T00:07:19.488Z",
   "windowHours": 3,
   "sources": [
     {
@@ -139,24 +139,23 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 34,
-      "agent": 12,
-      "industry": 14
+      "model": 30,
+      "agent": 10,
+      "industry": 20
     },
     "bySource": {
-      "InfoQ中国": 5,
-      "IT之家": 5,
-      "钛媒体": 4,
-      "掘金": 3,
-      "雷峰网": 3,
-      "人人都是产品经理": 5,
+      "IT之家": 7,
+      "InfoQ中国": 3,
+      "人人都是产品经理": 9,
+      "钛媒体": 2,
+      "量子位": 3,
+      "掘金": 1,
+      "雷峰网": 2,
       "开源中国": 2,
       "奇客Solidot": 1,
-      "少数派": 1,
-      "量子位": 1,
+      "TechCrunch AI": 5,
       "The Verge AI": 7,
-      "TechCrunch AI": 4,
-      "OpenAI": 9,
+      "OpenAI": 8,
       "Ars Technica AI": 3,
       "Google AI Blog": 4,
       "WIRED AI": 3
@@ -167,6 +166,101 @@
     }
   },
   "items": [
+    {
+      "id": "n-7425b78bc8",
+      "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
+      "url": "https://www.ithome.com/1/041/281.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-13T23:35:38.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 14 日消息，古尔曼在最新一期彭博社“Power On”通讯中表示，苹果已在 当地时间 12 月 10 日发布的 HomeView 27.3 系统版本 中加入第三方 AI 应用支持，不过此次更新的实现方式有些特殊。 虽然苹果已宣布为 HomeView 带来第三方 AI 应用支持， 但这些应用并不会直接在 HomeView 上原生运行，而是通过网络以 CarPlay 界面形式提供服务 。 古尔曼还透露，苹果未来计划允许用户更换 HomeView 默认使用的核",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/281.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-5faa6287b5",
+      "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
+      "url": "https://www.ithome.com/1/041/280.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-13T23:33:20.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 14 日消息，人工智能（AI）或许正让伪造科学数据变得前所未有地容易，但它同样也可能成为学术界打击科研不端行为的最有力武器。 IT之家注意到，科研诚信初创公司 Blacklight 当地时间 12 月 10 日公布了一项大规模调查的结果，该调查发现有 500 篇科学论文的实验数据看似真实，实际上可以通过计算机生成的随机数复刻。其中部分论文还发表在了包括《自然》（Nature）在内的全球顶级科学期刊上。 Blacklight 旨在揭露已发表科学研究中传统同行",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/280.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-d192676e56",
+      "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
+      "url": "https://www.ithome.com/1/041/278.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-13T23:26:16.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 14 日消息，微软公司总裁布拉德 · 史密斯（Brad Smith）呼吁即将上任的美国民主党主导的国会加快人工智能监管的步伐。他表示，需要建立法律护栏，让美国民众相信人工智能可以成为一股向善的力量。 史密斯在接受福克斯新闻（Fox News）《周日简报》节目采访时表示：“我们确实正面临一场‘完美风暴’。”他指出，网络攻击事件激增，导致“正常的、优秀的机构已经无力跟上所有必需的补丁更新和网络安全措施”。 上周，史密斯发表了一篇全面的博文，加入了日益壮大的呼吁",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/278.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-c5c920e034",
+      "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...",
+      "url": "https://www.ithome.com/1/041/277.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-13T23:25:24.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有： 1. DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作 12 月 12 日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。IT之家注意到，除了 DeepSeek 外，其他大模型厂商也在围绕算子、推理、训练适配及超节点等层面与昇腾开展合作。>> 查",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/277.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-e744f32864",
+      "title": "Anthropic 调查：用户担忧丧失独立思考能力",
+      "url": "https://www.ithome.com/1/041/275.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-13T23:19:33.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 14 日消息，许多 AI 用户已经发现，自己在日常生活中对这项技术产生了过度依赖。 在 Anthropic 针对 180 个国家共 490,074 名 Claude 用户展开的调查（当地时间 12 月 10 日发布）中，有 215,038 名参与者在没有被直接问及的情况下，主动提出了 AI 依赖问题。IT之家注意到，在这部分人群中，62% 的人表示已经观察到了过度依赖的迹象：其中 30% 仅在自身看到了这种现象，22% 仅在他人身上看到了这种现象，还有 1",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/275.htm"
+        }
+      ],
+      "score": 2
+    },
     {
       "id": "n-360d18dced",
       "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
@@ -244,6 +338,44 @@
       "score": 2
     },
     {
+      "id": "n-378f9cd98a",
+      "title": "视频模型神仙打架，谁是2026年度之王！",
+      "url": "https://www.woshipm.com/ai/6509692.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T08:21:07.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Sand AI 的 MAGI-2、阿里的 HappyWan、可灵 4.5 preview 和 GPT-6.3 Astra 在年底撞到一起。作者用同一套提示词做压力测试，从人物微表情、镜头调度一路比到鱼卵细节，给出年度排序。 年底了，AI视频模型开启了神仙打架。 前脚Sand AI发布MAGI-2，后脚阿里拿出了可以45秒直出的HappyWan，可灵的4.5 preview也开始了悄悄内测，连GPT 6.3-Astra也瞄准了代码生视频这一细分领域…… 视频生成领域的竞争，已经",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6509692.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-8b7454eb7c",
+      "title": "万字拆解办公Agent：商汤小浣熊",
+      "url": "https://www.woshipm.com/ai/6507950.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T07:54:29.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "办公Agent赛道已从聊天框比拼转向硬核交付能力。商汤小浣熊凭借四年产品演进，以代码切入、数据分析站稳脚跟，再攻克可编辑PPT与桌面智能体，最终实现全端协同与行业落地。本文从产品经理视角，深度拆解其用户分层、交互设计、工程策略与商业路径，揭示AI办公产品的真实竞争逻辑。 到了2026年底，国内办公Agent已经没人再拿聊天框和提示词当卖点了。前两年大家还热衷于比谁的对话更流畅、谁写周报更有文采，但真把这些工具搬进公司里，老板和业务部门很快就发现一个扎心的现实： 光会聊天解决不",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6507950.html"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-1969a6d68d",
       "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
       "url": "https://www.tmtpost.com/8238444.html",
@@ -261,6 +393,44 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-bd122c2f68",
+      "title": "什么是产业链？以 AI 产业为例",
+      "url": "https://www.woshipm.com/it/6509733.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T07:27:46.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "产业链不是一张公司名单，而是一套价值流转的协作网络。本文以咖啡和AI产业为例，拆解上游、中游、下游的相对位置，并展示产品经理如何沿产业链定位依赖与瓶颈，把“AI不好用”背后的真实问题看得更清楚。 “产业链”这个词经常出现。 看新闻会看到，某个行业的上游供应紧张；做产品规划会讨论，自己处在产业链的哪个环节；分析商业模式时，又会问，谁掌握了产业链上的核心资源。 但如果把产业链理解成“相关行业和公司排成的一长串”，其实还没有真正看懂它。 产业链背后讲的是：一项产品或服务怎样从最初的",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/it/6509733.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-fd5e01d89a",
+      "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516849.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2026-12-13T06:52:53.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "大模型竞争的主战场上，算力供给的底层逻辑正在发生偏移。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516849.html"
+        }
+      ],
+      "score": 3
     },
     {
       "id": "n-54a5def93a",
@@ -282,6 +452,63 @@
       "score": 1
     },
     {
+      "id": "n-0da1a0cebe",
+      "title": "实测GPT-6.3 Astra，就靠一句提示词，我的开源工具终于有审美了",
+      "url": "https://www.woshipm.com/ai/6509704.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T06:33:14.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "林月半子把开源的公众号成稿台丢给 GPT-6.3 Astra 翻新，只发了一句「用你最苛刻的眼光重做这个布局」，两小时推了 10 个 commit。官网从 AI 模板味变成青绿山水配宣纸底，落印动画也顺手做了。 今天 GPT-6.3 Astra 更新了。 用完这一上午我就一个感受，确实厉害，又快又好又省，最难得的是真有审美了。 早上睁眼刷 X，首页直接被这个新版本刷屏了，连卡兹克都甩了篇十几万阅读的实测出来，标题上来就是眩晕瘫坐。 扫了一圈，大家都在夸这次审美、复杂任务和原生",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6509704.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-90747ddc94",
+      "title": "豆包工作截胡，WorkBuddy后院起火",
+      "url": "https://www.woshipm.com/ai/6509668.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T06:32:47.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "豆包工作给老师送半年会员，首日申请超过 200 万；全国教师才一千多万，五分之一的老师都去领了。WorkBuddy 教育公益版上线一个月，完成认证的教师是 66 万。申领与认证口径不同，抢人的速度差得有点多。 我才写过一篇文章。 是关于豆包工作突袭教师群体，杀入 WorkBuddy 腹地抢用户事。 豆包工作上线「教师版」，死磕WorkBuddy 结果没多久，豆包工作发了一个推文： 豆包工作给老师送半年会员发布后，首日申请超过 200 万。 这什么概念。 全国小初高大，才 10",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6509668.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-c9c23d9103",
+      "title": "OpenAI证明π与e代数独立，只用21页",
+      "url": "https://www.qbitai.com/2026/12/516837.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2026-12-13T06:30:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "人类数学史上悬置百年的“世纪之问”，刚刚被OpenAI内部模型一锤定音。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516837.html"
+        }
+      ],
+      "score": 3
+    },
+    {
       "id": "n-9e06ac9fc3",
       "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
       "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
@@ -301,6 +528,44 @@
       "score": 3
     },
     {
+      "id": "n-54e9d032d0",
+      "title": "a16z 问了一个扎心问题：AI 公司收进来的钱，到底算谁的",
+      "url": "https://www.woshipm.com/chuangye/6509678.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T05:21:57.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "两家 AI 公司收进同样 1 亿美元现金，一家财报写营收 1 亿，另一家只写 1000 万，还都觉得自己没算错。a16z 的投后财务合伙人把这归为总额法与净额法之争，一道会计口径能把营收拉开十倍。 两家 AI 公司干着差不多的生意，客户付进来的现金一模一样，都是 1 亿美金，最后摆在投资人面前的财报，一家写着年营收 1 亿美金，另一家却只写着 1000 万美金。更离谱的是，这两家公司坐在一起对账，还都觉得自己算得没错。 这不是段子，而是过去四年里硅谷创投圈被问得最多的一道题。",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/chuangye/6509678.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-c58311b1fd",
+      "title": "阿里正在摘下“豆包手机”们的大结果？",
+      "url": "https://www.woshipm.com/ai/6509686.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T05:10:04.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "OPPO 与阿里签下深度 AI 战略合作，加上荣耀和苹果，阿里已经牵到三家头部手机厂商。作者认为这套打法接近华为「不造车」，只给模型和云、把终端留给厂商，代价是让出用户入口的控制权。 最近，OPPO和阿里宣布达成了深度AI战略合作。 此次深化合作后，双方将进一步探索在个人智能体、生态及企业应用等领域合作…… 为此，OPPO高级副总裁、首席产品官刘作虎和阿里集团董事兼首席执行官吴泳铭，共同出席了签约仪式，整体规格可见一斑。 不过对市场来说，这次合作却算不上稀奇。 毕竟，双方在大",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6509686.html"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-f28fc52323",
       "title": "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
       "url": "https://www.woshipm.com/pd/6509600.html",
@@ -318,6 +583,44 @@
         }
       ],
       "score": 1
+    },
+    {
+      "id": "n-3b17f9c249",
+      "title": "当 AI 把写代码的成本打到零（上篇）：为什么 AI 写脚本是天才，做系统却像”帕金森患者”？",
+      "url": "https://www.woshipm.com/ai/6509726.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-13T04:14:30.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "当AI写代码的成本趋近于零，为何复杂工程系统反而陷入失控泥潭？本文复盘万行级AI辅助开发实战，揭示局部最优、代码精神分裂、静默吞异常等五大死局，并指出破局关键不在提示词，而在角色切换与治理框架的重构。 引子：0 到 1 的多巴胺陷阱 这两年，无数工程师、产品经理和业务专家都在经历同一个奇妙的瞬间：把一个困扰自己很久的痛点需求丢给大模型，几个小时后，屏幕上居然真的跑出了一个能点、能算、能出结果的 Demo。 最初的蜜月期，爽感是极其强烈的。 需求很简单，就是一个几百行代码的单文",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6509726.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-a6b3a57d59",
+      "title": "GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2",
+      "url": "https://www.qbitai.com/2026/12/516739.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2026-12-13T03:52:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "奥特曼：OpenAI彻底回来了",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/516739.html"
+        }
+      ],
+      "score": 3
     },
     {
       "id": "n-cb4a1412d2",
@@ -434,308 +737,23 @@
       "score": 1
     },
     {
-      "id": "n-75c5740fec",
-      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-12T12:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
+      "id": "n-dd3fdcd2bf",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-13T19:33:17.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
       "sources": [
         {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f9db6fc12d",
-      "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
-      "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-12T10:25:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
         }
       ],
       "score": 3
-    },
-    {
-      "id": "n-32d0dfded5",
-      "title": "说下 GPT-6.3-Astra 到底怎么样？",
-      "url": "https://juejin.cn/post/7718046720219463730",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-12T10:11:53.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "昨晚 OpenAI 发布 GPT-6.3-Astra，本文从视觉审美、3D 与视频、编程、写作与语义理解、额度速度及 AOG 选型六个维度给出实测速评：整体很强且补齐短板，但不建议盲目全迁。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718046720219463730"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-3744c050b0",
-      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-12T10:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f4be175d93",
-      "title": "想不起扔在哪的机械硬盘，还有大批人在狂买",
-      "url": "https://www.tmtpost.com/8238141.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-12T09:55:04.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238141.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-0603ad3da7",
-      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
-      "url": "https://www.ithome.com/1/040/991.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:53:33.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/991.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f3dd7dc434",
-      "title": "微软 Edge、谷歌 Chrome 支持全新 Web Install API，网页应用可直接点击安装",
-      "url": "https://www.ithome.com/1/040/985.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:22:44.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。 这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/985.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f753d7ed56",
-      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
-      "url": "https://www.ithome.com/1/040/982.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:16:35.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。 该模型是 ACE Music v1 专为本地推理训练 的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/982.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-4758865d9e",
-      "title": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）",
-      "url": "https://juejin.cn/post/7718018167830282274",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-12T09:05:19.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "最近很多朋友在使用谷歌Gemini的时候，打开Gemin网页出现提示 “Can't use Gemini with this account Try again later.” Gemini显示出现问",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718018167830282274"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-5b19790b0e",
-      "title": "阿里拳打，快手脚踢，张一鸣接招？",
-      "url": "https://www.woshipm.com/ai/6509609.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-12T08:26:25.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "年底了，阿里、字节、快手又打起来了，这次应该不是为了年终奖而战吧？ 12月8日凌晨，阿里发布新一代视频生成大模型HappyWan，支持一次性生成45秒视频，最多可以输入70个参考素材。 更狠的是价格。1080P视频每秒只要1.2元，约为字节Seedance 2.5官方估算价格的三分之一。 新模型刚上线，网上就传出了一个八卦。 有博主爆料称，字节旗下火山引擎要求国内外20多家平台客户「二选一」，谁敢首发、主动宣传HappyWan，就拿不到Seedance 3.0的首发权。 《财",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509609.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-4df7451b29",
-      "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
-      "url": "https://www.woshipm.com/ai/6509439.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-12T08:12:01.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿AI硬磕了一个能走进去瞎逛的3D魔法书房，",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509439.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-e710e0952d",
-      "title": "实测 GPT-6.3 Astra，到底还有多少事儿可以靠写代码解决？",
-      "url": "https://www.woshipm.com/ai/6509546.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-12T08:10:59.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra， 效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利用其原生的音视频理解能力，看人和球的运",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509546.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b74dd5e20b",
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "region": "cn",
-      "published": "2026-12-12T07:53:54.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自",
-      "sources": [
-        {
-          "name": "少数派",
-          "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-7c463ef64f",
-      "title": "花了6000块，实测热门AI视频模型，到底哪家强？（附提示词）",
-      "url": "https://www.woshipm.com/ai/6509419.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-12T07:52:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的 「众神降临」， 感觉跟过年了一样， 新秀 MAGI-2 、黑马 HappyWan 先后发布，整个生态真的是 繁荣（juan ）！ MAGI-2 之后还会开源， 喜提好评如潮的口碑 ，而 HappyWan 作为阿",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509419.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-91f696655c",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "region": "cn",
-      "published": "2026-12-12T06:51:10.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "纯代码Coding出有声视频",
-      "sources": [
-        {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516721.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-032d6f3854",
-      "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-      "url": "https://www.tmtpost.com/8238012.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-12T06:48:46.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238012.html"
-        }
-      ],
-      "score": 2
     },
     {
       "id": "n-8783d7542b",
@@ -1287,39 +1305,20 @@
         }
       ],
       "score": 3
-    },
-    {
-      "id": "n-383df296a2",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-08T05:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/millennium-expands-openai-access"
-        }
-      ],
-      "score": 3
     }
   ],
   "logs": [
     "[成功] 量子位：解析 10 条",
     "[成功] 雷峰网：解析 12 条",
     "[成功] IT之家：解析 12 条",
-    "[成功] 极客公园：解析 12 条（重试 1 次）",
+    "[跳过] 极客公园：This operation was aborted",
     "[成功] 少数派：解析 10 条",
-    "[成功] 掘金：解析 12 条",
+    "[跳过] 掘金：no items",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
     "[成功] 奇客Solidot：解析 12 条",
-    "[成功] 钛媒体：解析 12 条",
+    "[跳过] 钛媒体：This operation was aborted",
     "[成功] OpenAI：解析 12 条",
     "[成功] TechCrunch AI：解析 12 条",
     "[成功] The Verge AI：解析 10 条",
