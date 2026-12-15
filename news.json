@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T03:30:19.282Z",
+  "updated": "2026-12-15T23:12:52.828Z",
   "windowHours": 3,
   "sources": [
     {
@@ -139,24 +139,26 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 32,
-      "agent": 16,
-      "industry": 12
+      "model": 22,
+      "agent": 21,
+      "industry": 17
     },
     "bySource": {
-      "InfoQ中国": 3,
-      "掘金": 4,
-      "钛媒体": 4,
-      "IT之家": 7,
-      "人人都是产品经理": 9,
-      "开源中国": 2,
-      "少数派": 1,
-      "TechCrunch AI": 5,
-      "The Verge AI": 7,
-      "OpenAI": 8,
-      "Ars Technica AI": 3,
-      "Google AI Blog": 4,
-      "WIRED AI": 3
+      "IT之家": 4,
+      "InfoQ中国": 7,
+      "奇客Solidot": 1,
+      "钛媒体": 5,
+      "量子位": 2,
+      "雷峰网": 9,
+      "人人都是产品经理": 2,
+      "Hacker News": 2,
+      "The Verge AI": 6,
+      "TechCrunch AI": 8,
+      "OpenAI": 6,
+      "Google AI Blog": 2,
+      "MIT Tech Review": 2,
+      "WIRED AI": 2,
+      "Ars Technica AI": 2
     },
     "byRegion": {
       "cn": 30,
@@ -165,574 +167,1087 @@
   },
   "items": [
     {
-      "id": "n-bc1e86a267",
-      "title": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-      "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article",
+      "id": "n-4c813310ed",
+      "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
+      "url": "https://www.ithome.com/1/042/527.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T22:59:32.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，当地时间周二，谷歌宣布 macOS 版的 Gemini 应用现在已经免费向用户开放“电脑操作（computer use）”功能，用户完全可以放心地把那些繁琐或重复的桌面任务交给它来处理。 该功能会在一个后台窗口中运行，用户可以在聊天界面中实时观看预览。它能帮用户做很多事情，比如“从 PDF 中提取规格参数来填写网页表单并比较运费报价、在照片编辑器中批量编辑人像，或者根据一个照片文件夹来查询价格并准备二手转售的草稿列表”。 这项功能最初在上个月",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/527.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-eebaff70bd",
+      "title": "Meta 为 AI 智能体 Muse 推出 Windows 原生客户端，支持 x64 和 ARM64",
+      "url": "https://www.ithome.com/1/042/526.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T22:50:35.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 16 日消息，Meta 为其备受瞩目的 AI 智能体 Muse 推出了 Windows 客户端，用户现在可以从微软商店（Microsoft Store）下载该应用。 IT之家注意到，Meta 在今年 10 月就曾承诺会推出 Muse 的 Windows 版本。而在几个月前的 9 月，Meta 发布了 Muse 的 Mac 版（距离 Muse 本身的正式上线仅过去了一周多一点）。 据 Windows Central 报道，这款新应用是完整的 Windows",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/526.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-15cafeed36",
+      "title": "谷歌发布 Lyria 4 音乐生成模型：可生成长达 5 分钟音频，支持定向编辑",
+      "url": "https://www.ithome.com/1/042/525.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T22:48:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，谷歌的 AI 模型发布热潮今天仍在继续，这次带来的是 Lyria 4—— 一款能够生成最长 5 分钟音频的音乐生成模型。坦白说，大众对 AI 音乐的反应并不怎么友好，但谷歌似乎正试图通过 Lyria 4 来扭转这一局面，让它真正获得认可。 DeepMind 团队将 Lyria 4 与近期发布的 Nano Banana 3 图像模型相提并论，和后者一样，Lyria 4 提供了更出色的指令遵循能力和迭代编辑功能，并且支持上传文件，以便与生成内容进",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/525.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-156843986d",
+      "title": "Android App 接入 AI Agent 没那么简单：一位 Android 开发者的踩坑实录",
+      "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article",
       "source": "InfoQ中国",
       "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-14T10:34:46.000Z",
+      "published": "2026-12-15T19:54:54.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/hGGePA7XF9DzyStkBjKj?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-0e793a849d",
+      "title": "从记住事实到理解用户：货拉拉 Agent 六类分层记忆的架构取舍与生产实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-15T19:30:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/6hNLhG8KHKT4FMmkpK9G?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-5dc3e1005b",
+      "title": "淘天 SRE Agent：长程任务后训练实践｜AICon北京",
+      "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-15T19:20:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
       "summary": "",
       "sources": [
         {
           "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/ojduPqwIxM1HjQeBp1i9?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-e141d4d2f6",
-      "title": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-      "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article",
+      "id": "n-5daf5a6bbe",
+      "title": "ToolCall 不是授权：工具型 Agent 执行边界的工程化落地｜AICon北京",
+      "url": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article",
       "source": "InfoQ中国",
       "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-14T10:27:39.000Z",
+      "published": "2026-12-15T18:58:12.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
       "summary": "",
       "sources": [
         {
           "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/5igVpV8F7lXED71fRVYC?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-198322d9ac",
-      "title": "企业 Agent 生产化实践：异构运行、多 Agent 协作与统一治理｜AICon北京",
-      "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article",
+      "id": "n-c6ab745d21",
+      "title": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
+      "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article",
       "source": "InfoQ中国",
       "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-14T10:00:00.000Z",
+      "published": "2026-12-15T18:14:53.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
       "summary": "",
       "sources": [
         {
           "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/HR1ydPBDiqemSTuFqvOO?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-4ba37ea0cb",
-      "title": "不再需要IDE？ Android CLI 让你的Agent开发效率爆增77%！",
-      "url": "https://juejin.cn/post/7718652604989997082",
-      "source": "掘金",
-      "sourceId": "juejin",
+      "id": "n-101defb2cc",
+      "title": "韩国全民 AI 服务启用第一天故障频发",
+      "url": "https://www.solidot.org/story?sid=86175",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
       "region": "cn",
-      "published": "2026-12-14T03:16:23.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "前言 Google 内部测试数据：Agent 在Android CLI终端用 android preview 做 UI 任务： 速度提升 77%； token 用量减少最多 3 倍。 📋 目录 1：A",
+      "published": "2026-12-15T16:06:54.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "韩国政府携手民企推出的全民人工智能（AI）服务“大家的 AI”启用首日便出现故障。“大家的 AI”由政府携手电信运营商 SK 电讯、韩国电信（KT）以及 IT 巨头 Kakao 联合推出，15 日上午 10 时正式上线。三家公司提供该服务的平台当天均一度出现故障，故障类型包括答案生成有误、信息搜索功能失灵、访问不畅、卡顿等。“大家的 AI”为免费服务，用户可通过手机应用、电话、短信、电视等多种方式使用该服务。",
       "sources": [
         {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718652604989997082"
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86175"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-acd9d3bd2e",
-      "title": "杨明：AI赋能可控核聚变——从第一性原理计算到聚变路线寻优 | 钛资本前沿科技组",
-      "url": "https://www.tmtpost.com/8238815.html",
+      "id": "n-37db74be6f",
+      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+      "url": "https://www.ithome.com/1/042/513.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T15:46:22.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 15 日消息，谷歌官方今日发布《AI 与经济图谱 2.0》研究报告， 分析 Gemini 应用程序、谷歌搜索 AI Mode 和 Gemini API 的 6000 万次去标识化交互数据 ，数据源覆盖 151 个国家 / 地区及超过 1500 个州、省和地区，规模达 1.0 版本的 4 倍。 IT之家附该报告核心数据如下： 一、年轻人引领全球 AI 普及 该报告数据显示，全球已有近 100 个国家 / 地区进入 AI 普及的“早期大众”阶段，即至少有 16",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/513.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-7e5f3e2874",
+      "title": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
+      "url": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-15T15:34:54.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-2885f2e651",
+      "title": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
+      "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-15T15:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-73f2917418",
+      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "url": "https://www.tmtpost.com/8241990.html",
       "source": "钛媒体",
       "sourceId": "tmtpost",
       "region": "cn",
-      "published": "2026-12-14T03:15:12.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "在聚变从科学走向工程的转折期，能够提供\"路线地图\"的数字基础设施，其战略价值不亚于任何一家装置企业。瞬原科技的探索值得持续跟踪。钛资本期待与更多产业投资人深度交流，共同把握这一长坡厚雪的战略窗口。",
+      "published": "2026-12-15T14:00:22.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
       "sources": [
         {
           "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238815.html"
+          "url": "https://www.tmtpost.com/8241990.html"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-374bd2a794",
-      "title": "AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组",
-      "url": "https://www.tmtpost.com/8238816.html",
+      "id": "n-fdfa296c96",
+      "title": "从制造到调用，187页报告，拆解中美算力布局",
+      "url": "https://www.tmtpost.com/8239519.html",
       "source": "钛媒体",
       "sourceId": "tmtpost",
       "region": "cn",
-      "published": "2026-12-14T03:13:07.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "在\"AI模型平权、算力寡头化\"的背景下，数据是少数仍留有结构性机会的战场。国内数据要素的制度化走在前列：数据首次可以被确权、估值，并有望质押融资——对一级市场而言，这无异于多出一个新的资产类别。",
+      "published": "2026-12-15T13:51:56.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "73倍、11倍和8倍。",
       "sources": [
         {
           "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238816.html"
+          "url": "https://www.tmtpost.com/8239519.html"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-dbde77edc8",
-      "title": "只改 7 行核心调度 + 85 行路由，我给本地 Agent 接上了飞书长连接双通道",
-      "url": "https://juejin.cn/post/7718684472343363625",
-      "source": "掘金",
-      "sourceId": "juejin",
+      "id": "n-da3b829156",
+      "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+      "url": "https://www.qbitai.com/2026/12/517454.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
       "region": "cn",
-      "published": "2026-12-14T03:10:22.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "只改 7 行核心调度 + 85 行路由，我给本地 Agent 接上了飞书长连接双通道 前段时间我的个人 Agent 一直只绑在 QQ 私聊上跑。平时下班回家在手机上发语音、甩截图给它查日志、改代码都挺",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718684472343363625"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b044ebc299",
-      "title": "谷歌 Antigravity AI 编程工具被曝成“硬盘杀手”：10 分钟狂写 1TB",
-      "url": "https://www.ithome.com/1/041/392.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-14T03:05:45.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "IT之家 12 月 14 日消息，近期层出不穷的“硬盘杀手”软件 Bug 已经够糟了，谷歌的 Antigravity AI 编程工具似乎也成了其中一员。多位开发者报告称，该公司的这款智能体编程平台存在磁盘过度写入的问题。其中一位用户声称，在仅仅使用几个月后，他的固态硬盘（SSD）额定寿命就已经损耗了 20%。 谷歌 AI 开发者论坛上的一份报告指出，问题似乎出在 Antigravity 记录后台任务输出的机制效率低下上。据称，该应用并没有简单地将新生成的信息追加到现有的日志文",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/392.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-12b8e5c97a",
-      "title": "06 原生转录用了一天就换掉了：自己设计 DataChannel 协议",
-      "url": "https://juejin.cn/post/7718608608767328283",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-14T02:59:03.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "LiveKit 的 agent 框架有一个很方便的功能：AI 说的话会自动转成文字，推送给前端。前端只要监听一个转录事件，就能拿到「AI 正在说什么」，直接显示在界面上。 我接入的第一天就用上了它，跑",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718608608767328283"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-099511c88e",
-      "title": "实测GPT-6.3，3D建模、做视频和写代码强到离谱，但写作和幻觉依然拉胯",
-      "url": "https://www.woshipm.com/evaluating/6509878.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-14T02:57:12.000Z",
+      "published": "2026-12-15T13:06:02.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "GPT-6.3 Astra 上手三天，被拿去建 3D 模型、写小游戏、剪两条视频：14.4 万个面的机器人 19 分钟出稿，写代码、渲染和测试都能自己验收，可一到写作就露怯，幻觉率还是全场最高。 周末在Codex里切模型的时候，突然发现GPT上了新模型GPT-6.3 Astra。玩了一个早上，发现提升有点大啊，大概就是下面这张图的感觉。 群里不少人催更，让我实测评价下这个模型到底怎么样。我周末连着玩了两天，拿它建了3D模型，做了个小游戏，还剪了两段视频。先说结论，建模和写代码",
+      "summary": "商汤SenseNova 6.9 Flash",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/evaluating/6509878.html"
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517454.html"
         }
       ],
-      "score": 1
+      "score": 3
     },
     {
-      "id": "n-f759aac68c",
-      "title": "Termexo 0.22.0 发布，新增无界面服务和远程安装编程助手功能",
-      "url": "https://www.oschina.net/news/504278",
-      "source": "开源中国",
-      "sourceId": "oschina",
+      "id": "n-30c122d76d",
+      "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+      "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
       "region": "cn",
-      "published": "2026-12-14T02:47:46.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Termexo 是一款采用 MIT 许可证的开源终端工作台，可在同一工作区管理 Codex CLI、Claude Code 等编程助手。0.22.0 新增独立的 termexo-server，服务器无需安装图形桌面即可运行，用户可用浏览器连接工作区。 服务端支持局域网 HTTPS 直连、自建中继和只读访问。关闭浏览器后，终端继续在服务账号下运行。Linux x64 和 ...",
-      "sources": [
-        {
-          "name": "开源中国",
-          "url": "https://www.oschina.net/news/504278"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-f72da20b9d",
-      "title": "豆包手机系统级智能体服务官宣今晚下线，努比亚 M153 及 NaviX Ultra 两款机型受影响",
-      "url": "https://www.ithome.com/1/041/389.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-14T02:47:08.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "IT之家 12 月 14 日消息，豆包手机助手团队今天（12 月 14 日）在社区发布公告，称因功能调整，将于今晚 22 点下线系统级智能体服务，涉及努比亚 M153 和 努比亚 NaviX Ultra 两款机型，相应机型的豆包 App 及语音助手等功能仍能正常使用。 据官方介绍，此次下线范围包括图形界面智能体等功能， 也就是让 AI 识别手机界面、代替用户点击和滑动执行任务的能力 。已购用户如需咨询，可拨打努比亚官方客服电话，通过字节商城购买的用户也可联系字节商城客服。 ▲",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/389.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-0c301ec0e6",
-      "title": "Buddy学院上线，WorkBuddy唯一官方Agent学习平台",
-      "url": "https://www.woshipm.com/ai/6509888.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-14T02:44:19.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "WorkBuddy 官方学院上线，323 个学习资源分成课程、实践、解决方案三层：入门第一课 16 章 120 节，实践课跟着真实岗位任务做，解决方案细到「滞销 SKU 分级诊断」，四门认证课全部免费。 近日， WorkBuddy的官方学院上线了，叫做 Buddy 学院。 这是WorkBuddy 的官方 AI 办公和 Agent 学习中心。 从系统课程到实践教程，帮你把 AI 真正用进每天的工作里。 WorkBuddy 学院 全部学习资源，有 323 个 ，属于非常丰富了。",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509888.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-a9343d4c05",
-      "title": "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频",
-      "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "region": "cn",
-      "published": "2026-12-14T02:42:57.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "12 月 11 日，OpenAI 发布新一代旗舰模型 GPT‑6.3 Astra，首次引入原生音视频感知能力和可连续工作 24 小时的持续模式，据称该模型比以往更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作方面树立了新的能力边界，官方给它的定义是「用来处理你最困难工作的新旗舰模型」。 GPT‑6.3 Astra 在编程、视觉设计和...",
-      "sources": [
-        {
-          "name": "开源中国",
-          "url": "https://www.oschina.net/news/504277/openai-gpt-6-3-astra"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-eb8e289a94",
-      "title": "阿里内测“寰宇法象”大模型，面向电商场景",
-      "url": "https://www.woshipm.com/ai/6509874.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-14T02:38:58.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "阿里正在内测的大模型「寰宇法象」没走通用路线：文字问答加图生视频两个模块，支持上传最多 9 张参考图生成带配乐的短片，界面里没有参数面板，目标用户直接指向商家和营销从业者。 阿里正在内测全新大模型“寰宇法象” ，主打文字问答与图生视频两大能力，不同于一般大模型，据悉，该大模型服务主要适用于电商商品素材制作与编辑、商业营销推广等场景。 01 什么是“寰宇法象” 《读佳》实测发现，从界面来看，寰宇法象定位清晰，是文字与画面一体化的创作工作台。 它分为两大模块：文字问答支持对话交互",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509874.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b631116885",
-      "title": "读完字节那封全员信感受：Agent 时代的高点不在模型在企业上下文",
-      "url": "https://www.woshipm.com/ai/6509860.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-14T02:37:18.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "字节这封全员信改的不是组织架构，是链路长度：梁汝波亲自兼任 Seed Model 负责人，谭待的 To B 平台从虚线汇报改成实线。模型会越来越便宜，企业上下文却越来越贵，缺的从来不是算力，是没人愿意为自己搭一套上下文。 过去一年，我陪不少企业走过上 AI这件事。 如果从最抽象的视角看，企业上 AI 标准动作就三步：买算力、买一个 agent 平台、强制让员工用上，然后等它自己变聪明，甚至变成可对外吹的标杆案例。 但这三步里始终缺一环——没有企业愿意面向自己，去构建一套属于自",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509860.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-5064f118e3",
-      "title": "贾跃亭解释为何放弃造车：AI 递归时代让传统巨头、公司失去竞争优势，未来三年 95% 车企可能都会消失",
-      "url": "https://www.ithome.com/1/041/361.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-14T02:25:07.000Z",
+      "published": "2026-12-15T12:56:00.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 14 日消息，法拉第未来（FaradayFuture，简称 FF）今日发文， 称计划整体出售整车业务及相关资产，正式退出 AI 整车制造业务 ，进一步聚焦机器人产业链 AI 技术和 AI 视舱平台应用及 Physical AI 投资控股业务。目前已有数家公司表达兴趣。 IT之家注意到，贾跃亭今日在微博发布长文，公开解释了为何放弃造车，以及“AI 递归”的含义。 他表示，接下来，FFAI 将与控股子公司 FFR 形成分工协同的双上市公司体系，FFAI 进一步",
+      "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 用AI整理数 GB的音视频或大体积资料时",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/361.htm"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html"
         }
       ],
-      "score": 2
+      "score": 3
     },
     {
-      "id": "n-1634fa429a",
-      "title": "5家AI巨头，3种交付打法",
-      "url": "https://www.woshipm.com/ai/6509857.html",
+      "id": "n-bbb1b55e91",
+      "title": "拆解腾讯WorkBuddy：AI Agent 背后的企业级AICC可信机密计算推理实践",
+      "url": "https://www.woshipm.com/ai/6510809.html",
       "source": "人人都是产品经理",
       "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-14T02:21:36.000Z",
+      "published": "2026-12-15T12:30:10.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "导语 ：AI 早已不只是“能聊天”——2026 年 3 月起，Agent 就已进入真实业务“干活”，这一阶段至今已持续大半年。当 AI 开始处理真实业务数据，个人/企业的担心也从“说错话”变成“做错事”“数据被看到”。一线最常被问到四个问题：AI 可信机密计算是什么？和普通模型差别在哪？这么多模型怎么选？如何接入业务侧自己的模型？ 本文按这四问展开——原理、对比、选型、接入，再加 3 分钟上手、3 个实践案例与 5 个使用技巧，带你最短时间看懂并用上 AICC，欢迎查阅。 一",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6510809.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-2f9d8724d6",
+      "title": "产品可以当天上线，业务交付却卡在最后一步？？",
+      "url": "https://www.woshipm.com/pd/6510756.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-15T12:14:50.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "微软、AWS、Google 都在把 AI 卖成一门需要人力的生意：Copilot 铺进自家销售团队后使用率照样往下掉，摩根大通的 LLM Suite 两年做到 17.3 万员工周活。企业买 AI 真正贵的那笔账，是把它嵌进业务流程的交付成本。 AI 这门生意，越做越有意思了。 OpenAI、Anthropic 忙着成立交付公司，微软、AWS 忙着组建交付团队，Google 则找来了埃森哲。 几家靠技术吃饭的公司，似乎达成了某种共识，都做起了需要大量人力的生意。干的活儿也挺朴实",
+      "summary": "Agent 提速了，交付却卡住了。声网对话式 AI 引擎产品经理毛玉杰用三个真实故事，复盘 ToB 语音智能体从开发加速到交付碰壁的完整过程：为什么 FDE 要懂 AI 边界、为业务结果负责，又为何必须把个人经验蒸馏进 Harness 系统，才能让 Agent 真正跑起来。 2026 年 12 月，由 AI星球、人人都是产品经理与起点课堂主办的 2026 AI产品大会在深圳举办。围绕打造 AI 原生组织、重塑产品和商业的主题，声网对话式AI引擎产品经理毛玉杰带来了题为《Age",
       "sources": [
         {
           "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509857.html"
+          "url": "https://www.woshipm.com/pd/6510756.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-89c459ceaa",
-      "title": "模型越强越需要搜索，如何缩短AI与真实世界的距离？",
-      "url": "https://www.woshipm.com/ai/6509844.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
+      "id": "n-33dbcb7bac",
+      "title": "API限时免费！模思智能升级全双工实时交互系统MOSS-Live 1.1",
+      "url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
       "region": "cn",
-      "published": "2026-12-14T01:54:50.000Z",
+      "published": "2026-12-15T11:28:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "大模型越强，搜索越重要？腾讯元宝搜索商业化负责人叶莎妮在2026 AI产品大会上给出反常识判断：模型越强，任务越复杂，越需要搜索提供真实世界信息。她梳理搜索从给人用、给人答到给Agent用的三次转身，拆解Agent落地四大坑，并结合办公、问答等场景讲清搜索如何服务智能体。 大模型能力越来越强，不少人一度觉得搜索要被替代了。但长期在算法和搜索一线做实战的叶莎妮，给出了相反的判断：模型越强，交给它的任务越复杂，它反而越需要搜索。 在 AI星球、人人都是产品经理与起点课堂联合主办的",
+      "summary": "12 月 14 日，模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1。在原有实时视听理解、全双工语音交互及任务执行能力的基础上，新版本进一步升级了视觉主动交互、多人对话识别及场景化接话策略，并新增面向 Always On（持续在线）场景的待机模式。 在此前公布的两项公开基准测试中，MOSS-Live 六项全双工交互指标均优于GPT-Live。模思也在持续建设开发者生态，已有不少开发者将 MOSS-Live 接入宇树",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509844.html"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html"
         }
       ],
-      "score": 1
+      "score": 3
     },
     {
-      "id": "n-1f9c334a20",
-      "title": "换个AI就得重讲一遍上下文？Persom想让所有Agent共用一份“工作记忆”",
-      "url": "https://www.woshipm.com/ai/6509698.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
+      "id": "n-f8a669ff6b",
+      "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+      "url": "https://www.qbitai.com/2026/12/517395.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
       "region": "cn",
-      "published": "2026-12-14T01:27:25.000Z",
+      "published": "2026-12-15T11:05:05.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "在 Manus 做过红人营销的 Cecilia 创业做 Persom，想让所有 Agent 共用一份工作记忆。数据存在用户自己的库里，Codex 和 Claude Code 都能直接读取，换个工具不用再把前因后果重讲一遍。 “一个人可以把自己的书籍、记录和通信都存进去……它是个人记忆的一种贴身延伸。”——范内瓦·布什 刚让一个 AI 理顺周会材料，转头打开另一个 AI 做 PPT，却发现第二个 Agent 根本接不上话——改过的方案、定下的口径、散落在微信和文档里的最新进展，",
+      "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509698.html"
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/517395.html"
         }
       ],
-      "score": 1
+      "score": 3
     },
     {
-      "id": "n-0961d9149b",
-      "title": "起底「大 Bench 理论」生意经",
-      "url": "https://www.woshipm.com/chuangye/6509696.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
+      "id": "n-d1f181bd9a",
+      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
+      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
       "region": "cn",
-      "published": "2026-12-14T01:26:03.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "一个千亿参数模型在思考链里认出了题目，盘算「这道题原本没有人类标准解，我得按评分器生成特定解法」。作者顺这条线索起底大 Bench 生意：出题权、榜单寿命、200 元一条的数据和造题流水线。 2026 年 12 月初的一天，北京一家星巴克角落里，一位刚从国内头部大模型团队离开的评测研究员把手机屏幕亮了出来。他随身背着的包里还塞着一盆打算送给朋友乔迁新办公室的竹子，但让他更挂心的，是手机里存着的这张截图。 那是一款国产主力大模型在解答 DeepSWE 编程考题时留下的内部思考链",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/chuangye/6509696.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-35cba00a3e",
-      "title": "GPT-6.3 Astra变得更强，御三家视觉创作能力对比！",
-      "url": "https://www.woshipm.com/ai/6509688.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-14T01:20:34.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "阿真拿 GPT-6.3 Astra、Fable 5.2 和 Gemini 4 Carbon 跑同一批视觉创作题，另两家额度先扛不住，Astra 做完全部案例只用掉 20%。水晶宫重建、开放世界游戏预告，全部由代码生成。 我平时评价模型还算务实，但这次 GPT-6.3 Astra 确实又把上限往上拉了一截。 本来想把所有题目都给三个当家模型各跑一轮，GPT-6.3 Astra、Fable 5.2 和 Gemini 4 Carbon。 结果另外两个额度都没扛住（Fable 5.2",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509688.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-ae36d03922",
-      "title": "45 条联动规则，25 条被同一个环锁死",
-      "url": "https://juejin.cn/post/7718611216688496659",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-14T01:17:01.000Z",
+      "published": "2026-12-15T10:53:00.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "字段一多，AI 写的联动代码必然互相触发。我把 45 条规则抽成数据编译成依赖图：25 条被一个环锁死，边界值上支付金额多收了 20 元。",
+      "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。 相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交",
       "sources": [
         {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718611216688496659"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html"
         }
       ],
-      "score": 1
+      "score": 3
     },
     {
-      "id": "n-175a5cab7b",
-      "title": "Edge AI Daily 早报（12月14日）",
-      "url": "https://www.tmtpost.com/8238921.html",
+      "id": "n-f9af9d87e1",
+      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
+      "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T10:45:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-cb24d06e4d",
+      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
+      "url": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T10:40:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-6575f0a95f",
+      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "url": "https://www.tmtpost.com/8239965.html",
       "source": "钛媒体",
       "sourceId": "tmtpost",
       "region": "cn",
-      "published": "2026-12-14T00:53:25.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "微软推AI安全立法、以合规建护城河，并将OpenType移交Unicode；英伟达出口管制延伸至芯片全生命周期；OpenAI发布GPT-6.3 Astra与Codex持续模式，并宣称模型验证多项数学难题；Anthropic披露Claude Mythos改进后量子签名HAWK攻击，引发受控访问争议；苹果折叠屏iPhone Duo在华销量57万台，检验第二增长曲线。",
+      "published": "2026-12-15T10:16:30.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "字节旗下备受瞩目的手机智能体服务正式宣布下线，这场耗费真金白银的先锋探索为何会以退场告终。",
       "sources": [
         {
           "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238921.html"
+          "url": "https://www.tmtpost.com/8239965.html"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-7425b78bc8",
-      "title": "古尔曼：苹果 HomeView 27.3 系统新增的“第三方 AI 应用”并非直接原生运行于本地，实为通过手机 CarPlay 模式运行",
-      "url": "https://www.ithome.com/1/041/281.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-13T23:35:38.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 14 日消息，古尔曼在最新一期彭博社“Power On”通讯中表示，苹果已在 当地时间 12 月 10 日发布的 HomeView 27.3 系统版本 中加入第三方 AI 应用支持，不过此次更新的实现方式有些特殊。 虽然苹果已宣布为 HomeView 带来第三方 AI 应用支持， 但这些应用并不会直接在 HomeView 上原生运行，而是通过网络以 CarPlay 界面形式提供服务 。 古尔曼还透露，苹果未来计划允许用户更换 HomeView 默认使用的核",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/281.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-5faa6287b5",
-      "title": "AI 筛查发现 500 篇论文涉嫌使用随机数冒充实验数据，含诺奖得主相关研究",
-      "url": "https://www.ithome.com/1/041/280.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-13T23:33:20.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 14 日消息，人工智能（AI）或许正让伪造科学数据变得前所未有地容易，但它同样也可能成为学术界打击科研不端行为的最有力武器。 IT之家注意到，科研诚信初创公司 Blacklight 当地时间 12 月 10 日公布了一项大规模调查的结果，该调查发现有 500 篇科学论文的实验数据看似真实，实际上可以通过计算机生成的随机数复刻。其中部分论文还发表在了包括《自然》（Nature）在内的全球顶级科学期刊上。 Blacklight 旨在揭露已发表科学研究中传统同行",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/280.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-94e4c28cd7",
-      "title": "派早报：民航局将充电宝 3C 要求扩大到境内始发国际航班",
-      "url": "https://sspai.com/post/120643",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "region": "cn",
-      "published": "2026-12-13T23:31:44.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "民航局将充电宝 3C 要求扩大到境内始发国际航班 OpenAI 发布 GPT-6.3 Astra TGA 2026 奖项公布 澳大利亚青少年社交媒体禁令实施半年效果不佳 闲鱼禁售境外大模型账号及境内外 API、Token 中转服务 苹果计划在 2027 年全面更新产品线 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
-      "sources": [
-        {
-          "name": "少数派",
-          "url": "https://sspai.com/post/120643"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-d192676e56",
-      "title": "微软总裁史密斯呼吁美国国会加快人工智能监管步伐",
-      "url": "https://www.ithome.com/1/041/278.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-13T23:26:16.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 14 日消息，微软公司总裁布拉德 · 史密斯（Brad Smith）呼吁即将上任的美国民主党主导的国会加快人工智能监管的步伐。他表示，需要建立法律护栏，让美国民众相信人工智能可以成为一股向善的力量。 史密斯在接受福克斯新闻（Fox News）《周日简报》节目采访时表示：“我们确实正面临一场‘完美风暴’。”他指出，网络攻击事件激增，导致“正常的、优秀的机构已经无力跟上所有必需的补丁更新和网络安全措施”。 上周，史密斯发表了一篇全面的博文，加入了日益壮大的呼吁",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/278.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-c5c920e034",
-      "title": "IT早报 1214：DeepSeek 等多家大模型与华为昇腾达成合作；11 月国内手机出货量同比降三成；日本相机对华出货量同比腰斩；曝魅族手机用 Flyme 一直需交钱...",
-      "url": "https://www.ithome.com/1/041/277.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-13T23:25:24.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 14 日星期一，今天的重要科技资讯有： 1. DeepSeek、Kimi、MiniMax 等多家大模型厂商与华为昇腾达成合作 12 月 12 日，以“AI 新时代共建新生态”为主题的 2026 昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，华为副总裁、计算产品线总裁张熙伟发表致辞。IT之家注意到，除了 DeepSeek 外，其他大模型厂商也在围绕算子、推理、训练适配及超节点等层面与昇腾开展合作。>> 查",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/277.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-3414194787",
-      "title": "【钛晨报】中国央行部署2027年五方面重点工作：降准降息、股债稳市在列；A股多只重要指数今日迎调整；拼多多创始人黄峥拟减持5.81亿元股份",
-      "url": "https://www.tmtpost.com/8238829.html",
+      "id": "n-cf6e1d3b6a",
+      "title": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
+      "url": "https://www.tmtpost.com/8239983.html",
       "source": "钛媒体",
       "sourceId": "tmtpost",
       "region": "cn",
-      "published": "2026-12-13T23:20:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "MiniMax订阅上线DeepSeek Flash模型；华为徐直军：2026年昇腾发货量突破百万，未来5年有望取得10倍增长；“木头姐”连续减持英伟达；OpenAI连发12篇论文，再出黎曼猜想与abc猜想新证明；中国证监会严肃查处晶华微财务造假案件，上交所将依法启动退市程序；职工医保个账有望买商保产品。",
+      "published": "2026-12-15T10:16:27.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "心动的情绪价值+柴米油盐的生活刚需。",
       "sources": [
         {
           "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238829.html"
+          "url": "https://www.tmtpost.com/8239983.html"
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-1ad8983593",
+      "title": "最热门的AI超创赛道，劝你先别碰",
+      "url": "https://www.tmtpost.com/8241614.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-15T10:06:07.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "AI二创内容爆款频出背后，版权困境随之而来。华纳兄弟已对多个《哈利·波特》二创账号发出版权警告并要求下架内容；法律专家也指出，沿用原作角色设定、世界观和情节线，严格来说均存在侵权风险。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8241614.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-7f1e63e452",
+      "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
+      "url": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T10:03:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "在当下的舆论场，讨论AI、脑机混合实验、超原子这类前沿话题，很容易滑入两个极端。 一派是技术狂热叙事：把模型输出结果直接当作已经实现的终极现实。诸如“AI已经独立完成重大数学猜想证明”“体外神经元实验宣告碳硅混合生命诞生”“新型团簇材料即将颠覆全部工业体系”这类说法不断流传，仿佛硅基文明的新纪元已经到来。 另一派是全盘消解的否定叙事：将大模型简单定性为“只是统计文字拼接”，无视现实发生的能力跃迁，把所有实验室前沿探索一概归为噱头，直接封死技术向前演化的可能性。 两种立场看似完",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-5b5a10193e",
+      "title": "碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演",
+      "url": "https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T10:02:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "人类文明一路走来，始终缠绕一组古老追问：我们究竟该如何看待眼前可看见、可触碰的“实有”，以及那些隐于背后、不可直接捕捉的“背景、条件、潜能”？ 古代东西方思想围绕“有”与“无”展开漫长思辨；近代粒子物理、量子场论、复杂系统科学刷新人类对物质与实在的理解；而今天，大模型、异构算力、碳硅混合系统到来，又把这套古老命题，扔到了数字文明的现实台面。 很多解读容易滑向两种简化叙事： 一种是把这套思辨包装成“东方古智慧预先证明现代物理”，直接把道家之“无”、佛家之“空”等价于量子真空，把",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-7fcb9bba2b",
+      "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
+      "url": "https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T09:59:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "——勘界存败：从科学哲学、技术社会学到风险法理与碳硅文明的沉思 媒体刊发提示：本文为深度思想评论。文中案件引用仅作为理论推演案例，原告主张、程序性裁定不等同于已查证客观事实与实体判决；GitHub归档为本演进中的公开研究实践，并非绝对不可篡改的文明保险箱；勘伪台账属于制度探索构想，不等于已经落地的行业公共基础设施；文中所有研判与假说，均可依据新证据修订、降级乃至推翻。 2026年，人工智能已经深度嵌入现代社会的肌理。从劳动就业、医疗诊疗，到交通出行、能源调度、公共治理与文化生",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-047ac44601",
+      "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+      "url": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-15T09:59:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行，精彩演示更不等于长期可靠落地。 中国信通院《具身智能发展报告2026》点明产业转向：具身智能正在从舞台式展示，迈向常态化作业模式。它所折射的，不只是算法与硬件的比拼，更是感知、预",
+      "sources": [
+        {
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-660c2cc01b",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-15T22:07:20.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 16 # Comments: 6",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-f20a5738ba",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-15T21:45:14.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for t",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-0e847dc675",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-15T20:49:47.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-962b073d81",
+      "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-15T20:48:44.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 179 # Comments: 53",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.health100.com/phr_privacy_policy"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-f83d1f479a",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-15T20:28:45.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-2b5be6037e",
+      "title": "AI agents are running into a busywork problem",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-15T19:48:51.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-06fe923428",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-15T19:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI ag",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-4a48f3b6ce",
+      "title": "Muse AI now has a Windows app",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-15T18:46:25.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-ec7a01c578",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T18:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-ea001097a7",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "sourceId": "googleai",
+      "region": "global",
+      "published": "2026-12-15T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-d2f1bcf3c7",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "sourceId": "googleai",
+      "region": "global",
+      "published": "2026-12-15T17:30:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-45e4e0884a",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-15T16:30:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to con",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-e20959eadf",
+      "title": "Public’s new trading platform is built around AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-15T16:03:16.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-f1bbc64492",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
+      "region": "global",
+      "published": "2026-12-15T13:10:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable",
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-255776c23f",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-15T12:41:58.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-5ef2b6391d",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-15T12:24:20.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-9dcaa93dc5",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
+      "region": "global",
+      "published": "2026-12-15T08:24:23.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac",
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-5d73ad21da",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T08:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-2f522bc06d",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T06:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-1d86712e64",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-14T20:41:52.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-65e7b41be4",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-14T18:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-e62c15f63e",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-14T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a1cceeb17e",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
+      "region": "global",
+      "published": "2026-12-14T17:01:57.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "sources": [
+        {
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-8e30e473a6",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "sourceId": "ars",
+      "region": "global",
+      "published": "2026-12-14T17:00:04.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-e34b8ad89b",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica AI",
+      "sourceId": "ars",
+      "region": "global",
+      "published": "2026-12-14T12:00:59.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a73fea9dd5",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
+      "region": "global",
+      "published": "2026-12-14T11:30:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "sources": [
+        {
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-30a3f80ddd",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-14T00:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+        }
+      ],
+      "score": 3
     },
     {
       "id": "n-dd3fdcd2bf",
@@ -790,528 +1305,15 @@
         }
       ],
       "score": 3
-    },
-    {
-      "id": "n-794fe3a924",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-11T19:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-efc24e4bd4",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T19:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and tex",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-5f99e11a13",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T13:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and cr",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-9495f0a81d",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T09:07:13.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain an",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-e533080a48",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-11T07:41:20.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-bf167b703a",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-11T00:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-d3d2197839",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T21:59:56.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as r",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-1af4548f91",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T21:28:16.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"reta",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-523fd81321",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T19:29:32.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users ad",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-ce562fa5c7",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-10T18:49:39.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3055b06458",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "sourceId": "ars",
-      "region": "global",
-      "published": "2026-12-10T17:25:57.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "sources": [
-        {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-68d6da4e27",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-10T16:39:55.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3640c3b7d6",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-10T16:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6eb47d8545",
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
-      "region": "global",
-      "published": "2026-12-10T14:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
-      "sources": [
-        {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-1b59877a3d",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-10T12:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/policies/au-privacy-information"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-c628b2119d",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-10T08:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-837b593280",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
-      "region": "global",
-      "published": "2026-12-10T08:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
-      "sources": [
-        {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-859dec27b4",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-09T22:30:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6c044f538a",
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
-      "region": "global",
-      "published": "2026-12-09T19:45:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
-      "sources": [
-        {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-853afa0b88",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-09T18:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3e97541311",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-09T17:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-453bff3edc",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-09T16:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-c303627dbf",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-09T09:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-bd84626e21",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "source": "Ars Technica AI",
-      "sourceId": "ars",
-      "region": "global",
-      "published": "2026-12-08T19:53:50.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "sources": [
-        {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-4b168b36d8",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source": "Ars Technica AI",
-      "sourceId": "ars",
-      "region": "global",
-      "published": "2026-12-08T17:14:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-      "sources": [
-        {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-132faca370",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-08T17:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-8bfc40e44e",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-08T08:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
-        }
-      ],
-      "score": 3
     }
   ],
   "logs": [
     "[成功] 量子位：解析 10 条",
     "[成功] 雷峰网：解析 12 条",
     "[成功] IT之家：解析 12 条",
-    "[跳过] 极客公园：This operation was aborted",
+    "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[成功] 掘金：解析 12 条",
+    "[跳过] 掘金：no items",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
