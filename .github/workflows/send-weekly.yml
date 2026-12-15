@@ -1,11 +1,11 @@
 name: 每周群发 AI 要闻周报
 
-# 每周六北京时间 09:00（UTC 01:00）生成并群发周报。
+# 每周六北京时间 09:18（UTC 01:18）生成并群发周报。刻意避开整点，降低 GitHub 高负载漏跑概率。
 # 周报脚本默认干跑：只有配置了 WECHAT_* Secrets 且环境变量 SEND=1 时才真发；
 # credentials 一律走 Secrets，不进仓库；脚本内置每月 4 次额度控制。
 on:
   schedule:
-    - cron: '0 1 * * 6'
+    - cron: '18 1 * * 6'
   workflow_dispatch:
 
 permissions:
@@ -22,12 +22,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 配置 Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: 生成周报并按需群发
         env:

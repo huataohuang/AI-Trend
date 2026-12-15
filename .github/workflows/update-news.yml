@@ -1,11 +1,13 @@
 name: 每 3 小时抓取 AI 要闻
 
-# 每 3 小时 UTC 整点触发（北京 03/06/09/12/15/18/21/00），共 8 次/天。
+# 每 3 小时触发一次，刻意避开整点：UTC 00:18/03:18/…/21:18（北京 08:18/11:18/14:18/17:18/20:18/23:18/02:18/05:18）。
+# GitHub 官方指出整点是高负载时段、排队作业可能被丢弃；改用非整点分钟可降低延迟/漏跑概率，
+# 同时提交 cron 变更也是官方给出的“schedule 停摆后重新登记”的恢复手段。
 # 全网 19 源（中国 11 + 海外 8），中文至少占一半；脚本自带失败隔离、增量累积与数据守卫。
 # 手动 Run workflow 同样执行一次抓取。
 on:
   schedule:
-    - cron: '0 */3 * * *'
+    - cron: '18 */3 * * *'
   workflow_dispatch:
 
 permissions:
@@ -22,12 +24,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: 配置 Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '24'
 
       - name: 抓取并写回新闻
         env:
