@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:18:35.238Z",
+  "updated": "2026-12-16T21:06:53.763Z",
   "windowHours": 3,
   "sources": [
     {
@@ -140,25 +140,25 @@
     "total": 60,
     "byCategory": {
       "model": 32,
-      "agent": 13,
-      "industry": 15
+      "agent": 14,
+      "industry": 14
     },
     "bySource": {
-      "IT之家": 5,
+      "IT之家": 9,
       "InfoQ中国": 8,
-      "钛媒体": 3,
+      "钛媒体": 2,
       "人人都是产品经理": 2,
-      "雷峰网": 5,
+      "雷峰网": 2,
       "掘金": 6,
       "开源中国": 1,
-      "MIT Tech Review": 4,
-      "The Verge AI": 7,
+      "WIRED AI": 2,
+      "Hacker News": 7,
+      "TechCrunch AI": 5,
+      "The Verge AI": 9,
+      "Google AI Blog": 3,
+      "MIT Tech Review": 2,
       "Ars Technica AI": 1,
-      "Hacker News": 5,
-      "WIRED AI": 1,
-      "TechCrunch AI": 6,
-      "OpenAI": 4,
-      "Google AI Blog": 2
+      "OpenAI": 1
     },
     "byRegion": {
       "cn": 30,
@@ -166,6 +166,82 @@
     }
   },
   "items": [
+    {
+      "id": "n-1c26aa9bc3",
+      "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
+      "url": "https://www.ithome.com/1/043/183.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T16:16:02.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 17 日消息，谷歌今日推出前沿网络安全模型 Gemini Titanium ，该模型专为网络防御打造，在多项安全基准测试中达到业界领先水平。随着 AI 辅助网络攻击激增，传统防御手段已难以应对自动化攻击代理，Titanium 旨在提供超越通用模型的端到端安全性能。 模型定价： 输入：每百万 Tokens 6 美元 （IT之家注：现汇率约合 40.3 元人民币） 输出：每百万 Tokens 30 美元 （现汇率约合 201.3 元人民币） Titanium",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/183.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-72f872ad4f",
+      "title": "消息称 OpenAI 上市前寻求扩大信贷额度，遭部分银行抵制",
+      "url": "https://www.ithome.com/1/043/180.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T15:32:48.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 16 日消息，据路透社今日援引知情人士消息，OpenAI 寻求在 IPO（首次公开募股）前获得更多信贷支持， 但遭到部分银行抵制 。 两名知情人士透露，OpenAI 近几周已接洽多家银行，希望扩大循环信贷额度。该公司曾在今年 3 月表示，该笔信贷额度已增至 52 亿美元 （IT之家注：现汇率约合 348.78 亿元人民币） 左右，提供银行包括摩根大通、花旗集团、高盛和摩根士丹利等。 部分银行对该计划表达担忧 ，随着投资者对长距离盈利企业愈发谨慎， 这些银行",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/180.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-fba0920b77",
+      "title": "谷歌 Android 18 系统有望向第三方 AI 助手开放“圈选搜索”、应用控制等功能",
+      "url": "https://www.ithome.com/1/043/166.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T15:16:36.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，据科技媒体 Android Authority 报道，谷歌有望在 Android 18 系统中，向第三方 AI 助手开放更多系统级权限， 让 OpenAI、Anthropic 等竞争对手也能用上 Gemini 目前独享的一些特性 。 该媒体在分析 Android 18 Beta 1 系统代码时，发现了两个尚未启用的系统角色：“默认屏幕捕获应用”“AI 助手”。前者工作方式类似谷歌的“圈选搜索”，允许用户选中屏幕上的部分内容并发送至指定应用。后",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/166.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-dcc739db59",
+      "title": "开源辅助驾驶系统 openpilot 发布十年后正式推出 1.0 版本，支持来自 26 个品牌的 335 款汽车",
+      "url": "https://www.ithome.com/1/043/165.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T15:12:17.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息， Comma.ai 是由美国知名黑客 George Hotz 在 2016 年成立的自动驾驶初创公司，其旗下开源高级驾驶辅助系统 Openpilot 在发布十年后， 正式推出了 1.0 版本 （依旧开源免费）。 据介绍，openpilot 1.0 是迄今为止最重要的 openpilot 版本，也是为在 openpilot 中实现全端到端驾驶而开展的十年项目的结晶。 在 1.0 版本中， Autospeed（原实验模式）不再处于测试阶段，而是默",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/165.htm"
+        }
+      ],
+      "score": 2
+    },
     {
       "id": "n-34eacca031",
       "title": "Adobe 推出“一键关闭生成式 AI”功能，支持 Lightroom、Photoshop",
@@ -661,80 +737,156 @@
       "score": 1
     },
     {
-      "id": "n-1fc1f4f19c",
-      "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
-      "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-16T09:56:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 当通用大模型进入机器人身体，会发生什么？ 近期，Anthropic在其官方博客上",
+      "id": "n-c8173baa7b",
+      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
+      "region": "global",
+      "published": "2026-12-16T20:45:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "sources": [
         {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3f85c92665",
-      "title": "梁文锋憋了两个月，用1214重新划定DeepSeek关键点",
-      "url": "https://www.tmtpost.com/8241887.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-16T09:55:16.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "DeepSeek V5可能马上就来了。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8241887.html"
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-2772cd4011",
-      "title": "不造机器人，靠卖数据估值 14 亿美元！27 岁科幻迷掘金新赛道",
-      "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-16T09:53:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "从1万小时到100万小时的“数据军备竞赛”，正捧出新的独角兽。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 机器人数据赛道独角兽名单再添一员。 12月9日，海外机器人数据公司Mecka AI宣布完成1.26亿美元C轮融资，估值达14亿美元，由光速创投（Lightspeed Venture Partners）领投，Intel Capital、红杉资本、SBVA、Alphabet旗下投资机构CapitalG等参与投资。 Mecka AI成立于2025年4月，两个月前刚刚完成了6000",
+      "id": "n-f48bdd6fa8",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-16T20:07:25.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 69 # Comments: 13",
       "sources": [
         {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/ai/6R0ORRrriLpOVrwG.html"
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-c0ac77c9a5",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-16T19:15:05.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 65 # Comments: 16",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-202d35a873",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-16T19:13:34.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-306d4e513a",
-      "title": "具身/ AIR周报 | 银河通用补齐自研本体，DeepSeek 加码具身智能",
-      "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-16T09:52:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "周一早8点 · 通勤8分钟读完 · 帮你判断什么值得跟进、什么可以忽略【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 01 上周最值得关注的消息 ▎ 银河通用发布自研全尺寸双足人形机器人，头部具身智能公司开始从“模型+集成”转向“全栈自控” 12月9日生态大会上，银河通用发布了此前一直缺失的自研全尺寸双足本体。此前其硬件依赖外部采购及与宇树联合研发，此次补齐意味着本体环节不再受制于人。同步升级的还有AstraBrain，推出WAM 0.5世界动作模型、URA跨本体真机强化学习（真机",
+      "id": "n-0d725b944e",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-16T18:20:59.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a",
       "sources": [
         {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/ai/8mvwMwimIPfsadho.html"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
         }
       ],
       "score": 3
+    },
+    {
+      "id": "n-b19ef37a76",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-16T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-30892329e1",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-16T16:33:19.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a08770f47e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google AI Blog",
+      "sourceId": "googleai",
+      "region": "global",
+      "published": "2026-12-16T16:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "score": 2
     },
     {
       "id": "n-81910bb475",
@@ -860,7 +1012,7 @@
       "published": "2026-12-16T11:00:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
       "sources": [
         {
           "name": "WIRED AI",
@@ -1150,158 +1302,6 @@
         {
           "name": "The Verge AI",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-f1bbc64492",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "source": "MIT Tech Review",
-      "sourceId": "mit",
-      "region": "global",
-      "published": "2026-12-15T13:10:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable",
-      "sources": [
-        {
-          "name": "MIT Tech Review",
-          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-255776c23f",
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-15T12:41:58.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-5ef2b6391d",
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-15T12:24:20.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-9dcaa93dc5",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Tech Review",
-      "sourceId": "mit",
-      "region": "global",
-      "published": "2026-12-15T08:24:23.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac",
-      "sources": [
-        {
-          "name": "MIT Tech Review",
-          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-5d73ad21da",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-15T08:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-2f522bc06d",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-15T06:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-1d86712e64",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-14T20:41:52.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Perplexity's pivot to enterprise AI is working.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-65e7b41be4",
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-14T18:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive"
         }
       ],
       "score": 3
