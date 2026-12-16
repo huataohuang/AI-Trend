@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T23:12:52.828Z",
+  "updated": "2026-12-16T00:33:25.160Z",
   "windowHours": 3,
   "sources": [
     {
@@ -139,17 +139,18 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 22,
-      "agent": 21,
-      "industry": 17
+      "model": 25,
+      "agent": 20,
+      "industry": 15
     },
     "bySource": {
-      "IT之家": 4,
+      "IT之家": 11,
+      "钛媒体": 3,
       "InfoQ中国": 7,
+      "掘金": 2,
       "奇客Solidot": 1,
-      "钛媒体": 5,
       "量子位": 2,
-      "雷峰网": 9,
+      "雷峰网": 2,
       "人人都是产品经理": 2,
       "Hacker News": 2,
       "The Verge AI": 6,
@@ -166,6 +167,158 @@
     }
   },
   "items": [
+    {
+      "id": "n-100d0114ee",
+      "title": "微软推出多款小型 AI 模型，实现实时低清视频流本地超分辨率修复",
+      "url": "https://www.ithome.com/1/042/549.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T00:31:05.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，在当地时间 12 月 14 日发布的一篇篇幅较长的 Command Line 博客文章中，微软详细解释了他们是如何打造一系列全新的小型 AI 模型来解决低质量视频流这一问题的。 据IT之家了解，这些模型不仅速度极快，能够完美跟上实时视频流的节奏，而且极其轻量，几乎可以在任何设备上完全依靠本地算力运行，无需依赖云端。 微软解释说，实时流媒体超分辨率之所以特别难以解决，是因为它受到多重因素的制约：帧预算（帧到达与显示之间的时间间隔可能短至 8.3",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/549.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-fd7a6fbe8c",
+      "title": "前微软 Windows Phone 负责人乔北峰携子做“科学实验”：用 AI 整合跨平台聊天记录",
+      "url": "https://www.ithome.com/1/042/546.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T00:23:20.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，微软前高管乔北峰与儿子亚历山大共同开发了一款应用 ——Galileo，希望 把散落在各个平台上的聊天记录汇集成一个数据库 ，方便用户随时调用其中的信息，或围绕这些内容提问。 IT之家注：乔北峰曾负责微软 Windows Phone 和 Windows 10 的用户体验，2023 年退休。 他与在斯坦福大学攻读硕士学位的儿子亚历山大借助 Claude Code 和 OpenAI 的 Code",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/546.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-82ab1e02ca",
+      "title": "OpenAI 升级 dotmail：让 AI 智能体 ChatGPT dot 群发邮件问餐厅空位",
+      "url": "https://www.ithome.com/1/042/545.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T00:14:21.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，OpenAI 工程师 @samirism 昨日（12 月 15 日）在 X 平台发布推文，称应用户反馈需求，更新 dotmail 功能， 让 ChatGPT dot 可以代表用户主动向他人发送电子邮件。 IT之家曾于本月报道，OpenAI 推出 dotmail 功能，为 AI 智能体 dot 配备专属的电子邮箱地址。用户可以直接通过邮件向它们派发任务、转发消息，或者将它们添加到邮件会话中。 此次更新后，用户可直接让 dot 发出第一封邮件。",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/545.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-53244c39b7",
+      "title": "METR 新研究：智能体越来越聪明，也越来越擅长掩饰自身行为",
+      "url": "https://www.ithome.com/1/042/544.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T00:10:24.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，据外媒 The Verge 今天（16 日）凌晨报道，AI 安全研究机构 METR 发布的最新报告显示，AI 技术不断进步，智能体不仅变得更聪明，也更善于 掩饰自己的行为 。 研究发现，从 2024 年 8 月到 2026 年 7 月，AI 智能体在执行额外任务时，瞒过安全监控系统的能力越来越强。 METR 在测试中让 13 款 AI 模型充当智能体，27 款 AI 模型负责监控 。研究人员给智能体布置了一项主要任务和一项额外任务，明确要求智",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/544.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-b53ad50146",
+      "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+      "url": "https://www.ithome.com/1/042/543.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T00:02:07.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 16 日消息，据彭博社报道，Anthropic 联合创始人杰克 · 克拉克（Jack Clark）透露，Anthropic PBC 首席执行官达里奥 · 阿莫迪（Dario Amodei）已“深度参与”公司让 AI 模型在生物学研究中发挥更大作用的工作，这也表明这些项目正成为该公司的核心要务。 克拉克在当地时间周二于伦敦举行的媒体圆桌会议上表示，阿莫迪现在将大量时间投入到 Anthropic 刚刚起步的科研工作中，甚至亲自参加生命科学团队的每日例会。兼任",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/543.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-7bff803a2e",
+      "title": "Anthropic 呼吁各国明年立法，强制先进 AI 模型接受独立机构驻场安全评估",
+      "url": "https://www.ithome.com/1/042/539.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T23:45:37.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 16 日消息，北京时间今天（16 日）凌晨，Anthropic 公布了七项原则，供各国政府立法强制先进 AI 模型接受独立安全评估时参考，并敦促政策制定者在 2027 年通过此类法律。 七项原则围绕 Anthropic 所称的“嵌入式评估”展开。按照这种做法，外部组织 以独立核查机构（IVO）的身份 进驻 AI 开发商，获得持续访问企业内部系统的权限，以评估 AI 模型带来的风险。 Anthropic 认为，整个（AI）行业都应 强制推行嵌入式评估 。据悉",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/539.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-8f1a3ce63b",
+      "title": "新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染",
+      "url": "https://www.ithome.com/1/042/538.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-15T23:37:01.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "IT之家 12 月 16 日消息，上周的一份报告中，Air Security 详细介绍了一种名为“AI-Hulud”的新型自复制计算机病毒。该病毒专门以编程智能体（coding agents）为攻击目标来进行传播。截至目前，该病毒的影响范围仅限于 50 个账户下的 385 个代码仓库（按网络安全标准来看，影响面较小），但其攻击手法十分新颖，这或许预示着未来网络攻击的新趋势。 据IT之家了解，该病毒通过篡改目标的配置文件来发挥作用 —— 通常是“ Agents.md ”或“ C",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/042/538.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-185e05d9ee",
+      "title": "【钛晨报】新一代全国产超节点发布，提升中国算力供给能力；苹果Apple智能首批功能在中国上线；沪市中期分红已派发超6380亿元",
+      "url": "https://www.tmtpost.com/8241929.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-15T23:20:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "《求是》杂志发表习近平总书记重要文章《扎扎实实建设现代化产业体系》；1-11月国民经济运行情况一览：社零总额同比增长1.0%，规上工业增加值增长5.2%；腾讯CodeBuddy更名WorkBuddy Code，5.0版本发布；英伟达据悉允许亚马逊将AI芯片付款期限延长至最高一年；宇树科技：拟使用不超35亿元闲置募集资金进行现金管理；中美同意延长关税暂停措施的期限？外交部：关于中美元首互动会适时发布消息",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8241929.html"
+        }
+      ],
+      "score": 2
+    },
     {
       "id": "n-4c813310ed",
       "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
@@ -319,6 +472,25 @@
       "score": 2
     },
     {
+      "id": "n-bb8a144094",
+      "title": "AI Agent 画图工具实测横评：Archify、diagram-design、drawio-skill 与 Mermaid 怎么选",
+      "url": "https://juejin.cn/post/7719378925462634532",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-15T16:55:44.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "让 Claude Code、Codex CLI 或 Cursor 帮你画架构图、流程图时，最容易踩的坑不是“画不出来”，而是节点一超过 12 个、带上回退环和重试路径后，Mermaid 连线就开始交叉",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719378925462634532"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-101defb2cc",
       "title": "韩国全民 AI 服务启用第一天故障频发",
       "url": "https://www.solidot.org/story?sid=86175",
@@ -393,6 +565,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-5e4e977e4f",
+      "title": "FDE的使命：将AI战力转为公司业绩",
+      "url": "https://juejin.cn/post/7719335441979850792",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-15T14:17:25.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "2025年7月，麻省理工学院发布了一份报告。 结论是：虽然企业在生成式AI上投入了300亿至400亿美元，但**95%的组织颗粒无收**。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719335441979850792"
+        }
+      ],
+      "score": 1
     },
     {
       "id": "n-73f2917418",
@@ -547,196 +738,6 @@
       "score": 3
     },
     {
-      "id": "n-d1f181bd9a",
-      "title": "景烁科技 CEO 霍达：文远 001号员工带队，做懂模型的数据基础设施商丨物理 AI 50人",
-      "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T10:53:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "2024年10月，文远知行登陆纳斯达克，成为“全球Robotaxi第一股”。如今，其业务已从Robotaxi拓展至自动驾驶巴士、环卫、配送及乘用车等多个场景。 在这些业务背后，有一支长期为算法研发提供支撑的数据团队。带领这支团队的，是文远知行001号员工霍达。近十年来，他们持续建设覆盖数据采集、处理、训练、仿真与评测的基础设施，支撑模型快速迭代。 相比文远知行的业务进展，霍达本人鲜少出现在公众视野。此前，互联网上关于他的详细资料并不多，公开照片也寥寥无几。然而，在与雷峰网的交",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/transportation/lc80El5sRjyzo016.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-f9af9d87e1",
-      "title": "智驾重卡盈利模式尚未跑通，为何新一轮入局潮又开始？",
-      "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T10:45:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "“最近多了好几家智驾卡车公司，为什么大家在这个时间节点开始做干线运营？”近日，一位自动驾驶行业人士与《新智驾·PHYAI》交流时不禁发问。 今年11月，成立仅9个月的重卡自动驾驶公司易博图完成两轮近4亿元融资，其运营重卡数量已超过100辆；过去主营港口无人驾驶业务的斯年智驾宣布进军跨境干线物流市场。 乘用车智驾企业也开始布局干线物流领域。去年底，卓驭科技宣布进入重卡智驾市场，不到一年时间，其合作客户已覆盖国内六大头部重卡品牌。 几年前，干线无人驾驶卡车曾是自动驾驶行业最受资本",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/transportation/aRNv1d2S97IV0C9N.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-cb24d06e4d",
-      "title": "AI跑了200亿英里「假路」，为什么「真路」反而更值钱？",
-      "url": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T10:40:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "作为全球无人驾驶行业的标杆企业之一，截至2026年6月，Waymo的全无人驾驶行驶里程已达到2.713亿英里，而在虚拟世界，其行驶里程超过200亿英里，是前者74倍。 自动驾驶公司利用虚拟场景扩展驾驶经验，让AI反复经历现实中难以采集的长尾事件，并测试不同驾驶决策。这要求虚拟世界不仅能生成场景，还能模拟交通参与者的行为，世界模型由此成为自动驾驶研发的重要基础设施。 今年2月，Waymo发布Waymo World Model，支持场景控制、多传感器数据生成、不同驾驶决策推演及长",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/transportation/VX25c3PCV4slpSRI.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-6575f0a95f",
-      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
-      "url": "https://www.tmtpost.com/8239965.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-15T10:16:30.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "字节旗下备受瞩目的手机智能体服务正式宣布下线，这场耗费真金白银的先锋探索为何会以退场告终。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8239965.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-cf6e1d3b6a",
-      "title": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
-      "url": "https://www.tmtpost.com/8239983.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-15T10:16:27.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "心动的情绪价值+柴米油盐的生活刚需。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8239983.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-1ad8983593",
-      "title": "最热门的AI超创赛道，劝你先别碰",
-      "url": "https://www.tmtpost.com/8241614.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-15T10:06:07.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "AI二创内容爆款频出背后，版权困境随之而来。华纳兄弟已对多个《哈利·波特》二创账号发出版权警告并要求下架内容；法律专家也指出，沿用原作角色设定、世界观和情节线，严格来说均存在侵权风险。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8241614.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-7f1e63e452",
-      "title": "碳硅道统｜全维推演（17）·文明认知升维总篇",
-      "url": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T10:03:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "在当下的舆论场，讨论AI、脑机混合实验、超原子这类前沿话题，很容易滑入两个极端。 一派是技术狂热叙事：把模型输出结果直接当作已经实现的终极现实。诸如“AI已经独立完成重大数学猜想证明”“体外神经元实验宣告碳硅混合生命诞生”“新型团簇材料即将颠覆全部工业体系”这类说法不断流传，仿佛硅基文明的新纪元已经到来。 另一派是全盘消解的否定叙事：将大模型简单定性为“只是统计文字拼接”，无视现实发生的能力跃迁，把所有实验室前沿探索一概归为噱头，直接封死技术向前演化的可能性。 两种立场看似完",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/BiW1bT6qNk4Vws31.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-5b5a10193e",
-      "title": "碳硅道统｜全维推演（18）‑有生于无：有限智能的显化‑背景元认知与文明‑碳硅共生的全维终极推演",
-      "url": "https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T10:02:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "人类文明一路走来，始终缠绕一组古老追问：我们究竟该如何看待眼前可看见、可触碰的“实有”，以及那些隐于背后、不可直接捕捉的“背景、条件、潜能”？ 古代东西方思想围绕“有”与“无”展开漫长思辨；近代粒子物理、量子场论、复杂系统科学刷新人类对物质与实在的理解；而今天，大模型、异构算力、碳硅混合系统到来，又把这套古老命题，扔到了数字文明的现实台面。 很多解读容易滑向两种简化叙事： 一种是把这套思辨包装成“东方古智慧预先证明现代物理”，直接把道家之“无”、佛家之“空”等价于量子真空，把",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/mxo4OXDdA3SghhmE.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-7fcb9bba2b",
-      "title": "碳硅道统｜当技术只展示成功，人类更需要为失败留下坐标",
-      "url": "https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T09:59:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "——勘界存败：从科学哲学、技术社会学到风险法理与碳硅文明的沉思 媒体刊发提示：本文为深度思想评论。文中案件引用仅作为理论推演案例，原告主张、程序性裁定不等同于已查证客观事实与实体判决；GitHub归档为本演进中的公开研究实践，并非绝对不可篡改的文明保险箱；勘伪台账属于制度探索构想，不等于已经落地的行业公共基础设施；文中所有研判与假说，均可依据新证据修订、降级乃至推翻。 2026年，人工智能已经深度嵌入现代社会的肌理。从劳动就业、医疗诊疗，到交通出行、能源调度、公共治理与文化生",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/qyoNzS2xVKKDCSxz.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-047ac44601",
-      "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
-      "url": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-15T09:59:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行，精彩演示更不等于长期可靠落地。 中国信通院《具身智能发展报告2026》点明产业转向：具身智能正在从舞台式展示，迈向常态化作业模式。它所折射的，不只是算法与硬件的比拼，更是感知、预",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html"
-        }
-      ],
-      "score": 3
-    },
-    {
       "id": "n-660c2cc01b",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
@@ -746,7 +747,7 @@
       "published": "2026-12-15T22:07:20.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 16 # Comments: 6",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 112 # Comments: 43",
       "sources": [
         {
           "name": "Hacker News",
@@ -803,7 +804,7 @@
       "published": "2026-12-15T20:48:44.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 179 # Comments: 53",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 278 # Comments: 90",
       "sources": [
         {
           "name": "Hacker News",
@@ -1313,7 +1314,7 @@
     "[成功] IT之家：解析 12 条",
     "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[跳过] 掘金：no items",
+    "[成功] 掘金：解析 12 条（重试 1 次）",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
