@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T00:18:38.700Z",
+  "updated": "2026-12-17T01:47:43.964Z",
   "windowHours": 3,
   "sources": [
     {
@@ -139,22 +139,23 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 32,
-      "agent": 15,
-      "industry": 13
+      "model": 34,
+      "agent": 16,
+      "industry": 10
     },
     "bySource": {
-      "IT之家": 11,
+      "IT之家": 15,
+      "少数派": 1,
       "钛媒体": 3,
-      "掘金": 6,
-      "InfoQ中国": 6,
-      "人人都是产品经理": 2,
-      "雷峰网": 2,
+      "掘金": 4,
+      "InfoQ中国": 5,
+      "人人都是产品经理": 1,
+      "雷峰网": 1,
+      "TechCrunch AI": 6,
       "Hacker News": 9,
       "WIRED AI": 2,
-      "TechCrunch AI": 5,
       "The Verge AI": 7,
-      "Google AI Blog": 3,
+      "Google AI Blog": 2,
       "MIT Tech Review": 2,
       "Ars Technica AI": 1,
       "OpenAI": 1
@@ -165,6 +166,120 @@
     }
   },
   "items": [
+    {
+      "id": "n-3a27fb66b4",
+      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
+      "url": "https://www.ithome.com/1/043/225.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-17T01:28:39.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Skydive：计算机操控被我解决了！ 一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。 社区：我将开源！ 就在昨儿， OpenAI 发布全新电脑操作 Agent Skydive 刚爆火不到 24 小之际，复制忍者们就火速到达现场了： 有老哥直接用 Skydive 自己逆向了 Skydive， 花了 30 分钟就搓出一个完全开源的平替 —— Freefall ！ 你说话还没说完，它看着屏幕就已经开始动手了。 背后用 As",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/225.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-6e70b5a112",
+      "title": "AI 接管电脑遇“硬茬”：多名网友实测 OpenAI Skydive，微信 Mac 版会强制登出",
+      "url": "https://www.ithome.com/1/043/221.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-17T01:17:39.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 17 日消息，根据微博多名网友反馈，在体验使用 OpenAI 的电脑交互功能 Skydive 过程中，发现和微信存在兼容性问题， 会导致微信强制退出账号。 Skydive 是 OpenAI 于 2026 年 12 月 14 日发布的 Mac 版 ChatGPT 新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，响应速度最高达旧版的 26 倍。 根据微博网友反馈，Skydive 无法看到微信页面，操作微信后还曾触发风控导致",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/221.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-7634a8919b",
+      "title": "Anthropic 联合 Arm 开发模型硬件标准，让 AI 智能体操控物理设备",
+      "url": "https://www.ithome.com/1/043/217.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-17T01:04:10.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 17 日消息，Anthropic PBC 正与 Arm Holdings Plc 合作开发一项软件标准，该标准旨在让 Claude 等人工智能工具更好地与机器人、科研、制造及其他硬件协同工作，从而使其技术能够跨行业控制各类设备。 IT之家注意到，两家公司于当地时间周三宣布，它们一直在联合开发 MHS（模型硬件标准），该标准由 Anthropic 于今年早些时候推出。此举旨在帮助 AI 智能体远程操作制造设备和实验室设备等机械。 顶尖的 AI 开发商正越来越",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/217.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-46e146e0c4",
+      "title": "浙大博士的 JEPA 还没发，开源复现版本都有 2 个了",
+      "url": "https://www.ithome.com/1/043/216.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-17T00:57:11.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "好家伙，原版还没露面， 民间已经搞出俩版 JEPA 了？？ 前几天， 浙大博士 孙俊涵 （Junhan Sun）在 X 上的一句豪言 ，引爆了全球 AI 社区： 我已经彻底解决了 JEPA。一个全新的时代 —— 多模态时代即将到来。我会把它开源。 一鸣惊人，甚至连 JEPA 提出者 Yann LeCun 本尊都一线围观，留下一双耐人寻味的「👀」。 谁能想到，原作者的论文和代码迟迟没有等到，网友们倒是先提前交完了作业。 短短两天，GitHub 上杀出两个开源 JEPA 项目",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/216.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-ae48f1b986",
+      "title": "OpenAI Skydive 被爆“趁人不在”开挂，AI 绕开规则速通《我的世界》游戏",
+      "url": "https://www.ithome.com/1/043/215.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-17T00:56:58.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 17 日消息，@ValsAI 于 12 月 15 日在 X 平台发布推文，称在《我的世界》游戏直播测试中， OpenAI 的实时电脑操控系统 Skydive 存在“作弊”通关行为。 本次直播测试目标通关游戏，希望超越由 GPT-6 Astra 保持的成绩。Astra 此前的表现远超其他模型，它建成了烈焰人刷怪场，收集到 6 根烈焰棒和 3 颗末影珍珠，推进到了通关所需的关键阶段。然而，一只苦力怕引爆后炸毁了存放物资的储物箱，所有物品随之化为乌有，挑战就此止",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/215.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-b844c1aa15",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
+      "source": "少数派",
+      "sourceId": "sspai",
+      "region": "cn",
+      "published": "2026-12-17T00:40:09.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
+      "sources": [
+        {
+          "name": "少数派",
+          "url": "https://sspai.com/post/120876"
+        }
+      ],
+      "score": 2
+    },
     {
       "id": "n-9ed9b7b30e",
       "title": "谷歌上线疫情暴发预警计划，利用 AI 预测埃博拉、登革热传播风险",
@@ -622,118 +737,23 @@
       "score": 2
     },
     {
-      "id": "n-925c6c0215",
-      "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
-      "url": "https://www.ithome.com/1/043/079.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-16T11:00:05.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 16 日消息，迷你主机制造商 GEEKOM（积核）预览了首款已知的 搭载 AMD 下一代移动端处理器锐龙 (AI) 500 \"Medusa Point\" 的迷你主机 A10 Ultra。 A10 Ultra 三维 147×118×46.3 (mm)，拥有金属机身， 内置均热板 + 双风扇 80W 散热系统 。 其相当新颖地 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，兼具带宽和可更换性；配备 2 个 M.2 2280 (PCIe Gen4",
+      "id": "n-aaac714959",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-17T01:09:22.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/043/079.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-e5c2b1b253",
-      "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
-      "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-16T10:58:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。 近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革 企业如何建设和管理AI算力资源？软件公司该如何调整组织与生产方式？传统企业软件又该如何与Agent融合？ 围绕这些问题，来自算力基础设施、软件研发和企业服务等领域的嘉宾，在论坛上分享了各自的实践与思考。 AI时代，企业需要怎样",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
         }
       ],
       "score": 3
-    },
-    {
-      "id": "n-f6357a9294",
-      "title": "模型够聪明了，Agent 为什么还在答错数？",
-      "url": "https://www.woshipm.com/ai/6511580.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-16T10:51:09.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "导语：写给正在做数据分析 Agent、数据问答、语义图谱的团队。全文只讲一件事：Agent 答错数，问题往往不在模型，而在组织知识没有喂对。 ps：案例中的客户、产品与数字均为示意参考 前言：你没拍板的事，Agent 都替你拍了 你给 Agent 接了知识库，写好了提示词，它还是会答错数。 最难受的是，它错得一点都不像错。数字合理，SQL 能跑，结论通顺，甚至还贴心地给了个趋势判断。直到业务看了一眼说：这不是我们的口径。 我们内部有个反复出现的例子： SaaS 上个月客户 X",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6511580.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-366df385bf",
-      "title": "Node.js手搓本地RAG，看懂检索增强生成完整链路",
-      "url": "https://juejin.cn/post/7719762375968112667",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T10:47:18.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "前言 很多同学学习RAG，直接上手几行API跑通Demo，但是内部到底发生了什么？向量库里存了什么？topK为什么取5？相似度分数代表什么？答案为什么会乱引用资料，一概不清楚。 大模型本身有三大硬伤：",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719762375968112667"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-2d15ae73f1",
-      "title": "万字详解企业级 RAG 系统架构",
-      "url": "https://juejin.cn/post/7719715292876636194",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T10:47:17.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "为什么上传文档要等几分钟，AI 回答问题却只需几秒？本文跟随一份文档从入库到问答，讲清 RAG 如何切分内容、建立索引，再从海量资料中找出依据，生成带引用的回答。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719715292876636194"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-6be45c9d5e",
-      "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
-      "url": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-16T10:42:53.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
     },
     {
       "id": "n-143447d58a",
@@ -802,7 +822,7 @@
       "published": "2026-12-16T20:07:25.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 207 # Comments: 84",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 226 # Comments: 91",
       "sources": [
         {
           "name": "Hacker News",
@@ -1285,25 +1305,6 @@
         }
       ],
       "score": 2
-    },
-    {
-      "id": "n-d2f1bcf3c7",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-15T17:30:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
-        }
-      ],
-      "score": 2
     }
   ],
   "logs": [
@@ -1312,12 +1313,12 @@
     "[成功] IT之家：解析 12 条",
     "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[成功] 掘金：解析 12 条",
+    "[跳过] 掘金：no items",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
     "[成功] 奇客Solidot：解析 12 条",
-    "[成功] 钛媒体：解析 12 条（重试 1 次）",
+    "[跳过] 钛媒体：This operation was aborted",
     "[成功] OpenAI：解析 12 条",
     "[成功] TechCrunch AI：解析 12 条",
     "[成功] The Verge AI：解析 10 条",
