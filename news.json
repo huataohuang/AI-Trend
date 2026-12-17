@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:06:53.763Z",
+  "updated": "2026-12-17T00:18:38.700Z",
   "windowHours": 3,
   "sources": [
     {
@@ -140,21 +140,20 @@
     "total": 60,
     "byCategory": {
       "model": 32,
-      "agent": 14,
-      "industry": 14
+      "agent": 15,
+      "industry": 13
     },
     "bySource": {
-      "IT之家": 9,
-      "InfoQ中国": 8,
-      "钛媒体": 2,
+      "IT之家": 11,
+      "钛媒体": 3,
+      "掘金": 6,
+      "InfoQ中国": 6,
       "人人都是产品经理": 2,
       "雷峰网": 2,
-      "掘金": 6,
-      "开源中国": 1,
+      "Hacker News": 9,
       "WIRED AI": 2,
-      "Hacker News": 7,
       "TechCrunch AI": 5,
-      "The Verge AI": 9,
+      "The Verge AI": 7,
       "Google AI Blog": 3,
       "MIT Tech Review": 2,
       "Ars Technica AI": 1,
@@ -166,6 +165,101 @@
     }
   },
   "items": [
+    {
+      "id": "n-9ed9b7b30e",
+      "title": "谷歌上线疫情暴发预警计划，利用 AI 预测埃博拉、登革热传播风险",
+      "url": "https://www.ithome.com/1/043/199.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T23:46:34.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 17 日消息，当地时间 12 月 16 日，谷歌研究院推出 Outbreak Resilience 疫情暴发预警计划，将谷歌地球 AI 模型应用于疫情防控，并公布了刚果（金）、马拉维和巴西卫生机构的初步应用成果。 谷歌与刚果（金）国家生物医学研究所（INRB）旗下的疫情建模与情报部门合作，使用仍处于实验阶段的全球预测引擎每周开展一次预测。5 轮预测下来，前 10 位召回率（Recall@10）达到 83.3%。 在 18 个新出现疫情的卫生区中，有 15",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/199.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-7f72fc6a3a",
+      "title": "IT早报 1217：特朗普称美愿对华出口更多芯片；GPT-6.3 Astra 20 分钟还原碎纸；比亚迪第三代秦 PLUS EV 9.69 万起上市...",
+      "url": "https://www.ithome.com/1/043/195.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T23:24:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 17 日星期四，今天的重要科技资讯有： 1. 特朗普：美国愿向中国出口更多芯片 据央视新闻报道，当地时间 12 月 15 日晚，国家主席习近平在迈阿密多拉尔庄园应邀出席美国总统特朗普举行的晚宴，两国元首就中美关系及共同关心的问题深入交换意见，达成重要共识。特朗普表示美国愿向中国出口更多芯片。双方同意在芯片领域开展合作，实现互利共赢。>> 查看详情 2. OpenAI 最强 AI 模型再秀惊人能力，GPT-6.3 Ast",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/195.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-af6efdbdcc",
+      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件，冲刺春季上市",
+      "url": "https://www.ithome.com/1/043/194.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-16T23:21:16.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 17 日消息，据《The Information》当地时间周三报道，OpenAI 高管曾讨论过最早在 2 月下旬提交 IPO 文件，以便为春季上市做好准备。 不过，知情人士消息还称，这家 ChatGPT 开发商的管理层仍在评估多个时间表和方案，且随着宏观经济环境和股市情绪的变化，任何时间表都可能迅速发生变动。 今年 6 月，该公司已向监管机构秘密提交了 IPO 文件，这大约是在竞争对手 Anthropic 采取同样举措一周之后。Anthropic 已于上个",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/194.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-c7323383dc",
+      "title": "【钛晨报】事关稳市、服务、严监管，三大交易所集体发声；股价首次跌破1元，华谊兄弟拉响退市警报；寒武纪回应“小作文”：公司经营、研发工作有序推进",
+      "url": "https://www.tmtpost.com/8243787.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-16T23:20:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "百度回应文心智能体平台将停运；爱奇艺拟实施1拆20 ADS反向拆分；中兴通讯拟向长鑫香港发行1.48亿股新H股用于算力研发；苹果国行iPhone支持地震预警；Optimus被曝明年上岗清洁Cybercab；存储芯片价格2028年或迎拐点，DRAM价格预计涨超300%；充电宝乘机新规征求意见，旧的还能上飞机吗？专家解读。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8243787.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-457a7f43ec",
+      "title": "大模型越来越强，我们还需要 Agent 吗？",
+      "url": "https://juejin.cn/post/7719776017950670882",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-16T16:47:59.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "从 Prompt Engineering 到 Context Engineering，再到 Harness Engineering，我们曾经依赖的部分工程能力，正在被大模型与厂商平台逐渐吸收。当开发成",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719776017950670882"
+        }
+      ],
+      "score": 1
+    },
     {
       "id": "n-1c26aa9bc3",
       "title": "谷歌发布 Gemini Titanium 前沿网络安全模型：Chrome 漏洞发现量达竞品 5 倍，实行定向审查准入",
@@ -203,6 +297,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-6953b45269",
+      "title": "静态 UI 已死：把这 13 个动效仓库交给你的智能体",
+      "url": "https://juejin.cn/post/7719736821845704745",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-16T15:26:40.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "一、先看全貌：13 个仓库速览（按 star 排序） # 项目 Star（12-16） 创建 一句话定位 官网 1 juliangarnier/anime 75,918 2016-03-13 轻量 J",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719736821845704745"
+        }
+      ],
+      "score": 1
     },
     {
       "id": "n-fba0920b77",
@@ -262,6 +375,25 @@
       "score": 2
     },
     {
+      "id": "n-e1262642b7",
+      "title": "终于有国产 Flash 模型能直接生成 3D 和视频了",
+      "url": "https://juejin.cn/post/7719770507373150248",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-16T14:30:24.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "从手绘户型图到交互式 3D 网页，再到《一滴水的一生》，我用商汤 SenseNova 6.9 Flash 实测了 3D 创作和代码生成视频。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719770507373150248"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-df3e6c6954",
       "title": "地平线发布具身智能体框架 HoloAgent-1，支持 Harness 递归自改进与多机协作",
       "url": "https://www.ithome.com/1/043/158.htm",
@@ -298,6 +430,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-9ba8c01d38",
+      "title": "多 Agent 别互报状态：程序记账后查询 31 秒变 18 毫秒",
+      "url": "https://juejin.cn/post/7719725334859497482",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-16T14:08:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "多 Agent 协作卡在状态记错了地方：进度、改动、测试结果让程序记账，AI 只做没标准答案的判断，同一项统计查询从 31 秒降到 18 毫秒。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719725334859497482"
+        }
+      ],
+      "score": 1
     },
     {
       "id": "n-4e6c8533dc",
@@ -585,160 +736,27 @@
       "score": 2
     },
     {
-      "id": "n-75985731c3",
-      "title": "意法扩大同亚马逊 AWS 合作：第二笔数十亿美元订单聚焦激光器",
-      "url": "https://www.ithome.com/1/043/070.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-16T10:38:57.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 16 日消息，STMicroelectronics（意法半导体）当地时间今日宣布进一步深化与 AWS（亚马逊云科技）的战略合作，两家企业签署了第二份价值数十亿美元的商业协议。 根据新的协议， 意法将为 AWS 开发和大规模供应用于 AI 数据中心光互连的磷化铟 (InP) 连续波激光器 ；意法还向 AWS 进一步授予 1,360 万股普通股的认股权证，初始行权价格为每股 40.7966 美元。 IT之家注意到，意法与 AWS 双方在今年 2 月签署的 首份",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/043/070.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-949f9f1e6f",
-      "title": "Pi 架构设计：一个成熟 Agent Harness 是如何分层与解耦的",
-      "url": "https://juejin.cn/post/7719746903054745619",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T10:30:35.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Pi 的定位是\"极简\"：核心只内置 read、write、edit、bash 四个工具，终端里一条命令就能跑。 但打开它的源码目录，是另一幅景象：pi-ai、pi-agent-core......",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719746903054745619"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-347476f8c6",
-      "title": "千问办公上线“应用”与生态开放平台，想让 Agent 直接站进 SaaS 的业务现场",
-      "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-16T10:27:21.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/ScrTKwjx6j7iA5guWtl6?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-bc5c7cf4ec",
-      "title": "具身智能爆发，国产算力能否撑起机器人的“虚拟训练场”？",
-      "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-16T10:16:31.000Z",
+      "id": "n-143447d58a",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-16T23:28:40.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or",
       "sources": [
         {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/ZMwLTJAT6ToRKYfszb2E?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-389e895772",
-      "title": "GitHub 上 2.3 万人 Star，这个开源的 AI 智能体更新了。",
-      "url": "https://juejin.cn/post/7719674567799980067",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T10:05:13.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "MaxKB 在 GitHub 上已经有 2.33 万个 Star 了。 这是个开源的企业级智能体平台。你可以用它给自己的产品搭个 AI 客服。 平时写的产品文档、整理的常见问题，导入 MaxKB 就能",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719674567799980067"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-59b5515d72",
-      "title": "RAG 到底怎么工作？从 Embedding 到生成答案，一次讲透",
-      "url": "https://juejin.cn/post/7719755498035904550",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T10:02:46.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "不依赖 LangChain / LlamaIndex，从 Embedding、切块、向量库到生成答案，手搓一个能跑的最小 RAG。包含完整代码、实测结果和上线前的踩坑清单。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719755498035904550"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-f2adb3b0b4",
-      "title": "告别配置地狱：用 Magpie 一站式搞定所有 AI Agent 的模型与订阅",
-      "url": "https://juejin.cn/post/7719714858833084425",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-16T09:59:27.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "最近发现了一款开源神器 [Magpie]https://usemagpie.ai/zh/，GitHub 仓库(https://github.com/yetone/magpie）……",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7719714858833084425"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-9a749f0336",
-      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
-      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "region": "cn",
-      "published": "2026-12-16T09:56:32.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "一张表格里能挖出的信息，往往不只在数字上。 同样是给一笔新交易判风险，表格里那几个字段本身说明不了太多。真正决定判断的是表外的知识：这一列记的是什么、什么样的情况意味着可疑、银行的规则上周改过哪一条。人做这种事的时候脑子里装着这些，模型却通常只能看见表。 NVIDIA 在 12 月 15 日发布了一个叫 Kumo-Lab...",
-      "sources": [
-        {
-          "name": "开源中国",
-          "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model"
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50927814"
         }
       ],
       "score": 1
     },
     {
       "id": "n-c8173baa7b",
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
       "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "source": "WIRED AI",
       "sourceId": "wired",
@@ -756,6 +774,25 @@
       "score": 2
     },
     {
+      "id": "n-2069b4b476",
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-16T20:19:19.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Article URL: https://arxiv.org/abs/2612.21142 Comments URL: https://news.ycombinator.com/item?id=50925475 Points: 11 # Comments: 0",
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://arxiv.org/abs/2612.21142"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-f48bdd6fa8",
       "title": "Gemini Live 1 and Gemini Live Duplex 1",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
@@ -765,7 +802,7 @@
       "published": "2026-12-16T20:07:25.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 69 # Comments: 13",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 207 # Comments: 84",
       "sources": [
         {
           "name": "Hacker News",
@@ -784,7 +821,7 @@
       "published": "2026-12-16T19:15:05.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 65 # Comments: 16",
+      "summary": "Article URL: https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html Comments URL: https://news.ycombinator.com/item?id=50924467 Points: 122 # Comments: 75",
       "sources": [
         {
           "name": "Hacker News",
@@ -1267,44 +1304,6 @@
         }
       ],
       "score": 2
-    },
-    {
-      "id": "n-45e4e0884a",
-      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-15T16:30:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to con",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-e20959eadf",
-      "title": "Public’s new trading platform is built around AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-15T16:03:16.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform"
-        }
-      ],
-      "score": 3
     }
   ],
   "logs": [
@@ -1313,12 +1312,12 @@
     "[成功] IT之家：解析 12 条",
     "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[跳过] 掘金：no items",
+    "[成功] 掘金：解析 12 条",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
     "[成功] 奇客Solidot：解析 12 条",
-    "[成功] 钛媒体：解析 12 条",
+    "[成功] 钛媒体：解析 12 条（重试 1 次）",
     "[成功] OpenAI：解析 12 条",
     "[成功] TechCrunch AI：解析 12 条",
     "[成功] The Verge AI：解析 10 条",
