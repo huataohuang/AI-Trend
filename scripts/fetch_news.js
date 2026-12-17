@@ -3,7 +3,7 @@
  * AI 新闻聚合 · 生产级抓取脚本
  *
  * 运行：node scripts/fetch_news.js
- * 由 GitHub Actions 每 3 小时触发（也可本地手动运行）。
+ * 由 GitHub Actions 每 12 小时触发（也可本地手动运行）。
  *
  * 设计要点：
  *  1. 真实抓取：官方博客 / 技术媒体标准 RSS / Atom，无写死新闻。
@@ -282,7 +282,7 @@ async function fetchWithRetry(src) {
 
   const payload = {
     updated: now.toISOString(),
-    windowHours: 3,
+    windowHours: 12,
     sources: SOURCES.map(s => ({ id: s.id, name: s.name, url: s.url, kind: s.kind, region: s.region })),
     stats, items: finalItems, logs: log
   };

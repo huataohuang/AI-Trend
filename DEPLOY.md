@@ -13,18 +13,20 @@ ai-news-monitor/
 ├── weekly-preview.html              ← 每周周报预览（脚本自动生成）
 ├── wechat-send-log.json             ← 群发额度记录（仅月份/次数/时间，无凭证）
 ├── scripts/
-│   ├── fetch_news.js                ← 每 3 小时抓取脚本
+│   ├── fetch_news.js                ← 每 12 小时抓取脚本
 │   └── send_weekly.js               ← 每周周报生成/群发脚本
 ├── .github/workflows/
-│   ├── update-news.yml              ← 每 3 小时抓取并提交
+│   ├── update-news.yml              ← 每 12 小时抓取并提交（备份触发）
 │   └── send-weekly.yml              ← 每周六生成周报并按需群发
 └── DEPLOY.md
 ```
 
+> 实际定时的主力是 `cloudflare-scheduler/`（Cloudflare Worker，每 12 小时 UTC 00:18/12:18 派发 workflow_dispatch），因为 GitHub 原生 schedule 曾长期不触发。上面 `.github/workflows/update-news.yml` 的 schedule 作为备份。
+
 ## 数据流（全部真实，无写死新闻）
 
-1. `update-news.yml` 每 3 小时 UTC 整点触发 → 运行 `fetch_news.js`。
-2. 脚本并发抓 8 个实测可达的 RSS/Atom 源，单源超时 15s、失败重试 1 次；失败源跳过并记日志。
+1. 每 12 小时触发一次（UTC 00:18/12:18 = 北京 08:18/20:18，避开整点）→ 运行 `fetch_news.js`。降低频率是为了避免对信源站高频请求被判定为攻击行为。Worker 派发前会检查 news.json 若 12 小时内已更新则跳过。
+2. 脚本并发抓 19 个实测可达的 RSS/Atom 源（中国 11 + 海外 8），单源超时 15s、失败重试 1 次；失败源跳过并记日志。
 3. AI 相关性过滤 + 三类关键词分类 + URL/标题相似度去重（同事件多源合并）+ 7 天时间窗。
 4. 新结果 + 上次条目增量合并（个别源临时失败不让内容骤减），取前 60 条原子写回 `news.json`；**用户端与看板最多展示 20 条**（页面内 `DISPLAY_LIMIT` 常量），周报精选 6 条。
 5. 有变化则 commit + push，触发 Pages 重新发布 → 用户端页面读到最新 `news.json`。

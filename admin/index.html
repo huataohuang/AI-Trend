@@ -169,7 +169,7 @@
 
 <div class="view on" id="view-dashboard">
   <section class="hero">
-    <div class="eyebrow">每 3 小时抓取 · 三类聚合 · 服务号周报</div>
+    <div class="eyebrow">每 12 小时抓取 · 三类聚合 · 服务号周报</div>
     <h1>AI 要闻，<br>每三小时自动更新</h1>
     <p class="sub">聚合厂商官方博客与技术媒体，按大模型研发、智能体应用、行业应用三类归档。同事件多源合并，用户随时在看板读最新，服务号每周群发一条精选周报。</p>
     <div class="syncbar">
@@ -177,7 +177,7 @@
       <span class="sep"></span>
       <span class="sync-item">上次抓取 <b class="num" id="lastSync">—</b></span>
       <span class="sep"></span>
-      <span class="sync-item">下次 <b class="num" id="nextSync">+3 小时</b></span>
+      <span class="sync-item">下次 <b class="num" id="nextSync">+12 小时</b></span>
       <span class="sep"></span>
       <button class="btn btn-primary" id="syncBtn">立即抓取</button>
     </div>
@@ -228,8 +228,8 @@
     </section>
 
     <section class="card panel">
-      <div class="panel-head"><div><h2 class="panel-title">抓取规则</h2><div class="panel-sub">每 3 小时一次，失败可重试</div></div><span class="tag ok">已启用</span></div>
-      <div class="setting"><div><div class="k">抓取频率</div><div class="v">每 3 小时一次，每日 8 次（0/3/6/9/12/15/18/21 点）</div></div><span class="badge">8 次/天</span></div>
+      <div class="panel-head"><div><h2 class="panel-title">抓取规则</h2><div class="panel-sub">每 12 小时一次，失败可重试</div></div><span class="tag ok">已启用</span></div>
+      <div class="setting"><div><div class="k">抓取频率</div><div class="v">每 12 小时一次，每日 2 次（08:18 / 20:18，避开整点）</div></div><span class="badge">2 次/天</span></div>
       <div class="setting"><div><div class="k">单源失败</div><div class="v">跳过该源，其余继续；全失败则保留上次数据</div></div><button class="toggle on" data-cfg="failsoft"></button></div>
       <div class="setting"><div><div class="k">失败重试</div><div class="v">30 分钟后重试，最多 2 次</div></div><button class="toggle on" data-cfg="retry"></button></div>
       <div class="setting"><div><div class="k">保留窗口</div><div class="v">7 天内条目参与聚合</div></div><input type="number" value="7" min="1" max="30" id="keepDays"></div>
@@ -249,7 +249,7 @@
 
     <section class="card panel">
       <div class="panel-head"><div><h2 class="panel-title">推送规则</h2><div class="panel-sub">认证服务号 · 每月 4 条群发额度内</div></div><span class="tag ok">自动发布中</span></div>
-      <div class="setting"><div><div class="k">H5 看板</div><div class="v">挂服务号菜单，每 3 小时随抓取更新，用户随时看</div></div><span class="tag ok">实时</span></div>
+      <div class="setting"><div><div class="k">H5 看板</div><div class="v">挂服务号菜单，每 12 小时随抓取更新，用户随时看</div></div><span class="tag ok">实时</span></div>
       <div class="setting"><div><div class="k">服务号群发</div><div class="v">每周 1 条「AI 要闻周报」，本月 4 条额度内</div></div><span class="badge">1 / 4</span></div>
       <div class="setting"><div><div class="k">不做每日推送</div><div class="v">订阅通知一次性需逐次授权，长期订阅类目不符</div></div><span class="badge">已定</span></div>
       <div class="setting"><div><div class="k">推送对象</div><div class="v">按标签分组：客户 / 内部销售</div></div><button class="btn btn-ghost" id="groupBtn">管理分组</button></div>
@@ -257,7 +257,7 @@
         <button class="btn btn-primary" id="previewBtn" style="flex:1">预览推送卡片</button>
         <button class="btn btn-ghost" id="publishBtn">发布说明</button>
       </div>
-      <div class="notice"><b>已定方案：</b>抓取 8 次/天全部进 H5 看板；服务号只做每周群发周报，从一周抓取里精选。用户要看最新，点菜单进看板即可。</div>
+      <div class="notice"><b>已定方案：</b>抓取 2 次/天（每 12 小时）全部进 H5 看板；降低频率避免对信源站高频请求被判定为攻击行为。服务号只做每周群发周报，从一周抓取里精选。用户要看最新，点菜单进看板即可。</div>
     </section>
   </div>
 
@@ -285,7 +285,7 @@
           <div class="phone-hero">◎</div>
           <div class="subscribe-body">
             <div class="t">AI 要闻聚合</div>
-            <div class="d">关注后点菜单「AI 要闻」进入看板，每 3 小时更新；每周六收到一条精选周报。</div>
+            <div class="d">关注后点菜单「AI 要闻」进入看板，每 12 小时更新；每周六收到一条精选周报。</div>
             <button class="subscribe-btn" id="subBtn">关注服务号</button>
             <div class="d" style="margin:12px 0 0">关注人数以微信公众平台后台为准</div>
           </div>
@@ -328,7 +328,7 @@
         <div class="setting"><div><div class="k">后台（规则配置页）</div><div class="v">信源开关、抓取频率、分类、推送策略</div></div><span class="badge">运营可见</span></div>
         <div class="setting"><div><div class="k">用户端（微信服务号）</div><div class="v">菜单进看板读最新，每周一条精选周报</div></div><span class="badge">用户可见</span></div>
       </div>
-      <div class="notice" style="margin-top:0"><b>说明：</b>抓取 8 次/天的结果全部进 H5 看板，用户点菜单随时看；服务号只做每周群发周报，每月 4 条额度内，不做每日推送。</div>
+      <div class="notice" style="margin-top:0"><b>说明：</b>抓取 2 次/天（每 12 小时）的结果全部进 H5 看板，用户点菜单随时看；服务号只做每周群发周报，每月 4 条额度内，不做每日推送。</div>
     </div>
   </section>
 </div>
@@ -338,8 +338,8 @@
 <footer>管理后台 · 新闻标题、摘要与时间来自公开 RSS 真实抓取；群发由定时任务执行，推送记录以微信公众平台后台为准。</footer>
 
 <script type="application/json" id="embedded-data">{
-  "updated": "2026-12-13T09:39:28.721Z",
-  "windowHours": 3,
+  "updated": "2026-12-17T05:45:47.382Z",
+  "windowHours": 12,
   "sources": [
     {
       "id": "qbitai",
@@ -479,26 +479,25 @@
     "total": 60,
     "byCategory": {
       "model": 34,
-      "agent": 12,
-      "industry": 14
+      "agent": 15,
+      "industry": 11
     },
     "bySource": {
-      "InfoQ中国": 5,
-      "IT之家": 5,
-      "钛媒体": 4,
-      "掘金": 3,
-      "雷峰网": 3,
-      "人人都是产品经理": 5,
-      "开源中国": 2,
-      "奇客Solidot": 1,
+      "InfoQ中国": 8,
+      "掘金": 5,
+      "IT之家": 1,
+      "开源中国": 4,
+      "人人都是产品经理": 6,
+      "雷峰网": 5,
       "少数派": 1,
-      "量子位": 1,
-      "The Verge AI": 7,
-      "TechCrunch AI": 4,
-      "OpenAI": 9,
+      "TechCrunch AI": 3,
+      "Hacker News": 2,
+      "WIRED AI": 4,
+      "The Verge AI": 6,
+      "Google AI Blog": 3,
+      "MIT Tech Review": 4,
       "Ars Technica AI": 3,
-      "Google AI Blog": 4,
-      "WIRED AI": 3
+      "OpenAI": 5
     },
     "byRegion": {
       "cn": 30,
@@ -507,1151 +506,1151 @@
   },
   "items": [
     {
-      "id": "n-360d18dced",
-      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+      "id": "n-80e010d8ed",
+      "title": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
+      "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article",
       "source": "InfoQ中国",
       "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-13T10:00:00.000Z",
+      "published": "2026-12-17T13:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-3ae5b0ee7d",
+      "title": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
+      "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-17T12:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-28d1cbabc9",
+      "title": "腾讯混元 Hy Image3.5 正式发布：2K 0.2 元一张，从单张出图走向 Agentic 成套创作",
+      "url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-17T11:56:28.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
       "summary": "",
       "sources": [
         {
           "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/FtvUuyMoHeWqicIqL840?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-03316d90fd",
-      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+      "id": "n-30b3960044",
+      "title": "24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次",
+      "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article",
       "source": "InfoQ中国",
       "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-13T10:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
+      "published": "2026-12-17T10:36:04.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
       "summary": "",
       "sources": [
         {
           "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article"
+          "url": "https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-065039a487",
-      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
-      "url": "https://www.ithome.com/1/041/190.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
+      "id": "n-fcb3014ff2",
+      "title": "4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案",
+      "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-13T08:51:38.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 13 日消息，在 GEIA 中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的 ChatGPT 时刻》。 IT之家注：“ChatGPT 时刻”原指 2022 年 11 月底 ChatGPT 发布后带来的爆发式突破，如今常用来比喻某个 AI 细分赛道从技术探索跨入规模化应用的关键拐点。 据介绍，过去几年，行业一直在期待具身智能迎来自己的 ChatGPT 时刻。随着通用大模型在视觉",
+      "published": "2026-12-17T10:10:02.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/190.htm"
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-514d0b4028",
-      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
-      "url": "https://www.ithome.com/1/041/188.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
+      "id": "n-3fcfabacfb",
+      "title": "AI 的答案可以变，但业务结果不能失控：生产级 Agent 的六大架构原则",
+      "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-13T08:34:13.000Z",
+      "published": "2026-12-17T10:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/rp3Kj2wys3tjSHaHCO4S?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-33b2ad28be",
+      "title": "TGR：腾讯新一代生成式推荐系统探索｜AICon北京",
+      "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-17T10:00:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 13 日消息，MiniMax 今日表示，近期部分用户反馈了 M Plan 中的 MiniMax M4 消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。 鉴于 DeepSeek Flash 是目前国产最好的 Flash 模型 ，即日起，M Plan 订阅套餐除了自有模型， 也正式支持自部署的 DeepSeek Flash 模型 ，用户可在 MiniMax Code 及任何 Agent 工具中直接使",
+      "summary": "",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/041/188.htm"
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/5WyACFxyC61GFM5mlq6t?utm_source=rss&utm_medium=article"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-1969a6d68d",
-      "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
-      "url": "https://www.tmtpost.com/8238444.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-13T07:47:23.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "单次任务最长可设置24小时的执行时间。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238444.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-54a5def93a",
-      "title": "同样的话别反复教 AI：重复流程做成 Skill，外部工具接 MCP",
-      "url": "https://juejin.cn/post/7718256904188182538",
+      "id": "n-7adde2287b",
+      "title": "国产大模型写代码怎么选？从价格、正确率到 Java/Vue3 路由落地",
+      "url": "https://juejin.cn/post/7719837587171835967",
       "source": "掘金",
       "sourceId": "juejin",
       "region": "cn",
-      "published": "2026-12-13T06:49:35.000Z",
+      "published": "2026-12-17T05:30:44.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "对照 Claude Code、Codex 与 Antigravity 官方文档，拆解 SKILL.md 三层按需加载与 MCP 白名单瘦身，实测单服务定义减负 88.2%。",
+      "summary": "团队准备把国产模型接进 Java/Vue3 研发流程，最难的不是挑一个“跑分最高”的，而是同时管住返工、首字延迟、账单和代码安全。这篇文章适合正在做 IDE 补全、代码生成、仓库级修复或 Agent",
       "sources": [
         {
           "name": "掘金",
-          "url": "https://juejin.cn/post/7718256904188182538"
+          "url": "https://juejin.cn/post/7719837587171835967"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-9e06ac9fc3",
-      "title": "IDC最新数据，追觅扫地机Q1-Q3欧洲出货量、销售额双第一",
-      "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
+      "id": "n-4ebf71a8f3",
+      "title": "约 1.1 亿美元买下 17 人团队：独角兽 Replit 发起史上最大规模收购，拿下 AI 开源工具 Cline",
+      "url": "https://www.ithome.com/1/043/340.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
       "region": "cn",
-      "published": "2026-12-13T06:21:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "近日，国际数据公司（IDC）发布的最新调研报告显示，2026年前三季度，追觅扫地机在欧洲市场出货量份额达到34.1%，销售额份额达到35.8%，均位列欧洲第一。 欧洲是全球扫地机产业发展较为成熟的市场之一，当地消费者对产品的智能化水平、清洁能力及使用体验有着较高要求。近年来，追觅扫地机围绕高速数字马达、智能算法及仿生机械结构等核心技术持续创新，先后推出仿生机械臂、仿生机械足、蒸汽清洁等创新技术，不断提升产品在复杂家庭环境下的综合清洁能力。 从核心技术突破到产品体验升级，追觅扫",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/EUD5HaWSoyIWGjFg.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-f28fc52323",
-      "title": "为什么快递100不再只做一个App，而是转向 AI 可调用的快递物流基础设施？",
-      "url": "https://www.woshipm.com/pd/6509600.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-13T04:22:15.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "当用户从“查快递”转向“把事搞定”，给旧产品套个 Chat UI 显然走不通。快递100 用数智图谱打底，把能力拆成 CLI、Skill、MCP 三层原子化封装，再以“果宝”Agent 落地三端。本文复盘了从固定 workflow 转向自进化 loop 的真实踩坑与三条核心思考。 在 2026 AI产品大会企业实践专场中，快递100产品与研发中心总监李朝明带来了题为《从数智图谱到经营 Agent：AI 如何重构快递物流》的现场分享。 在 35 分钟的分享里，李朝明围绕用户需求",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/pd/6509600.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-cb4a1412d2",
-      "title": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
-      "url": "https://www.tmtpost.com/8238548.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-13T03:15:07.000Z",
+      "published": "2026-12-17T05:23:28.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "（12月7日-12日）华为今年营收有望首次突破万亿元；阿里发布新一代视频大模型HappyWan；字节跳动组织调整，打造以产品技术驱动的职能型组织；马斯克：未来两至三年AI智能体Token消耗量将达人类用户1000倍；Anthropic首席执行官：黄仁勋、扎克伯格不了解AI的复杂性...",
+      "summary": "IT之家 12 月 17 日消息，科技媒体 The Information 今天（12 月 17 日）发布博文，报道称 AI 编程独角兽公司 Replit 已收购开源 AI 编程智能体 Cline 背后公司， 人均对价约 650 万美元（现汇率约合 4,362.7 万元人民币）。 IT之家注：人均对价是指收购方为目标公司付出的总价格，平摊到每名员工头上的金额。而独角兽通常指估值超过 10 亿美元 （现汇率约合 67.12 亿元人民币） 的未上市初创公司。 Replit 总裁",
       "sources": [
         {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238548.html"
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/043/340.htm"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-a6e949f270",
-      "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
-      "url": "https://www.oschina.net/news/504242",
+      "id": "n-6dfdcaf8d1",
+      "title": "复刻黑雨：踩过的那些坑，和 ew-solid-ui 现在能扛多少事",
+      "url": "https://juejin.cn/post/7719886403433447467",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-17T05:07:08.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "复刻黑雨：踩过的那些坑，和 ew-solid-ui 现在能扛多少事 开头 最近 GPT 6.3 Astro 刚出来的时候，我翻到一款叫《黑雨：安魂曲》的浏览器游戏。雨夜里、老城区、拿一把 VXR-30",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719886403433447467"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-36b99f019f",
+      "title": "年末视频模型大乱斗，我为什么还是把票投给 Seedance",
+      "url": "https://juejin.cn/post/7719928743271202857",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-17T04:50:27.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "45 秒一镜生成、70 个参考元素、编辑延长能力升级，Seedance 2.6 来了。作为初次尝试 AI 视频的创作者，Seedance2.6解决了哪些痛点，又对明年的 3.0 有哪些期待。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719928743271202857"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-4a55a754e5",
+      "title": "微信拒绝与 OpenAI Skydive 共存，若观测到就强制退出登录",
+      "url": "https://www.oschina.net/news/504363",
       "source": "开源中国",
       "sourceId": "oschina",
       "region": "cn",
-      "published": "2026-12-12T23:40:23.000Z",
+      "published": "2026-12-17T03:35:37.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.6.7（涵盖 0.6.1 至 0.6.7 更新），并已收录进 Agent Client Protocol（ACP）官方客户端名录。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。V...",
+      "summary": "ChatGPT 新功能 Skydive 上线两天，撞上了第一个硬钉子：微信。 12 月 14 日 OpenAI 发布 Skydive，Mac 版 ChatGPT 的新交互界面，通过语音或文字指令让 AI 直接操作电脑桌面，支持点击、打字、跨应用切换，官方称响应速度最高达旧版的 26 倍。 两天后社交平台上陆续有人反馈：让 Skydive 操作电脑时，微信会被强制退出账...",
       "sources": [
         {
           "name": "开源中国",
-          "url": "https://www.oschina.net/news/504242"
+          "url": "https://www.oschina.net/news/504363"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-db5a3a1040",
-      "title": "德州拟建数据中心项目大部分未找到客户",
-      "url": "https://www.solidot.org/story?sid=86153",
-      "source": "奇客Solidot",
-      "sourceId": "solidot",
+      "id": "n-54b53c6c39",
+      "title": "卖掉 117 亿美金的 Airtable 后，创始人又拿到 6000 万美金种子轮",
+      "url": "https://www.woshipm.com/chuangye/6511776.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-12T16:55:09.000Z",
+      "published": "2026-12-17T03:33:12.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难",
+      "summary": "同一天，Stripe 上 18.2 万家订阅企业流水显示传统订阅软件全面负增长；估值曾达 117 亿美元的 Airtable 折价卖给 Bending Spoons 后，创始人带着拆出的 agent 平台 Hyperagent 融到 6000 万美元种子轮。 2026 年 12 月 15 日这一天，软件行业同时冒出了两件很有意思的事。一边是伦敦创业者 Mack Grenfell 更新了 Stripe 平台上 18.2 万家订阅企业的最新流水，数据显示从 10 月开始，传统订阅",
       "sources": [
         {
-          "name": "奇客Solidot",
-          "url": "https://www.solidot.org/story?sid=86153"
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/chuangye/6511776.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-9368b18b8c",
-      "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-12T15:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-7c466e1931",
-      "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
-      "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+      "id": "n-9172cea8b9",
+      "title": "投稿前夜险些撤稿，十年后获时间检验奖：AI对齐为何绕不开算法公平？| NeurIPS 2026",
+      "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html",
       "source": "雷峰网",
       "sourceId": "leiphone",
       "region": "cn",
-      "published": "2026-12-12T13:49:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。 但从整个赛道看，热度之下，AI办公落地仍是难题。 企业AI和上",
+      "published": "2026-12-17T03:30:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "算法公平可以被转化为数学条件，却无法被压缩成一个通用指标。不同公平标准各有取舍，模型评估最终仍要回到具体任务、现实环境和受到影响的人。 作者丨 张岂萍 编辑丨张 驰 十年前，一个今天看来理所当然的问题，在机器学习圈却几乎是个无人关心的话题：算法会不会歧视人。 它当时甚至不在 NeurIPS 的征稿范围内，不少研究者认为，这根本不是 AI 应该研究的问题。 2026 年 12 月 8 日，澳大利亚悉尼，NeurIPS 2026 大会主会场。大会将 时间检验奖（Test of T",
       "sources": [
         {
           "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html"
+          "url": "https://www.leiphone.com/category/academic/O8l0WqwBktS0PERE.html"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-0001e08b15",
-      "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
-      "url": "https://www.oschina.net/news/504237",
+      "id": "n-17774d301b",
+      "title": "实测OJO 2.0，可算有个敢给我打低分的设计Agent了",
+      "url": "https://www.woshipm.com/ai/6511758.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-17T03:27:32.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "设计 Agent 大多只会说「很好」，OJO 2.0 却敢给用户的作品打低分。它把评分、修改建议和返工串成一条链，试图回答一个问题：当 AI 开始挑刺，设计师还能从中学到什么？实测下来，它的低分打得准不准，又能不能真的帮人改稿？ 就算是我已经隐藏了大部分做的Skill，开源的Skills数量都有37个了，还有一些项目本来就是合集，数量就更压不下来了，老粉比较熟的awesome-seedance，ai-new-radar，humanize-ppt，GoodCase，LearnP",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6511758.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-63e26c867a",
+      "title": "Herebase AI原生应用后端BaaS平台上线",
+      "url": "https://www.oschina.net/news/504361",
       "source": "开源中国",
       "sourceId": "oschina",
       "region": "cn",
-      "published": "2026-12-12T12:19:37.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "[中国，北京，12月12日]以“AI新时代 共建新生态”为主题的2026昇腾开源软件大会，在北京中关村国际创新中心成功举办。大会现场，汇聚头部模型厂商、行业客户与业界主流三方社区分享基于昇腾开源软件的前沿实践，深度拆解前沿技术与落地创新成果，为企业提供稳定可靠的技术发展路径，共建可持续发展的AI产业生态。同时，...",
+      "published": "2026-12-17T03:21:06.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Herebase 是 AI 编程时代的应用后端服务基础设施，可直连十多种数据库方言，涵盖达梦、金仓、GaussDB、GBase、OceanBase 等信创生态，构建业务接口，统一管理身份认证、Functions函数、网关服务、审批流程、存储和 AI Agent 治理。让 Web、App、小程序和 AI Agent共享后端基础服务。 并通过标准 MCP 协议入口，让主流 AI...",
       "sources": [
         {
           "name": "开源中国",
-          "url": "https://www.oschina.net/news/504237"
+          "url": "https://www.oschina.net/news/504361"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-75c5740fec",
-      "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-12T12:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f9db6fc12d",
-      "title": "清华 北大 港大 加州伯克利等名校选手亮相，ATEC2026香港山地拼真机",
-      "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html",
+      "id": "n-421c2585c3",
+      "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+      "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
       "source": "雷峰网",
       "sourceId": "leiphone",
       "region": "cn",
-      "published": "2026-12-12T10:25:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "香港麦理浩径起点附近，一条约1公里的山地环线成为机器人的考场。越野行进、垃圾拾取与分类投放、复杂地形越障，三项任务连续完成，限时60分钟。 12月12日，2026年度ATEC科技精英赛（以下简称“ATEC2026”）线下决赛在中国香港开幕。本届大赛以“AI and Robotics Real-World Extreme Challenge”为主题，经过线上赛和线下预选赛选拔，共有来自全球的20支赛队、131位选手入围，分别来自清华大学、北京大学、中国科学技术大学、香港大学、加",
+      "published": "2026-12-17T03:14:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "顶会论文收官之夜交流会报名中，欢迎扫码报名。 实时多模态交互、零样本机器人操作和通用模型驱动，正在为具身智能带来新的技术思路。 作者丨张岂萍 “今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。灵巧手都解决了。” “作为robotics专业的学生，看到Skydive的发布，感觉这是最好的时代，也是最坏的时代。”",
       "sources": [
         {
           "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/ai/l0vMO6alf72c1GZu.html"
+          "url": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-32d0dfded5",
-      "title": "说下 GPT-6.3-Astra 到底怎么样？",
-      "url": "https://juejin.cn/post/7718046720219463730",
-      "source": "掘金",
-      "sourceId": "juejin",
+      "id": "n-fd46ecfab4",
+      "title": "海外AI办公琢磨出了3种收费方式",
+      "url": "https://www.woshipm.com/ai/6511789.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-12T10:11:53.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "昨晚 OpenAI 发布 GPT-6.3-Astra，本文从视觉审美、3D 与视频、编程、写作与语义理解、额度速度及 AOG 选型六个维度给出实测速评：整体很强且补齐短板，但不建议盲目全迁。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718046720219463730"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-3744c050b0",
-      "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-12T10:00:00.000Z",
+      "published": "2026-12-17T02:57:27.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f4be175d93",
-      "title": "想不起扔在哪的机械硬盘，还有大批人在狂买",
-      "url": "https://www.tmtpost.com/8238141.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-12T09:55:04.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。2027年需求能否延续，要看长期留存数据和云厂商订单；换更大硬盘还须兼顾读写性能、系统验证与供货节奏。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238141.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-0603ad3da7",
-      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
-      "url": "https://www.ithome.com/1/040/991.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:53:33.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，据 PyTorch 官方博客昨日更新，Meta 的 PyTorch 团队与英伟达联合优化 TorchTitan 训练栈后，在 NVIDIA Vera Rubin NVL72 上，将基于 Muse Spark Open 预训练建模的工作负载相比最初的 NVIDIA GB300 NVL72 基线加速了 4 倍。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/991.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f3dd7dc434",
-      "title": "微软 Edge、谷歌 Chrome 支持全新 Web Install API，网页应用可直接点击安装",
-      "url": "https://www.ithome.com/1/040/985.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:22:44.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，微软于当地时间 12 月 10 日宣布，Edge 和 Chrome 浏览器现已支持全新的 Web Install API（网页应用安装接口）。 这项功能由微软与 Chromium 开源社区合作开发，允许网站直接在自身页面中提供网页应用安装按钮，用户无需再专门寻找浏览器地址栏中的安装入口。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/985.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f753d7ed56",
-      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
-      "url": "https://www.ithome.com/1/040/982.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-12T09:16:35.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 12 日消息，ACE Music 宣布开源音乐生成模型 ACE Music v1 Flash。 该模型是 ACE Music v1 专为本地推理训练 的版本，以 Qwen3.5 2B 为基础，将其改造成循环 Transformer，能在本地电脑上以快于播放的速度流式生成整首歌曲。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/040/982.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-4758865d9e",
-      "title": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）",
-      "url": "https://juejin.cn/post/7718018167830282274",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-12T09:05:19.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "最近很多朋友在使用谷歌Gemini的时候，打开Gemin网页出现提示 “Can't use Gemini with this account Try again later.” Gemini显示出现问",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7718018167830282274"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-5b19790b0e",
-      "title": "阿里拳打，快手脚踢，张一鸣接招？",
-      "url": "https://www.woshipm.com/ai/6509609.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-12T08:26:25.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "年底了，阿里、字节、快手又打起来了，这次应该不是为了年终奖而战吧？ 12月8日凌晨，阿里发布新一代视频生成大模型HappyWan，支持一次性生成45秒视频，最多可以输入70个参考素材。 更狠的是价格。1080P视频每秒只要1.2元，约为字节Seedance 2.5官方估算价格的三分之一。 新模型刚上线，网上就传出了一个八卦。 有博主爆料称，字节旗下火山引擎要求国内外20多家平台客户「二选一」，谁敢首发、主动宣传HappyWan，就拿不到Seedance 3.0的首发权。 《财",
+      "summary": "AWS 价目表上出现「agent 小时」：Amazon Quick 企业版每人每月 40 美元含 18 小时，超出后每小时 3 美元，另收每月 250 美元基础设施费。微软也在转向按席位加用量，Copilot 付费席位超 3000 万个。AI 时代软件怎么计价？ 最近研究海外 AI 办公这门生意，我翻了一下 AWS 的价目表，发现里面有个挺有意思的东西，叫 agent 小时。 Amazon Quick 企业版，每人每月40美元，给你18个 agent 小时；用完了可以再买，每",
       "sources": [
         {
           "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509609.html"
+          "url": "https://www.woshipm.com/ai/6511789.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-4df7451b29",
-      "title": "实测 Hyper3D 智能绑骨和低模生成，普通人手搓3D世界的门槛又被砸低了一截",
-      "url": "https://www.woshipm.com/ai/6509439.html",
+      "id": "n-712a7e326d",
+      "title": "AI 转型与职责迁移：绝活被蒸馏后，人干什么？",
+      "url": "https://www.woshipm.com/ai/6511785.html",
       "source": "人人都是产品经理",
       "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-12T08:12:01.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "AI 生成 3D 的老问题从来不是好不好看，而是塞进项目就卡成 PPT、角色迈腿还是块实心石头。作者拿长外套人物、无毛猫、六足生物和一辆概念跑车，实测 Hyper3D 的智能绑骨与低模生成，把面数和布线逐个扒了出来。 事情是酱的。 到了今天这个时间点，跟人聊「AI能生成3D模型了」，估计大伙连眼皮都懒得抬一下。 确实，随便找个AI 3D工具，喂张图进去，几十秒就能给你吐一个看着挺唬人的模型，这事早就烂大街了。 老粉应该记得，前阵子我拿AI硬磕了一个能走进去瞎逛的3D魔法书房，",
+      "published": "2026-12-17T02:53:50.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "如果一个 AI 应用的初始准确率只有 10%，企业该让它进入真实业务吗？业务负责人看到的是额外检查工作量，AI 项目建设者要的却是真实数据与专家反馈的闭环。这个两难背后，是 AI 如何逐步获得组织中的业务职责，以及所谓 AI 原生组织到底怎么走。 最近在和一家制造企业讨论质量分析场景时，我们遇到了一个很有意思的问题： 如果一个 AI 应用的 初始准确率只有 10%，企业应该让它进入真实业务吗？ 从业务负责人的角度来看，显然没有太大价值。原来的工作还是需要专家完成，现在还要额外",
       "sources": [
         {
           "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509439.html"
+          "url": "https://www.woshipm.com/ai/6511785.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-e710e0952d",
-      "title": "实测 GPT-6.3 Astra，到底还有多少事儿可以靠写代码解决？",
-      "url": "https://www.woshipm.com/ai/6509546.html",
+      "id": "n-56d5e3112e",
+      "title": "同样用 GPT-6.3，为什么做不出大神效果？未来两年该死磕这项能力",
+      "url": "https://www.woshipm.com/ai/6511783.html",
       "source": "人人都是产品经理",
       "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-12T08:10:59.000Z",
+      "published": "2026-12-17T02:50:04.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "GPT-6.3 Astra 上线当天，作者用它把一段网球视频复原成三维球路，做出能切换机位、还能单独给第 7 拍上色的播放器。模型支持原生音视频理解，ChatGPT 桌面端开了持续模式能连干几小时，API 每百万 token 输入 8 美元、输出 40 美元。 今天一觉起来，看到 OpenAI 发布了 GPT-6.3 Astra， 效果相当炸裂 比如这个，给它放一段网球的视频，它就能给你复原出整个的球路图 在这个过程中，GPT-6.3 利用其原生的音视频理解能力，看人和球的运",
+      "summary": "同样用 GPT-6.3 做视频、做游戏、做 3D，为什么大神的效果那么惊艳，自己上手却怎么都做不到？差距往往藏在两件事里：一是起点不同，有些创作者本来就是行内人；二是你看到的成品大多不是一次成功，而是反复迭代出来的。真正该死磕的是看懂实现逻辑。 最近 GPT-6.3 特别火，刷一圈全是拿它做视频、做游戏、做 3D 的炫酷作品。 你可能也有过这种体验：看大神做出来的效果那么惊艳，轮到自己上手一试，却怎么都做不到。说实话，我自己也一样。 后来琢磨多了才发现，同样用着这么强的模型，",
       "sources": [
         {
           "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509546.html"
+          "url": "https://www.woshipm.com/ai/6511783.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-b74dd5e20b",
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "id": "n-86b29701a8",
+      "title": "品牌是什么：都AI 时代了，为什么还要定义品牌？",
+      "url": "https://www.woshipm.com/share/6511809.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-17T02:47:38.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "移动互联、数字时代、无限媒体、消费平权、智能体、意图经济……一波波变化像蝴蝶扇动翅膀，搅动旧商业秩序。德鲁克说企业的唯一目的是创造客户，但当新人类不再甘当消费者，而要亲手主导自己的故事，品牌的定义为什么反而更值得重新回答？ 任何商业行为的唯一目都是创造客户。 ——彼得·德鲁克 移动互联来了，数字时代来了，无限媒体来了，消费平权来了，第五消费来了，AI智能体来了，意图经济来了……这些“蝴蝶”永无休止扇动翅膀，猛烈搅动和冲击着旧商业秩序，源源不断的激发新欲望，持续输出新的商业命题",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6511809.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-b844c1aa15",
+      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
+      "url": "https://sspai.com/post/120876",
       "source": "少数派",
       "sourceId": "sspai",
       "region": "cn",
-      "published": "2026-12-12T07:53:54.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "自从6年前入手第一个Fitbit，可穿戴设备已经变成了我生活中不可缺少的一部分。从最开始只是运动的时候每天戴，到现在两三个设备双管齐下，「能实时观测身体数据」这件事总让能让我安心。今年最让我期待的新玩 ... 查看全文 本文为会员文章，出自",
+      "published": "2026-12-17T00:40:09.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "字节跳动发布新款模型、微软推出多款小型 AI 模型等。 查看全文",
       "sources": [
         {
           "name": "少数派",
-          "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices"
+          "url": "https://sspai.com/post/120876"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-7c463ef64f",
-      "title": "花了6000块，实测热门AI视频模型，到底哪家强？（附提示词）",
-      "url": "https://www.woshipm.com/ai/6509419.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
+      "id": "n-b893b73ad5",
+      "title": "用 Claude Code 做 3D 官网与 1080p/4K 发布片实测：Three.js r187 WebGPU/TSL + MCP 踩坑复盘",
+      "url": "https://juejin.cn/post/7719746903055515667",
+      "source": "掘金",
+      "sourceId": "juejin",
       "region": "cn",
-      "published": "2026-12-12T07:52:00.000Z",
+      "published": "2026-12-16T15:28:33.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "同样的提示词、同一批参考图，作者在 LibTV 烧掉 15 万积分、花了差不多 6000 块，把 Seedance 2.5、HappyWan、MAGI-2 与可灵 4.0 拉到同一套场景里单轮直出，结论是选型要看预算和镜头类型，不是看榜单。 12月份，AI视频圈是真的 「众神降临」， 感觉跟过年了一样， 新秀 MAGI-2 、黑马 HappyWan 先后发布，整个生态真的是 繁荣（juan ）！ MAGI-2 之后还会开源， 喜提好评如潮的口碑 ，而 HappyWan 作为阿",
+      "summary": "实测用 Claude Code 写 Three.js r187 WebGPU/TSL 3D 官网与确定性 4K 发布片，复盘体积、4G 帧率、GLB 瘦身与 MCP/Plugin 4 大工程坑。",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6509419.html"
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719746903055515667"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-91f696655c",
-      "title": "Qwen-SVG离大谱，连声音都能Coding了",
-      "url": "https://www.qbitai.com/2026/12/516721.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
+      "id": "n-bb765e6488",
+      "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+      "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
       "region": "cn",
-      "published": "2026-12-12T06:51:10.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "纯代码Coding出有声视频",
+      "published": "2026-12-16T14:17:37.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "",
       "sources": [
         {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/516721.html"
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article"
         }
       ],
-      "score": 3
+      "score": 2
     },
     {
-      "id": "n-032d6f3854",
-      "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-      "url": "https://www.tmtpost.com/8238012.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
+      "id": "n-8f5e06c256",
+      "title": "Verre 0.7.3 发布，新增原生会话管理、GPU 语音识别与弱网远程压缩分页",
+      "url": "https://www.oschina.net/news/504356",
+      "source": "开源中国",
+      "sourceId": "oschina",
       "region": "cn",
-      "published": "2026-12-12T06:48:46.000Z",
+      "published": "2026-12-16T13:40:46.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "派出子Agent骗过自己，GPT-6.3渲染出的视频已经分不清真假了。",
+      "summary": "开源 AI 编程命令行客户端 Verre 已发布 0.7.3（涵盖 0.6.8 至 0.7.3 多轮更新）。Verre 基于 Rust 和系统原生 WebView（Tauri 2），主程序约 14 MB，无需 Electron 或 Node 运行时，可在同一窗口使用本机已安装并登录的 Claude Code、Codex 及 20 种内置 ACP 编程代理，也支持自定义 ACP 工具。Verre 不注入系统提示词或...",
       "sources": [
         {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8238012.html"
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/504356"
         }
       ],
-      "score": 2
+      "score": 1
     },
     {
-      "id": "n-8783d7542b",
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-12T19:13:02.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable",
+      "id": "n-5f22f3eb47",
+      "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+      "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-16T11:39:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "原生多模态的强大，从 “看到什么”，进化到 “还原发生了什么”。 作者丨高允毅 编辑丨岑 峰 这两天，GPT-6.3 Astra 的各类实测在全网刷屏，其中流量最高的“ AI 还原碎纸机碎片”的实验，有 2420 万播放量。 做实验的博主叫 Thijs Simonian，斯坦福计算机系毕业，曾在 OpenAI 机器人部门任职，主导过不少出圈的 AI 物理交互实验，是一个技术流。 他准备了四份完全不同的文件，一张金毛犬照片、一张美国社会安全卡、一张 W-9 税务表格、一张商业发",
       "sources": [
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-be666fe1a6",
-      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-12T00:11:21.000Z",
+      "id": "n-f47b7c0571",
+      "title": "Qwen4-35B-A3B 三比特实测，一张 4060 Ti 跑 IQ3_XXS，干活还靠谱吗？",
+      "url": "https://juejin.cn/post/7719755498036281382",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-16T11:38:13.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "还是那张 RTX 4060 Ti 16 GB，这次我跑了千问 35B 的三比特版 GSQ-RCO-IQ3_XXS。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7719755498036281382"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-e5c2b1b253",
+      "title": "AI正在重塑软件行业，深圳这场论坛讨论了什么？",
+      "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-16T10:58:00.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "summary": "12月15日，深圳福田香格里拉大酒店，“人工智能+软件”融合创新论坛召开。 近年来，Agent逐渐成为AI产业的重要发展方向，也为软件行业带来了新的变化和机遇。AI与软件的融合，正从单点工具应用延伸至企业基础设施、软件研发流程和业务协作方式的系统性变革 企业如何建设和管理AI算力资源？软件公司该如何调整组织与生产方式？传统企业软件又该如何与Agent融合？ 围绕这些问题，来自算力基础设施、软件研发和企业服务等领域的嘉宾，在论坛上分享了各自的实践与思考。 AI时代，企业需要怎样",
       "sources": [
         {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/industrynews/Q62tjfElJ8CxdHmq.html"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-794fe3a924",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-11T19:00:00.000Z",
+      "id": "n-9a749f0336",
+      "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+      "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "region": "cn",
+      "published": "2026-12-16T09:56:32.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "一张表格里能挖出的信息，往往不只在数字上。 同样是给一笔新交易判风险，表格里那几个字段本身说明不了太多。真正决定判断的是表外的知识：这一列记的是什么、什么样的情况意味着可疑、银行的规则上周改过哪一条。人做这种事的时候脑子里装着这些，模型却通常只能看见表。 NVIDIA 在 12 月 15 日发布了一个叫 Kumo-Lab...",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model"
         }
       ],
-      "score": 3
+      "score": 1
     },
     {
-      "id": "n-efc24e4bd4",
-      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T19:00:00.000Z",
+      "id": "n-1fc1f4f19c",
+      "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
+      "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
+      "source": "雷峰网",
+      "sourceId": "leiphone",
+      "region": "cn",
+      "published": "2026-12-16T09:56:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and tex",
+      "summary": "Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。【雷峰网】 作者丨 冯典俊 编辑丨岑 峰 第九届 GAIR 大会即将召开，AIR 十年之约，集结 AI 与机器人顶尖学者、产业领军者，共探世界模型、具身智能、空间智能前沿方向。添加微信 zhangxian2021 一键链接会场嘉宾。 点击文末 “阅读原文” ，即可报名参会。 当通用大模型进入机器人身体，会发生什么？ 近期，Anthropic在其官方博客上",
       "sources": [
         {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          "name": "雷峰网",
+          "url": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-5f99e11a13",
-      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T13:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and cr",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-9495f0a81d",
-      "title": "After outcry, Chamberlain decides it doesn’t own your data",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-11T09:07:13.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain an",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-e533080a48",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "id": "n-aaac714959",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
       "source": "TechCrunch AI",
       "sourceId": "techcrunch",
       "region": "global",
-      "published": "2026-12-11T07:41:20.000Z",
+      "published": "2026-12-17T01:09:22.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
       "sources": [
         {
           "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-bf167b703a",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "sourceId": "openai",
+      "id": "n-143447d58a",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "source": "Hacker News",
+      "sourceId": "hn",
       "region": "global",
-      "published": "2026-12-11T00:00:00.000Z",
+      "published": "2026-12-16T23:28:40.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50927814"
         }
       ],
-      "score": 3
+      "score": 1
     },
     {
-      "id": "n-d3d2197839",
-      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T21:59:56.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as r",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-1af4548f91",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T21:28:16.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang says Nvidia will \"reta",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-523fd81321",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source": "The Verge AI",
-      "sourceId": "verge",
-      "region": "global",
-      "published": "2026-12-10T19:29:32.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users ad",
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-ce562fa5c7",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-10T18:49:39.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3055b06458",
-      "title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "source": "Ars Technica AI",
-      "sourceId": "ars",
-      "region": "global",
-      "published": "2026-12-10T17:25:57.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
-      "sources": [
-        {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-68d6da4e27",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-10T16:39:55.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-3640c3b7d6",
-      "title": "Our work with the Farm Bureau to support U.S. farmers",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-10T16:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6eb47d8545",
-      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "id": "n-c8173baa7b",
+      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "source": "WIRED AI",
       "sourceId": "wired",
       "region": "global",
-      "published": "2026-12-10T14:00:00.000Z",
+      "published": "2026-12-16T20:45:00.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "summary": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
       "sources": [
         {
           "name": "WIRED AI",
-          "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+          "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-1b59877a3d",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI",
-      "sourceId": "openai",
+      "id": "n-f48bdd6fa8",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "sourceId": "hn",
       "region": "global",
-      "published": "2026-12-10T12:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/policies/au-privacy-information"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-c628b2119d",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-10T08:00:00.000Z",
+      "published": "2026-12-16T20:07:25.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 275 # Comments: 108",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-202d35a873",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-16T19:13:34.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-837b593280",
-      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
+      "id": "n-0d725b944e",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "source": "The Verge AI",
+      "sourceId": "verge",
       "region": "global",
-      "published": "2026-12-10T08:00:00.000Z",
+      "published": "2026-12-16T18:20:59.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a",
       "sources": [
         {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
         }
       ],
-      "score": 2
+      "score": 3
     },
     {
-      "id": "n-859dec27b4",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "id": "n-b19ef37a76",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-16T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-30892329e1",
+      "title": "OpenAI thinks AI agents need to get simpler",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-16T16:33:19.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a08770f47e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Google AI Blog",
       "sourceId": "googleai",
       "region": "global",
-      "published": "2026-12-09T22:30:00.000Z",
+      "published": "2026-12-16T16:00:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summary": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
       "sources": [
         {
           "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-6c044f538a",
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
+      "id": "n-81910bb475",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
       "region": "global",
-      "published": "2026-12-09T19:45:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "published": "2026-12-16T13:30:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many s",
       "sources": [
         {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/"
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-853afa0b88",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "sourceId": "openai",
+      "id": "n-206a3920e5",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "source": "The Verge AI",
+      "sourceId": "verge",
       "region": "global",
-      "published": "2026-12-09T18:00:00.000Z",
+      "published": "2026-12-16T13:00:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best o",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-3e97541311",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
+      "id": "n-d2ecb7db0a",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
       "region": "global",
-      "published": "2026-12-09T17:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "published": "2026-12-16T13:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptogr",
       "sources": [
         {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-453bff3edc",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-09T16:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-c303627dbf",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "sourceId": "openai",
-      "region": "global",
-      "published": "2026-12-09T09:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-bd84626e21",
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "id": "n-594bea3ca1",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
       "source": "Ars Technica AI",
       "sourceId": "ars",
       "region": "global",
-      "published": "2026-12-08T19:53:50.000Z",
+      "published": "2026-12-16T12:15:53.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-cf7dc59639",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
+      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-16T12:00:00.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the sto",
       "sources": [
         {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-4b168b36d8",
-      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "source": "Ars Technica AI",
-      "sourceId": "ars",
+      "id": "n-97ce3e51f4",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
       "region": "global",
-      "published": "2026-12-08T17:14:00.000Z",
+      "published": "2026-12-16T11:00:00.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
       "sources": [
         {
-          "name": "Ars Technica AI",
-          "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-132faca370",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-08T17:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
         }
       ],
       "score": 2
     },
     {
-      "id": "n-8bfc40e44e",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "source": "OpenAI",
-      "sourceId": "openai",
+      "id": "n-f20a5738ba",
+      "title": "Gemini’s computer use is now free on Mac",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "source": "The Verge AI",
+      "sourceId": "verge",
       "region": "global",
-      "published": "2026-12-08T08:00:00.000Z",
+      "published": "2026-12-15T21:45:14.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for t",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-383df296a2",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI",
-      "sourceId": "openai",
+      "id": "n-06fe923428",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "source": "The Verge AI",
+      "sourceId": "verge",
       "region": "global",
-      "published": "2026-12-08T05:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published": "2026-12-15T19:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI ag",
       "sources": [
         {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/millennium-expands-openai-access"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
         }
       ],
       "score": 3
+    },
+    {
+      "id": "n-ec7a01c578",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T18:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-ea001097a7",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "sourceId": "googleai",
+      "region": "global",
+      "published": "2026-12-15T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-d2f1bcf3c7",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "sourceId": "googleai",
+      "region": "global",
+      "published": "2026-12-15T17:30:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "sources": [
+        {
+          "name": "Google AI Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-f1bbc64492",
+      "title": "The Download: Teaching robots to move and the AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
+      "region": "global",
+      "published": "2026-12-15T13:10:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable",
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-9dcaa93dc5",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
+      "region": "global",
+      "published": "2026-12-15T08:24:23.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Eac",
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-5d73ad21da",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T08:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-2f522bc06d",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-15T06:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-65e7b41be4",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-14T18:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-e62c15f63e",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-14T18:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/is-insurance-the-answer"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a1cceeb17e",
+      "title": "Google Takes on Meta’s Muse With Gemini Agent",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
+      "region": "global",
+      "published": "2026-12-14T17:01:57.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "sources": [
+        {
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-8e30e473a6",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "source": "Ars Technica AI",
+      "sourceId": "ars",
+      "region": "global",
+      "published": "2026-12-14T17:00:04.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-e34b8ad89b",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "source": "Ars Technica AI",
+      "sourceId": "ars",
+      "region": "global",
+      "published": "2026-12-14T12:00:59.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+      "sources": [
+        {
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a73fea9dd5",
+      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
+      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+      "source": "WIRED AI",
+      "sourceId": "wired",
+      "region": "global",
+      "published": "2026-12-14T11:30:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
+      "sources": [
+        {
+          "name": "WIRED AI",
+          "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/"
+        }
+      ],
+      "score": 2
     }
   ],
   "logs": [
     "[成功] 量子位：解析 10 条",
-    "[成功] 雷峰网：解析 12 条",
+    "[成功] 雷峰网：解析 12 条（重试 1 次）",
     "[成功] IT之家：解析 12 条",
-    "[成功] 极客公园：解析 12 条（重试 1 次）",
+    "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
     "[成功] 掘金：解析 12 条",
     "[成功] 开源中国：解析 12 条",
@@ -1662,7 +1661,7 @@
     "[成功] OpenAI：解析 12 条",
     "[成功] TechCrunch AI：解析 12 条",
     "[成功] The Verge AI：解析 10 条",
-    "[成功] Ars Technica AI：解析 12 条",
+    "[成功] Ars Technica AI：解析 12 条（重试 1 次）",
     "[成功] WIRED AI：解析 10 条",
     "[成功] MIT Tech Review：解析 10 条",
     "[成功] Hacker News：解析 12 条",
