@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:10:06.096Z",
+  "updated": "2026-12-20T05:11:41.273Z",
   "windowHours": 12,
   "sources": [
     {
@@ -139,25 +139,27 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 46,
-      "agent": 9,
-      "industry": 5
+      "model": 45,
+      "agent": 7,
+      "industry": 8
     },
     "bySource": {
-      "InfoQ中国": 1,
-      "IT之家": 6,
-      "掘金": 4,
-      "雷峰网": 3,
-      "开源中国": 1,
-      "人人都是产品经理": 12,
-      "钛媒体": 3,
+      "InfoQ中国": 2,
+      "IT之家": 5,
+      "钛媒体": 5,
+      "人人都是产品经理": 9,
+      "奇客Solidot": 2,
+      "量子位": 1,
+      "掘金": 3,
+      "开源中国": 2,
+      "雷峰网": 1,
+      "Hacker News": 8,
       "The Verge AI": 5,
-      "Hacker News": 5,
       "Ars Technica AI": 3,
-      "TechCrunch AI": 4,
-      "Google AI Blog": 2,
+      "TechCrunch AI": 3,
+      "Google AI Blog": 1,
       "OpenAI": 8,
-      "WIRED AI": 3
+      "WIRED AI": 2
     },
     "byRegion": {
       "cn": 30,
@@ -165,6 +167,272 @@
     }
   },
   "items": [
+    {
+      "id": "n-8010e08f77",
+      "title": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-20T10:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-c7666230e0",
+      "title": "双重验证加通行密钥也没用：索尼 PSN 客服渠道疑似出内鬼，致博主账号被黑客狂买超百款游戏",
+      "url": "https://www.ithome.com/1/044/698.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-20T04:15:55.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 20 日消息，据外媒 NoteBook Check 报道，近期英国知名 YouTube 博主 SpawnPoiint 遭遇 PlayStation Network（PSN）账号盗用事件，他结束旅行回家后发现自己无法登录 PSN 账号， 尽管账号此前已经启用双重身份验证（2FA）和通行密钥，攻击者竟还是成功接管了账号 。 他随即联系索尼客服，首先尝试通过 AI 聊天机器人解决问题，但未能成功，随后被转接至人工客服。为验证账号归属，SpawnPoiint 向客",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/044/698.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-e351793b62",
+      "title": "赛迪顾问：中国 AI 核心产业规模将达 2.1 万亿元",
+      "url": "https://www.ithome.com/1/044/694.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-20T03:59:43.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 20 日消息，据 21 世纪经济报道今日报道，工信部旗下赛迪顾问 12 月 18 日在北京举办的“2027 年 IT 趋势”发布会上给出研判 —— 2027 年，中国人工智能核心产业规模将达 2.1 万亿元 。 赛迪顾问人工智能与大数据研究中心高级分析师白润轩认为，2027 年人工智能核心产业规模高速扩张，增长动力转向价值兑现，国产算力、行业数据与场景应用成为主要支撑，办公助手、AI Coding 与具身智能加快由提供答案走向交付结果，人工智能企业出海从产",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/044/694.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-e97bff0180",
+      "title": "美国 AI 付费家庭占比年内翻番，超三分之二选择 ChatGPT",
+      "url": "https://www.ithome.com/1/044/691.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-20T03:39:54.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 20 日消息，今年以来，美国为 AI 服务付费的家庭占比已增长一倍以上，其中超过三分之二的付费家庭使用 ChatGPT。 知名风险投资机构安德森 · 霍洛维茨（Andreessen Horowitz，简称 a16z）于当地时间 12 月 18 日发布了一份题为《图解消费级 AI 付费市场最新数据》（Charts of the Break: Fresh Data On Paid Consumer AI）的报告。报告指出，消费级 AI 服务的付费渗透率正在快速",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/044/691.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-cf86accc89",
+      "title": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
+      "url": "https://www.tmtpost.com/8246629.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-20T03:39:18.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "一心三用，边听边看边说",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8246629.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-43a2114dc2",
+      "title": "卖算力的地平线，开始反思算力崇拜了",
+      "url": "https://www.tmtpost.com/8246814.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-20T03:15:42.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8246814.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-0bb1c6df70",
+      "title": "已经有GEO团伙被一锅端了",
+      "url": "https://www.woshipm.com/share/6513236.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-20T02:28:36.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "技术网站博客园因一年发布超170万篇软文、收入500万元，被认定承接GEO黑产、批量投喂污染AI语料库，罚款100万元。作者从处罚依据聊起：让品牌被AI正确理解，靠的不是关键词堆砌，而是结构化内容与真实触点。 最近刷到了一个新闻，技术网站博客园因为“AI投毒”而被监管处罚。 按照处罚通报，博客园不限制AI文稿，发布了超170万软文，批量投喂的方式污染AI语料库，干扰大模型检索输出结果，误导消费者，承接GEO黑产需求。 说实话，我看到这个处罚依据的时候是有点懵的，虽然博客园发稿",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6513236.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-c8e057fff3",
+      "title": "机器人智能很快变便宜，最后赚钱的是大模型还是做部署的公司？",
+      "url": "https://www.woshipm.com/embodied/6513228.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-20T01:42:31.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "OpenAI的GPT-6.3 Astra零样本机器人基准拿到96分，Physical Intelligence的π1把连续干活上限从39秒拉到近7分钟。Primary VC判断，机器人智能正快速商品化，真正卡住行业的是把机器人部署进工厂、仓库。 过去几年，机器人行业默认最难的事，是让机器长出一个够用的脑子。2026 年底发生的一连串变化，正在把这件事的顺序倒过来。OpenAI 的通用模型 GPT-6.3 Astra 在零样本机器人基准测试里拿到 96 分，几天后，Physic",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/embodied/6513228.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-b0a1cbc38e",
+      "title": "Seedance 2.6更强了，但HappyWan更香？",
+      "url": "https://www.woshipm.com/ai/6513226.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-20T01:28:30.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Seedance 2.6上线，HappyWan比它早十天。作者给两款视频模型安排四项任务：创意动画、动作大片、末世短剧等，从微表情、连续动作到镜头调度逐轮对比，结论是字节更会拍人、阿里性价比更高，还把时长打到45秒。 等了好几天，字节的Seedance 2.6终于能用了。 12月16日，火山引擎发布新一代视频生成模型Seedance 2.6，两天后，模型正式上线。这一次，字节重点提升了AI的“演技”和“导演能力”，单次视频生成的时长上限还是30秒。除了让人物的动作、表情和情绪",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6513226.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-79f4367daf",
+      "title": "Edge AI Daily 早报（12月20日）",
+      "url": "https://www.tmtpost.com/8246828.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-20T01:11:10.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8246828.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-ff2d84a566",
+      "title": "一个月 113 块买下整个 Google AI 全家桶，我算完这笔账决定开年会员",
+      "url": "https://www.woshipm.com/ai/6513224.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-20T01:08:29.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Google AI Pro年会员199.99美元，折合每月约113块，作者自费开卡实测：Gemini桌面端共享屏幕、笔记本知识库、反重力额度独立，再加5TB云盘和YouTube Premium Lite，算清这笔账后给出买不买的结论。 昨天我自费开了 Google AI Pro 年会员。 年付 199.99 美元 ，按现在汇率折合人民币差不多 1350 块 ，平均下来 一个月 112.5 元（约 113 块钱） 。 说实话，以前我也没仔细算过这笔账，总觉得海外订阅越开越贵。直",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6513224.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-fd91287ec7",
+      "title": "中国开始允许大学师生合规访问 Google 等网站",
+      "url": "https://www.solidot.org/story?sid=86213",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2026-12-19T17:09:46.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务由中国教育部建设管理的“中国教育和科研计算机网”（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器并通过导航页面，才能正常使用。CERNET 介绍：“服务覆盖学",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86213"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-9b3198ddce",
+      "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+      "url": "https://www.solidot.org/story?sid=86212",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2026-12-19T17:02:42.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生活问题。她的人生开始每况愈下。Gemini 将 Kimora 抱怨的每一个人都描绘成恶人，导致她选择自我孤立，转而与 Gemini 进行更频繁的互动；这种互动又进一步加深了她的孤立",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86212"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-4ce1c862bb",
+      "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+      "url": "https://www.qbitai.com/2026/12/518009.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2026-12-19T15:56:44.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "没拍到的东西，也能被AI猜出来了！",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/518009.html"
+        }
+      ],
+      "score": 3
+    },
     {
       "id": "n-d1b5bde47f",
       "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
@@ -240,6 +508,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-80d298261c",
+      "title": "Z-BlogPHP 官方 AI 开发技能公测",
+      "url": "https://www.oschina.net/news/504405",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "region": "cn",
+      "published": "2026-12-19T13:49:37.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "现在用 AI 写代码的人越来越多。想给网站加个小功能，跟 AI 说几句，它就能给出一版代码。省事，但也有麻烦：AI 并不了解 Z-BlogPHP 的规矩。它写出来的插件，文件可能放错位置，数据库写法可能不安全，目录结构跟应用中心的要求对不上。站长拿到手还得自己改，新手往往改不动。 我们做了一件事：把官方文档、源码和社区...",
+      "sources": [
+        {
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/504405"
+        }
+      ],
+      "score": 1
     },
     {
       "id": "n-31e5ce077d",
@@ -451,286 +738,77 @@
       "score": 1
     },
     {
-      "id": "n-b7ae791f4d",
-      "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
-      "url": "https://www.woshipm.com/ai/6513096.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T07:58:02.000Z",
+      "id": "n-5f57de0162",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-20T02:44:21.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "腾讯的CodeBuddy更名为WorkBuddy Code。作者是最早一批体验者：去年5月它还是装在IDE里的插件，8月长成AI IDE；Claude Code火起来，又推出命令行版。从代码补全、Vibe Coding到Agent，一年多四次变形。 最近看到腾讯的 CodeBuddy 正式更名为 WorkBuddy Code 了。 说实话，看到这个消息还挺感慨的。 我应该算是国内最早一批体验 CodeBuddy 的用户了，早在去年 5 月，我就写过一篇关于 CodeBuddy",
+      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 101 # Comments: 39",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513096.html"
+          "name": "Hacker News",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-c8ccfc4a53",
-      "title": "视频模型的世界第一有点多",
-      "url": "https://www.woshipm.com/ai/6513064.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T07:18:07.000Z",
+      "id": "n-b366571665",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-19T22:47:07.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "这两天视频模型舆论战打得人发懵：“遥遥领先”刚过去，“全球第一”又来了，榜单击新速度赶上模型迭代。作者翻了国内外几家公司的商业化资料，发现比争第一更有意思的是：有人靠会员，有人六成收入来自API，同样做AI视频，生意经各不相同。 这两天，视频模型舆论战打得有点让人懵逼。 这一波「遥遥领先」刚过去，那一波「全球第一」又来了；榜单更新的速度，都快赶上模型迭代的速度了。 不过，我翻了翻国内外几家视频模型公司的商业化资料，发现了一些比争第一更有意思的事儿。 有的公司靠卖会员挣钱，有的",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 577 # Comments: 274",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513064.html"
+          "name": "Hacker News",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-988841bfb9",
-      "title": "阿里千问，置身腾讯内了？",
-      "url": "https://www.woshipm.com/ai/6513244.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T06:52:10.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "今天，腾讯 WorkBuddy 宣布接入阿里最新一代旗舰大模型 Qwen4-Max，拥有2.4万亿参数，支持原生视觉能力和百万 Token 上下文窗口。目前，付费用户优先使用。 今年很多人都在分析，为什么腾讯 WorkBuddy 能够在 AI 办公赛道率先跑出来。 我比较认同其中一个观点，腾讯早期混元大模型不争气，反而可能成就了今天的WorkBuddy。 今年3月9日，WorkBuddy 正式上线，当时除了自家的混元，还接入了 DeepSeek、Kimi、GLM、MiniMa",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513244.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-f012841d49",
-      "title": "地平线公布最新技术进展 携手产业伙伴共赴物理AI新征程",
-      "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-19T06:45:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "12月18日，在高阶辅助驾驶加速走向主流市场、物理AI加快迈向规模化应用的关键阶段，以“新征程 共远征”为主题的2026地平线技术生态大会在深圳应势开幕。大会汇聚地平线生态与供应链伙伴，以及来自整车、具身智能等领域的产业决策者和行业专家，各方围绕智能汽车与智能机器人的技术演进、量产落地和生态协同展开深入探讨，共议物理AI从技术突破走向产业应用的新征程。地平线创始人兼CEO余凯博士发表开场主旨演讲，开启大会关于物理AI的深度讨论。 大模型加速上车、机器人加快落地，正在将产业发展",
-      "sources": [
-        {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/industrynews/3P4rbvy9WXTNN28Z.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-7f23d9e72f",
-      "title": "地平线星空与咖咖虾正式量产落地，全新风云T9L全球首搭",
-      "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html",
-      "source": "雷峰网",
-      "sourceId": "leiphone",
-      "region": "cn",
-      "published": "2026-12-19T06:37:00.000Z",
+      "id": "n-782dfd538b",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-19T22:27:57.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "2026年12月18日，第二届地平线技术生态大会（Horizon Together 2026）在深圳盛大开幕。大会上，地平线创始人兼CEO余凯与奇瑞汽车股份有限公司副总裁胡伟龙共同宣布，全新风云T9L将成为全球首款量产搭载地平线星空Starry™6P舱驾融合芯片与咖咖虾KKClaw™整车智能体操作系统的车型，双方携手打造“中国首款整车智能体SUV”。 继2026年4月现款风云T9L搭载地平线征程6P与HSD全场景辅助驾驶方案正式上市后，此次官宣标志着双方合作从辅助驾驶进一步拓",
+      "summary": "Article URL: https://sshu.sh/ Comments URL: https://news.ycombinator.com/item?id=50970919 Points: 45 # Comments: 13",
       "sources": [
         {
-          "name": "雷峰网",
-          "url": "https://www.leiphone.com/category/transportation/4SgW8R5hzdYbHQHZ.html"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-e17e82157c",
-      "title": "谷歌Gemini Helium实测！同价快一倍，榜单追平Claude Opus 5.5",
-      "url": "https://www.woshipm.com/ai/6513068.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T05:16:30.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "谷歌Gemini Helium上线后，很多人以为它是排在Carbon、Neon之后的低配入门档。作者拿它和Gemini 4 Carbon、Claude Opus 5.5等同价位实测：速度几乎快一倍，榜单表现追平顶级模型。成本和能力这次真能兼得？ 昨晚刷动态的时候，发现谷歌刚上线了一个叫 Gemini Helium 的新模型。 前阵子谷歌 DeepMind 员工还在 X 上晒过一张元素周期表模型选择器截图，当时亮起的只有 1 号氢、6 号碳、10 号氖和 18 号氩，右上角 2",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513068.html"
+          "name": "Hacker News",
+          "url": "https://sshu.sh/"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-880867fb6a",
-      "title": "爆肝测完 Seedance 2.6，我有点意外….（LibTV实测，附 5 种神仙玩法）",
-      "url": "https://www.woshipm.com/ai/6513054.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T04:38:01.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "12月连着三款视频模型在LibTV联合首发，压轴登场的是字节Seedance 2.6，发布会放了李连杰参与创意的AI功夫短片。作者实测了运镜、表演还原和多种玩法，看看这一代模型在哪些场景真的能用，哪些还只是发布会上的漂亮镜头。 这几天人累瘫了，昨天发了篇纯文，讲了讲 Force的感受，要说最期待的，肯定还是Seedance 2.6的发布！ 12月份，谁能想到是这个局面呢。。继MAGI-2、HappyWan、Kling 4.5Preview、PixVerse V7之后，字节也终",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513054.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b565db2807",
-      "title": "早上喂鸡、跟马聊大事：Anthropic CEO 阿莫迪称 Claude AI 像金毛犬",
-      "url": "https://www.ithome.com/1/044/437.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-19T04:24:31.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 19 日消息，在接受 The HUGE* Conversation 采访时，Anthropic 首席执行官达里奥 · 阿莫迪（Dario Amodei）表示， 在他潜意识里，把 Claude 想象成一只金毛寻回犬（Golden Retriever）。 IT之家注：金毛寻回犬常简称“金毛”，是一种体型中大型的犬种。它原本是猎犬，用来在狩猎时把被击落的水鸟叼回给主人，因此叫“寻回犬”。 当被问及人工智能（AI）是否具有感知能力时，阿莫迪称，意识仍是一门尚无定论",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/044/437.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-4ee007e799",
-      "title": "腾讯 WorkBuddy 接入阿里最新一代千问大模型 Qwen4-Max，未来面向所有用户开放",
-      "url": "https://www.ithome.com/1/044/423.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-19T04:06:28.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 19 日消息，腾讯 WorkBuddy 今天（19 日）宣布，内置模型正式接入阿里的 Qwen4-Max。该模型是最新一代千问大模型，拥有 2.4 万亿参数，具备原生视觉能力，支持百万 token 上下文窗口。 据悉，因资源紧张，当前订阅用户优先调用， 未来有资源会逐步面向所有用户开放 。 IT之家获悉，WorkBuddy 已接入的模型包括不限于 DeepSeek-V4.1-Flash、MiniMax-M4、GLM-5.4、GLM-5.3、Kimi-K3.",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/044/423.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-ea0345f5e5",
-      "title": "几个月前还被说掉队，Google 怎么靠 Gemini 4 翻盘？",
-      "url": "https://www.woshipm.com/ai/6513052.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T03:58:01.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "三四个月前硅谷还在唱衰Google，DeepMind每隔两三周就发一个模型，从Argon、Carbon到Hydrogen和Neon接连登场。背后是后训练重心转向打磨手感：哪怕放弃2%的榜分，也要换一个更顺手的模型，这场翻盘怎么做到的？ 三四个月前，硅谷到处都在唱衰 Google。那阵子 Gemini 3.1 发完之后沉寂了很久，Jeff Dean 离职创业，Demis 也调去了 Google 内部的其他板块，不少人觉得 Google 在大模型这场仗里已经掉队了，再也追不上来。",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6513052.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-89a4c2ed55",
-      "title": "AI 日刊：每天自动更新的 AI 与开源资讯站",
-      "url": "https://juejin.cn/post/7720552744633581578",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-19T03:53:28.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "从公开 RSS、Hacker News、GitHub 与 arXiv 自动采集，用规则筛选与可选 AI 整理，每天生成 10 条值得关注的 AI 与开源科技精选，并通过 GitHub Actions 免费部署到 GitHub Pages。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7720552744633581578"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b4b2e3cc20",
-      "title": "107 万篇新闻洞察：AI 让出稿提速 7.6%、信源减少 6%、评论区冷清 23%",
-      "url": "https://www.ithome.com/1/044/412.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-19T03:35:26.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 19 日消息，卑诗大学尚德商学院最新研究显示，记者使用 ChatGPT、Claude 等大语言模型辅助写稿，虽然能提高发稿速度，却会减少文章的信息来源，并降低读者的互动热度。 IT之家注：卑诗大学全称不列颠哥伦比亚大学，创立于 1908 年，是加拿大卑诗省的公立研究型大学。而尚德商学院是加拿大领先的学术型商学院，在 2026 年全球 QS 商科本科排名中排第 36 位。 研究团队采访了韩国 16 家主流媒体的 43 名记者，并分析了 111 家媒体的 10",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/044/412.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-267bd01fe7",
-      "title": "特斯拉美国官网小幅改版，重构 Model 3 与 Model Y 两款车型产品页面",
-      "url": "https://www.ithome.com/1/044/410.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-19T03:30:35.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 19 日消息，特斯拉现已在美国官网对旗下 Model 3、Model Y 官网产品页面进行重新设计（IT之家注：特斯拉中国官网界面暂未变更）。 ▲ 特斯拉美国官网 ▲ 特斯拉中国官网 据外媒 Teslarati 介绍，新版官网采用主车型展示页与各配置独立介绍页相结合的结构，分别展示不同版本车型的售价、续航里程、性能参数及配置特点，方便消费者了解和比较。 以特斯拉 Model 3 为例，其官网主页顶部新增由 3 张幻灯片组成的轮播区域，分别对应三个车型版本，",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/044/410.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-16610fde4f",
-      "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
-      "url": "https://www.tmtpost.com/8246158.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-19T03:18:48.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "何谓AI汽车，有了新的答案",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8246158.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-d549eeeb9b",
-      "title": "做了4个应用后，我对AI产品商业化的思考",
-      "url": "https://www.woshipm.com/ai/6511666.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-19T03:17:05.000Z",
+      "id": "n-09739d761c",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2026-12-19T18:29:30.000Z",
       "category": "industry",
       "categoryLabel": "行业应用",
-      "summary": "AI应用开发者如何跨越短期不赚钱的困境，走向真正的商业化？本文作者结合4个AI应用的实战经验，坦诚分享了对AI应用商业化逻辑的深度思考，包括竞争应对、技术积累、用户运营及变现策略，为AI应用开发者提供了一条清晰的盈利路径参考。 这篇文章，分享一下我过去几年历经4个AI应用开发和商业化之后，总结的一些对于AI应用如何实现商业化的一些思考，对于我自己而言，其实也是想清楚作为「AI应用开发者」这条道路的商业逻辑。在这篇文章里面我主要分享几个话题： 1.开发者短期很难通过单纯的「ai",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time n",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6511666.html"
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50968353"
         }
       ],
       "score": 1
@@ -1228,82 +1306,6 @@
         }
       ],
       "score": 3
-    },
-    {
-      "id": "n-6864209854",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-17T17:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-        }
-      ],
-      "score": 3
-    },
-    {
-      "id": "n-a52b367186",
-      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "WIRED AI",
-      "sourceId": "wired",
-      "region": "global",
-      "published": "2026-12-17T17:00:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "sources": [
-        {
-          "name": "WIRED AI",
-          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-5fbd0d13d4",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "source": "Google AI Blog",
-      "sourceId": "googleai",
-      "region": "global",
-      "published": "2026-12-17T17:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "sources": [
-        {
-          "name": "Google AI Blog",
-          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-95fe6ff3de",
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-17T16:45:43.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 37 # Comments: 11",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
-        }
-      ],
-      "score": 1
     }
   ],
   "logs": [
@@ -1312,7 +1314,7 @@
     "[成功] IT之家：解析 12 条",
     "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[成功] 掘金：解析 12 条",
+    "[跳过] 掘金：no items",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
