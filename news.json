@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T06:15:27.063Z",
+  "updated": "2026-12-24T18:50:37.057Z",
   "windowHours": 12,
   "sources": [
     {
@@ -139,25 +139,25 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 31,
-      "agent": 12,
+      "model": 30,
+      "agent": 13,
       "industry": 17
     },
     "bySource": {
-      "InfoQ中国": 7,
-      "人人都是产品经理": 10,
-      "IT之家": 5,
-      "量子位": 1,
-      "钛媒体": 4,
-      "开源中国": 2,
-      "少数派": 1,
-      "Hacker News": 15,
-      "TechCrunch AI": 6,
+      "InfoQ中国": 11,
+      "奇客Solidot": 4,
+      "IT之家": 3,
+      "掘金": 4,
+      "钛媒体": 2,
+      "人人都是产品经理": 3,
+      "开源中国": 3,
+      "The Verge AI": 5,
+      "TechCrunch AI": 7,
+      "MIT Tech Review": 2,
+      "Hacker News": 10,
       "Ars Technica AI": 1,
-      "The Verge AI": 3,
       "WIRED AI": 2,
-      "OpenAI": 2,
-      "MIT Tech Review": 1
+      "OpenAI": 3
     },
     "byRegion": {
       "cn": 30,
@@ -165,6 +165,329 @@
     }
   },
   "items": [
+    {
+      "id": "n-03ca6d3fe3",
+      "title": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
+      "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-24T19:00:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/m606MAcsbeTJXsoVJU9V?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-0929864d65",
+      "title": "刘知远预判 2027 年 AI 三大转向！面壁智能让AI从零写训练框架：端侧 RSI 或在 2028 年出现",
+      "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-24T18:13:11.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/rWkOEexC2tmBTze1BQKB?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-75f4c5bd81",
+      "title": "管AI像带团队：一个内容主编的五层AI工作法｜企业AI应用场景案例",
+      "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-24T17:00:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/I3bSOeehIV0fRuf57fOF?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-a6ba34cebe",
+      "title": "Anthropic 新模型拒绝回答数学问题",
+      "url": "https://www.solidot.org/story?sid=86251",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2026-12-24T16:22:35.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86251"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-789e818757",
+      "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
+      "url": "https://www.ithome.com/1/047/239.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-24T16:17:04.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度高达每小时 189 公里的情节 。 警方介绍，鉴于视频发布者鲁某 立即删除了 该视频，并未造成大面积传播影响，警方对其进行了严肃批评教育。 IT之家提醒，根据《互联网信息服务深度合",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/239.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-344f8fa139",
+      "title": "测了5套Skills、调了十几次提示词：ToB售前的专业，怎样被AI放大｜企业AI应用场景案例",
+      "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-24T16:00:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/xzOlUs0Gl76uEBkW27d3?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-c681093cbd",
+      "title": "华为计算：潞晨科技 Colossal-AI 基于昇腾打通世界模型训练到评测全链路",
+      "url": "https://www.ithome.com/1/047/237.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-24T15:55:10.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 24 日消息，据华为计算官方公众号消息，潞晨科技联合昇腾发布基于 Colossal-AI 的物理 AI 高效训练解决方案，实现了国内算力平台上从世界模型适配、分布式训练、算子优化、精度验证到闭环仿真评测的 全链路打通 。 据介绍， 该方案已支持 Cosmos3-Edge、CloudRobo-WM 1.2 等世界模型 ，在保障训练精度的同时，实现端到端训练算效达到海外主流算力平台官方框架的 1.48 倍， 单样本算力租赁成本降低约 65% ，可为具身智能及物",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/237.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-e13907706b",
+      "title": "荷兰禁售 Meta 智能眼镜",
+      "url": "https://www.solidot.org/story?sid=86250",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2026-12-24T15:49:55.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86250"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-db23697232",
+      "title": "联想高管反驳 AI 时代“大睡理论”：终身学习可能是我们最后的一个技能",
+      "url": "https://www.ithome.com/1/047/236.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2026-12-24T15:42:21.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 12 月 24 日消息，“AI 负责卷，人负责睡。”最近，这套被称作“大睡理论”的说法走红网络。 关于“大模型几个月就换代，今天学会的操作下次更新可能作废，不如养好身体等更强的模型。个人如此，企业能否也躺平观望？”据第一财经报道，联想集团副总裁、联想中国首席战略官阿不力克木（阿木）今日给出了一个干脆的回答：“ 肯定睡不了大觉。 ” 阿木直言：“ 终身学习可能是我们最后的一个技能 。你睡过去，醒过来可能就没你什么事了。” “通过 AI 来降低费用，这不是本事，用 AI",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/047/236.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-164ba54177",
+      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
+      "url": "https://juejin.cn/post/7722742431655034906",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-24T15:39:20.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "AI Coding 的质量瓶颈不是让 AI 写更多代码，而是最小上下文+可判定约束+人写验收。把整份代码库塞进上下文，关键约束会被埋进中间位置被模型遗忘。附 6 类症状对照表与上下文体检脚本。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7722742431655034906"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-35b25cdb85",
+      "title": "时区如何影响漏洞响应速度",
+      "url": "https://www.solidot.org/story?sid=86248",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2026-12-24T15:30:53.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "在 AI 辅助漏洞发现的时代，安全漏洞从披露到被利用的时间间隔越来越短。以前开发漏洞利用需要耗费数天甚至更长时间，因此不同时区响应新披露安全漏洞的几小时差异并不重要。但在 AI 时代，当一个时区的工作时段披露了一个安全漏洞，另一个时区的开发者在睡醒之后可能会发现漏洞利用已经开始了。Python 软件基金会的安全开发者 Seth Larson 探讨了时区如何影响漏洞响应速度。他分析了 2026 年的 CVE 数据集，发现位于 UTC+4 到 UTC+8 时区的开发者面临明显的漏",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86248"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-dd5d47d0f9",
+      "title": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解",
+      "url": "https://juejin.cn/post/7722699410459279360",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-24T15:23:09.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解 引言： 最近有点忙，先和筒子们说声抱歉 最近一直在忙工作和开源，断更了一段时间，先和筒子们说声抱歉。 首先恭喜我最近几个月深度参与的",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7722699410459279360"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-fb5dfcba85",
+      "title": "平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？",
+      "url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2026-12-24T15:00:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/cockclhIW8waaRCxvdVk?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-e8b784df48",
+      "title": "三代模型，一条长线：面壁智能要把AI带进生活现场",
+      "url": "https://www.tmtpost.com/8252328.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-24T14:29:27.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "全球首个原生全双工全模态智能体模型MiniCPM-o 5.5正式亮相。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8252328.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-a5fada38db",
+      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "url": "https://juejin.cn/post/7722734622572003362",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-24T14:27:54.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Claude 5.6 起结构化输出可能永远不符合你的 schema：返 200、照计费、SDK 不重试。4 处必查，附一段现在就能跑的自测。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7722734622572003362"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-e91d75f696",
+      "title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
+      "url": "https://www.tmtpost.com/8250297.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2026-12-24T14:24:53.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "专业AI打底、专家接力护航，把“看病难”拆成可落地的服务。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8250297.html"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-0e2e45c685",
+      "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
+      "url": "https://juejin.cn/post/7722734622571905058",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2026-12-24T14:01:37.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "NOCA 一天涨了 2957 颗星。Lite 模式不接模型跑通：命令 57ms 回包，审计库每请求一行，password 字段自动 [redacted]，第二个会话直接被拒。安全控制全在模型外面。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7722734622571905058"
+        }
+      ],
+      "score": 1
+    },
     {
       "id": "n-bcc48337e8",
       "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
@@ -223,6 +546,44 @@
       "score": 2
     },
     {
+      "id": "n-c2f210ce5d",
+      "title": "实战分享：从0到1手搓一个 Agent Harness",
+      "url": "https://www.woshipm.com/ai/6516653.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-24T11:26:31.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "agent loop、tool call、MCP、subagent、上下文压缩，这些词很常见，但我并不清楚它们的底层代码，总感觉理解不够深刻，于是参考 dsh 从 0 写了一个最小实现，从一次 llm http 请求开始，一步步长成一个能调工具、能持久化、能对外提供服务、能接 MCP、能派子 agent 的 agent。每一节只讲核心原理和核心代码。 1. 介绍 我对 agent 一直处于一种模糊理解的情况，总感觉它很神秘，很多概念听过，也能说两句，但没 办法和 代码对上，理",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6516653.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-f22df62360",
+      "title": "AI大厂，集体盯上了用户的“嘴”？",
+      "url": "https://www.woshipm.com/ai/6516651.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2026-12-24T11:22:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "对于绝大多数职场人来说，每天上班还是键盘、鼠标、触摸板来回框框一顿操作是常态了。毕竟这套交互方式，我们已经用了几十年。 不过，最近国内外AI大厂的一系列动作，让我觉得未来的办公方式可能真的会发生一些变化。 昨天，CNBC发了一篇挺有意思的报道，称陪伴了我们几十年的键盘和鼠标，正在受到AI语音交互的挑战，翻译成大白话就是以后可能没有键盘鼠标了。 12月14日，ChatGPT推出了Skydive。这款产品有意思的地方在于，它不需要你离开正在使用的软件，AI可以实时看到你的电脑屏幕",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6516651.html"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-5290909054",
       "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
       "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&utm_medium=article",
@@ -261,6 +622,44 @@
       "score": 2
     },
     {
+      "id": "n-f311a6d3f8",
+      "title": "phimint：Rust 写的终端 AI 编程 agent — v0.18.0 发布：精简优化工具、新增 --headless",
+      "url": "https://www.oschina.net/news/504527",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "region": "cn",
+      "published": "2026-12-24T10:44:50.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "phimint v0.18.0 已发布（2026-12-24）。phimint 是一个用 Rust 写的终端 AI 编程 agent：一条命令装上，配好 API key，就能在终端里把需求变成跑通的代码。这一版动了三件比较根子上的事：系统提示词变成三档、由主模型来决定用哪一档；工具菜单从一长串收成四个器官；多了一个不下终端、跑完一轮就出结果的无头模式。 ...",
+      "sources": [
+        {
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/504527"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-f4f4d195d2",
+      "title": "6 万条对话只处理 192 条，Farsight 让数据库按需调用大模型",
+      "url": "https://www.oschina.net/doc/860",
+      "source": "开源中国",
+      "sourceId": "oschina",
+      "region": "cn",
+      "published": "2026-12-24T10:23:04.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "要列出 361,822 段航空服务对话中出现过的所有处理结果，需要让模型逐条读完吗？加州大学欧文分校的 Ashwin Gerard Colaco 等人在 AirDialogue 数据集上做了一次去重查询，系统处理了 192 条记录就得到了与全量计算相同的结果。这次查询能提前停止，关键在于处理结果的可选类别事先已经确定。每个类别都出现过一次以后，...",
+      "sources": [
+        {
+          "name": "开源中国",
+          "url": "https://www.oschina.net/doc/860"
+        }
+      ],
+      "score": 1
+    },
+    {
       "id": "n-8548b833de",
       "title": "AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动",
       "url": "https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8?utm_source=rss&utm_medium=article",
@@ -280,479 +679,156 @@
       "score": 2
     },
     {
-      "id": "n-31d11b36f4",
-      "title": "WorkBuddy 居然只用了一半：连上 ima 知识库，它才算真正懂你。",
-      "url": "https://www.woshipm.com/ai/6516101.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
+      "id": "n-4a61e20629",
+      "title": "腾讯旗下顶级 AI 部门“优图实验室”进行组织调整",
+      "url": "https://www.oschina.net/news/504522",
+      "source": "开源中国",
+      "sourceId": "oschina",
       "region": "cn",
-      "published": "2026-12-24T05:59:29.000Z",
+      "published": "2026-12-24T09:49:56.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "老章把一年的文件搬进 ima 知识库，再用 WorkBuddy 配合自开发的 z-life-trajectory Skill 画年度复盘长图，并演示成果回流知识库后如何持续积累。 上个月，我开源了 z-life-trajectory，这个 Skill 可以把一个人的一生画成动态长图，没想到评论区很多读者用它画起了娱乐明星。 说实话很多人包括我，很想绘制一张自己的，哪怕只画 2026 年1的。 难就难在资料，名人的生平网上一搜一大把，我的资料分散在电脑各处，直接丢给 Agent",
+      "summary": "12 月 24 日，根据多方媒体报道，腾讯决定调整优图实验室业务，撤销该组织，相关业务整合进腾讯云与智慧产业事业群（CSIG）的其他部门。 腾讯给记者的官方回应与「撤销」的说法有细微差别。原话是：「大模型技术快速发展，对 AI 研发效率和业务经营也提出了新的要求，优图实验室将进行组织调整，相关研究和业务将融入业务...",
       "sources": [
         {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516101.html"
+          "name": "开源中国",
+          "url": "https://www.oschina.net/news/504522"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-86fb0b43c4",
-      "title": "微软 Win11 AI+ PC 换底层模型：参数量缩小 39.47%、上下文长度增 814.29%。",
-      "url": "https://www.ithome.com/1/046/812.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
+      "id": "n-fe51d99bc7",
+      "title": "AI 公司高管雇佣女巫提供商业指导和魔法服务",
+      "url": "https://www.solidot.org/story?sid=86246",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
       "region": "cn",
-      "published": "2026-12-24T05:58:42.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 24 日消息，科技媒体 Windows Central 于 12 月 22 日发布博文，报道称微软计划于 2027 年 1 月开始升级 Windows 11 AI+ PC（也称 Copilot+ PC）的本地 AI 模型， 从现有的 Phi Silica 升级到 Aion 1.0 Instruct。 在参数规模方面，Aion 1.0 Instruct 的参数量为 2.3B，相比较 Phi Silica（3.8B）缩小 39.47%。不过模型的上下文长度从现",
+      "published": "2026-12-24T09:38:18.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Business Insider 报道，AI 公司高管为在竞争激烈的 AI 行业占据优势而不惜使用任何手段。一名叫 Amy Angelo 的占星术士透露，她的公司经常为包括 Meta 和 OpenAI 在内的企业提供占星服务。OpenAI 高管曾聘请 Angelo 根据员工的太阳星座（sun signs，即出生时太阳所处黄道位置）分析团队动态。Angelo 的结论是团队的集体太阳星座是巨蟹座。经历这一切的一名匿名 OpenAI 员工表示现在仍然不知道他们是严肃的还是在搞笑。另",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/812.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-ebe1ede883",
-      "title": "分享最近很火的 8 个 AI 视频玩法，附完整提示词",
-      "url": "https://www.woshipm.com/ai/6516099.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T05:58:17.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "用 TapNow CreativeOS 2.0 等工具实测 8 种 AI 视频玩法，从地球弧线城市宣传片、格斗到滑雪雪崩大片，附完整提示词，并对比 Seedance、HappyWan 等模型各自擅长的场景。 今天，给大家分享几个有趣的 AI 视频玩法。正好看到 TapNow CreativeOS 2.0 桌面端更新了，我就把它们都试了一遍，顺便把成片、制作过程和完整提示词一起分享给大家。 1 城市宣传片 最近，X 上出现了很多这种弧线短片，很火。 包括 Claude 的新模型",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516099.html"
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86246"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-ac09008474",
-      "title": "GPT-Ada走进芯片与机器人：OpenAI把Agent推向实体工程",
-      "url": "https://www.woshipm.com/ai/6516097.html",
+      "id": "n-10d4f465cd",
+      "title": "腾讯混元 Hy4.1 flash 实测：比 DeepSeek 快四成，少烧一半 Token",
+      "url": "https://www.woshipm.com/ai/6516488.html",
       "source": "人人都是产品经理",
       "sourceId": "woshipm",
       "region": "cn",
-      "published": "2026-12-24T05:52:23.000Z",
+      "published": "2026-12-24T09:20:44.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "OpenAI 的 GPT-Ada 瞄准跨工具、跨仿真的长链路工程：两天写出 JavaScript 引擎，设计 CPU、做 GPU 优化，并进入机器人、汽车与笔记本电脑的实体设计环节。 能让模型写出一个网页，已经不再稀奇。更难的是把它放进一个需要反复验证、调试和协作的工程环境里：既要设计 CPU，又要跑 EDA 检查；既要改 GPU 内核，又得兼顾吞吐、延迟与硬件调度；既要控制机械臂，还得随时根据摄像头画面修正动作。 OpenAI 新推出的 GPT-Ada，瞄准的正是这类任务。",
+      "summary": "腾讯混元发布 Hy4.1 flash，在 WorkBuddy 首发。文章用十个真实办公任务对比 DeepSeek-V4.1-Flash：OSWorld 2.1 上 Token 消耗降 34%、任务成功率升 6.8%，PPT 与表格处理更快。 腾讯混元最近进化很快，11月推出 Hy4 和 Hy4 flash 之后，刚刚发布了 Hy4.1 flash 这次，Hy4.1 flash 把 WorkBuddy Harness 引入强化学习训练，扩充了很多办公场景的训练数据，办公三件套（",
       "sources": [
         {
           "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516097.html"
+          "url": "https://www.woshipm.com/ai/6516488.html"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-dbef86ff3f",
-      "title": "影驰发布 AI 智能体主机：基于同德产品，两款搭载锐龙 AI Max+ 395",
-      "url": "https://www.ithome.com/1/046/807.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-24T05:34:45.000Z",
+      "id": "n-3db15bfa91",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-24T18:00:00.000Z",
       "category": "agent",
       "categoryLabel": "智能体应用",
-      "summary": "IT之家 12 月 24 日消息，影驰 (GALAX) 今日正式发布 3 款 AI 智能体主机。从机身上的标志可以看出， 这三款新品实际上来自影驰母公司同德 (Palit) ，与 同德本周早些时候推出的迷你主机 类似但有差异。 XTR Station 395 (PLUS) 基于 AMD 锐龙 AI Max+ 395 处理器 。标准版集成 64GB LPDDR5X-8000 内存，预装 1TB SSD 存储，提供 2 个 2.5GbE RJ-45；PLUS 版集成 128GB",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having",
       "sources": [
         {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/807.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-cd7a847154",
-      "title": "鸿海、川崎重工合资设立 AI 机器人企业，初期聚焦标准半人形机器人",
-      "url": "https://www.ithome.com/1/046/803.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-24T05:16:47.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 24 日消息，鸿海科技集团本月 22 日宣布与日本工业机器人巨头川崎重工展开合作，双方将共同出资设立 AI 机器人公司。这一合资企业将以“重塑 AI 机器人，赋能真实世界”为核心愿景， 加速推动 AI 机器人的实际商业化应用 。 IT之家了解到，鸿海集团创投基金与鸿海旗下广宇科技将对合资企业共同持股 51%，川崎重工则持股 49%。 该合资企业初期将以川崎重工的工业及人形机器人技术为基础， 聚焦标准半人形机器人 ，打造智慧工厂与智慧医院；未来则将进一步探索",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/803.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-2e7a3b477e",
-      "title": "月活300万的腾讯龙虾，说没就没了",
-      "url": "https://www.woshipm.com/ai/6516297.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T05:12:49.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "今年春天，大厂争着养龙虾。到了冬天，大厂开始给龙虾办葬礼。。 今天凌晨，腾讯旗下的QClaw正式停止运营。从今年3月开启内测到今天关停，只活了9个多月。 其实，QClaw的成绩并不算差。据QuestMobile的数据，今年9月，它的月活一度达到317.3万。 再看看其他国产龙虾现在的用户规模。 据各家厂商公布的数据，字节豆包工作日活已突破1200万，腾讯WorkBuddy日活突破1000万，阿里千问办公早在9月初就宣布上线首月用户突破3000万。 而据AI产品榜最新公布的11",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516297.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-ef3f0af540",
-      "title": "Epoch AI：笔记本能跑的开放权重 AI 模型，平均落后最前沿模型 11 个月",
-      "url": "https://www.ithome.com/1/046/801.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-24T04:54:02.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 24 日消息，AI 研究机构 Epoch AI 当地时间 12 月 22 日发布的一份研究报告显示，自 2024 年 1 月以来，以 Epoch 能力指数（ECI）衡量，能够在配备 48GB 内存的 MacBook Pro 上运行的顶尖开放权重 AI 模型，平均需要 11.2 个月才能达到此前最前沿 AI 模型的能力水平。 这意味着，如今具备一定动手能力的用户，无需接入任何 API 服务，就能在笔记本电脑上运行 AI 智能体，完成编程及其他复杂推理任务，达",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/801.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f2e570c0f5",
-      "title": "美国警方试用 AI 转录工具，查错花的时间比省下的还多",
-      "url": "https://www.ithome.com/1/046/798.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-24T04:41:16.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 24 日消息，据英国《金融时报》当地时间 12 月 23 日报道，负责监督英格兰和威尔士警方使用人工智能技术的机构透露，美国警方在一次 AI 转录软件试验中发现， 警员检查转录错误所花费的时间，甚至超过了使用这款软件节省的时间。 英国警务人工智能机构 PoliceAI 负责人亚历克斯 · 默里（Alex Murray）表示，鉴于美国警方的试验结果， 该机构已否决了部分软件的引入计划，认为这些软件看似节省了成本，实际上却得不偿失 。 默里称，美国某地警方的警",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/046/798.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-9894f0e309",
-      "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "url": "https://www.qbitai.com/2026/12/519077.html",
-      "source": "量子位",
-      "sourceId": "qbitai",
-      "region": "cn",
-      "published": "2026-12-24T04:05:53.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "通用AI的工业化改造",
-      "sources": [
-        {
-          "name": "量子位",
-          "url": "https://www.qbitai.com/2026/12/519077.html"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
         }
       ],
       "score": 3
     },
     {
-      "id": "n-ccb27d94bd",
-      "title": "AI正在改变营销，品牌的长期价值如何形成？",
-      "url": "https://www.woshipm.com/marketing/6515963.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:49:05.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "《组织科学》研究显示，AI 能力范围内参与者速度提高 25.1%、任务量增加 12.2%，超出边界时正确率反降 19个百分点。英敏特报告谈 AI 营销：品牌的长期价值如何形成，取决于消费者对品牌的信任与真实性，B2B 营销要借客户洞察重建关系。 人工智能正在改变市场营销行业的工作方式，这一点已经没有太多争议。 最近阅读了一些很有意思的学术研究，讨论了人工智能对于消费者、品牌、市场营销以及消费者洞察的影响。但相比于技术到底能够帮助营销人员完成多少工作或者提升多少效率，我更关心这",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/marketing/6515963.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-03f9300364",
-      "title": "57天月活破百万，Pickle想做亚洲下一个超级App",
-      "url": "https://www.woshipm.com/share/6516092.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:38:35.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "韩国个人智能体 Pickle 内测 57天月活就突破 100万，团队仅 6 人，最新融资 7300万美元。它想成为隐形超级 App，替用户对时间、订餐厅，也面临平台限制与巨头自研的夹击。 韩国人的AI新宠。 当年《来自星星的你》热播，千颂伊凭一己之力，让不少人也养成了初雪天吃炸鸡配啤酒的习惯。 今年冬天，在首尔想约朋友吃顿炸鸡，只要让各自的AI去对个时间，再顺手给餐厅打个电话订位就行。 办成这事的个人智能体叫Pickle，原本面向美国市场设计，结果在韩国开启邀请制内测仅57天",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/share/6516092.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-d4fba6f0a4",
-      "title": "如何在 AI 时代打造有温度的产品",
-      "url": "https://www.woshipm.com/ai/6515955.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:37:57.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "当 AI 让写代码和照抄界面都变便宜，「把功能做出来」不再是护城河。作者在小程序里折腾出猫头鹰爷爷等细节，总结出告别留体面、把错误提示翻成人话、看见被忽略的人等 5 条微设计法则，并附上一段可直接发给 AI 的产品温度体检提示词。 这两年用 AI 做产品，我越来越强烈地感受到一个变化： “把功能做出来”，正在变得前所未有地廉价。 今天你花三天做出一个拍照录错题的小程序，明天可能就有人让 AI 照着界面十分钟复刻出十个一模一样的竞品。代码越来越快、组件越来越标准、大家调的大模型",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6515955.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-411ae5f409",
-      "title": "Claude 5.6实测：15个案例看懂多轮精修的边界",
-      "url": "https://www.woshipm.com/ai/6516090.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:37:53.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "15个案例覆盖三维看房、海战与碎纸还原，每题两轮精修，用 Sonnet 5.6 与 Opus 5.6 的表现说明多轮修改能走多远，也列出第二轮该锁住哪些条件、如何核对每一处改动。 同一个模型，跑分高不等于你随手一句话就能得到成片。把任务换成三维看房、物理海战、Blender 产品片、碎纸文件复原和视频剪辑后，模型的强项与短板会露得很直接。 这轮测试给 Claude Sonnet 5.6 和 Opus 5.6 准备了 15 个案例，其中 6 个与 GPT-6.3 Astra 做",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516090.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-af93eb90dc",
-      "title": "月访问近2亿的WorkBuddy，又接实用新模型",
-      "url": "https://www.woshipm.com/ai/6516086.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:36:21.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "这增速也是羡煞旁人了：WorkBuddy 月访问量从 0.85 亿涨到 1.94 亿，又接入 Kimi-K3.2-Flash。文章把它和 DeepSeek-V4.1-Flash 同批实测：Kimi 更快更省，DeepSeek 在网页与 3D 效果上更好。 易观分析，2026 年 11 月的中国 AI 原生办公智能体访问量榜单显示： 2026 年 11 月，WorkBuddy 月访问量达到 1.94 亿，接近2 亿。 第二、三名分别是千问办公1.45 亿，豆包工作0.83 亿。",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516086.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-98d84ecb89",
-      "title": "连夜总结了10种张力拉满的AI动画神级玩法，我决定开源1个动画导演Skill",
-      "url": "https://www.woshipm.com/ai/6516078.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2026-12-24T03:35:21.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "临近羊年，作者把全网刷屏的45秒跨材质动画《一只虾逃出了中国美术史》拆解成通用玩法，一口气整理了10条可直接替换主体的提示语，还开源了一个动画导演Skill，能把一句脑洞拆成首帧生图词和按秒分镜。 马上就要到羊年了，不多啰嗦，先蹭上一个最近全网都在疯狂二创的热门玩法。 前阵子有大佬用可灵4.5 Preview做了一条45秒的爆款《一只虾逃出了中国美术史》直接刷屏了，连官媒都下场转发，大家都在扒提示词、改鱼改猫抄作业。 这条视频最牛的是45秒中主角每闯进一个新的画风，身体材质就",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6516078.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-646f1bf785",
-      "title": "全球TOP级游戏主播做AI游戏，AI集体“发疯”，还惊动了Codex负责人？",
-      "url": "https://www.tmtpost.com/8249302.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-24T03:33:42.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "从Claude到GPT，一支AI游戏开发团队。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8249302.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-409d1554fe",
-      "title": "土巴兔王国彬：获客前移至AI问答，装企比拼转向可核验数据",
-      "url": "https://www.tmtpost.com/8251553.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-24T03:33:13.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "当AI开始替消费者做第一轮筛选，那些依赖话术、包装和平台算法偏好的竞争策略正在失效，而沉淀了真实合同、质检记录和履约数据的商家，会更容易在机器的判断中被“看见”。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8251553.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-5b753d58d0",
-      "title": "OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改",
-      "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "region": "cn",
-      "published": "2026-12-24T03:32:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "OpenAI 发布了一篇题为《Animating worlds》的文章，展示艺术家如何使用其模型做出可完整编辑的动画作品。开篇第一句是：「你即将看到的一切，都由人类使用我们的 Voyager 模型进行创作。」 全文展示了艺术家用自然语言描述意图、由模型写代码调用专业 3D 工具，产出一个可以逐层拆开修改的场景。Voyager 是 OpenAI 面向...",
-      "sources": [
-        {
-          "name": "开源中国",
-          "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b8ecd925b1",
-      "title": "万亿大模型巨头，开始抢制药生意",
-      "url": "https://www.tmtpost.com/8251457.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-24T03:30:56.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "宏大叙事的另一面。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8251457.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-dd40d89991",
-      "title": "AI进入“会员制”，模型公司开始挑选新一代赢家",
-      "url": "https://www.tmtpost.com/8251461.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2026-12-24T02:43:29.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "模型开放给企业的一段领先窗口期，就像一张视频网站的会员卡。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8251461.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-cb495137a7",
-      "title": "SPL智能人力资源管理系统开源 v0.2.2",
-      "url": "https://www.oschina.net/news/504506",
-      "source": "开源中国",
-      "sourceId": "oschina",
-      "region": "cn",
-      "published": "2026-12-24T01:18:59.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "SPL人力资源管理系统（以下简称 SPL）是一款面向企业人力资源全业务场景的一体化管理系统。 当前开源基线以绩效闭环为核心，已经具备组织权限、人事基础、流程表单、知识内容、AI 应用、搜索和系统管理等能力。未来，SPL 将持续扩展人力资源业务域，逐步形成覆盖员工全生命周期的一体化平台。 本仓库采用前后端分离 + 后...",
-      "sources": [
-        {
-          "name": "开源中国",
-          "url": "https://www.oschina.net/news/504506"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-c4d6f04fdd",
-      "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
-      "url": "https://sspai.com/post/121384",
-      "source": "少数派",
-      "sourceId": "sspai",
-      "region": "cn",
-      "published": "2026-12-24T00:33:12.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
-      "sources": [
-        {
-          "name": "少数派",
-          "url": "https://sspai.com/post/121384"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-075a1a9682",
-      "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
-      "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-23T19:00:00.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-45472334af",
-      "title": "A sonnet for another machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-      "source": "Hacker News",
-      "sourceId": "hn",
+      "id": "n-788bf2a805",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
       "region": "global",
-      "published": "2026-12-24T02:13:48.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 286 # Comments: 286",
+      "published": "2026-12-24T16:01:28.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
       "sources": [
         {
-          "name": "Hacker News",
-          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
         }
       ],
-      "score": 1
+      "score": 3
+    },
+    {
+      "id": "n-65036cb55d",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch AI",
+      "sourceId": "techcrunch",
+      "region": "global",
+      "published": "2026-12-24T15:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-208ad2be60",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2026-12-24T10:50:37.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing",
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a10cc42251",
+      "title": "AI is giving people an extreme case of future shock",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "sourceId": "mit",
+      "region": "global",
+      "published": "2026-12-24T10:00:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away,",
+      "sources": [
+        {
+          "name": "MIT Tech Review",
+          "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ],
+      "score": 2
     },
     {
       "id": "n-c3d73c5a05",
@@ -924,6 +1000,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-45472334af",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "sourceId": "openai",
+      "region": "global",
+      "published": "2026-12-23T00:00:00.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+        }
+      ],
+      "score": 3
     },
     {
       "id": "n-7b24e43c08",
@@ -1209,110 +1304,15 @@
         }
       ],
       "score": 1
-    },
-    {
-      "id": "n-a12bb38e2c",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-22T02:18:16.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 416 # Comments: 175",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-55d9285397",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-22T00:09:39.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 305 # Comments: 51",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-081550d54d",
-      "title": "\"I can't give you that tokenizer\"",
-      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-21T23:34:20.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1646 # Comments: 495",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-663e978faf",
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-21T22:56:11.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 73 # Comments: 15",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://iacr.org/policy/ai_statement.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-2ae35fcec4",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source": "TechCrunch AI",
-      "sourceId": "techcrunch",
-      "region": "global",
-      "published": "2026-12-21T21:35:40.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-        }
-      ],
-      "score": 3
     }
   ],
   "logs": [
     "[成功] 量子位：解析 10 条",
-    "[跳过] 雷峰网：This operation was aborted",
+    "[跳过] 雷峰网：HTTP 502",
     "[成功] IT之家：解析 12 条",
     "[跳过] 极客公园：HTTP 403",
     "[成功] 少数派：解析 10 条",
-    "[跳过] 掘金：no items",
+    "[成功] 掘金：解析 12 条",
     "[成功] 开源中国：解析 12 条",
     "[成功] InfoQ中国：解析 12 条",
     "[成功] 人人都是产品经理：解析 12 条",
