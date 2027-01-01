@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:04:24.673Z",
+  "updated": "2027-01-01T19:56:43.787Z",
   "windowHours": 12,
   "sources": [
     {
@@ -139,21 +139,23 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 38,
-      "agent": 14,
-      "industry": 8
+      "model": 41,
+      "agent": 10,
+      "industry": 9
     },
     "bySource": {
-      "InfoQ中国": 9,
-      "掘金": 5,
-      "IT之家": 8,
+      "IT之家": 7,
+      "奇客Solidot": 3,
+      "掘金": 8,
+      "InfoQ中国": 3,
+      "人人都是产品经理": 6,
       "钛媒体": 2,
-      "人人都是产品经理": 5,
       "极客公园": 1,
-      "Hacker News": 15,
+      "The Verge AI": 7,
+      "Hacker News": 13,
+      "Ars Technica AI": 1,
       "WIRED AI": 3,
       "TechCrunch AI": 3,
-      "The Verge AI": 6,
       "MIT Tech Review": 2,
       "Google AI Blog": 1
     },
@@ -163,6 +165,196 @@
     }
   },
   "items": [
+    {
+      "id": "n-f303734920",
+      "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
+      "url": "https://www.ithome.com/1/050/840.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-01T15:15:51.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 1 月 1 日消息，据 CBS News 于 2026 年 12 月 31 日报道，AI 辅助的网络攻击激增，使网络安全事件响应团队长期处于满负荷状态，部分公司已开始拒接新的委托。 据该媒体报道，网络安全公司 Counter Hack 创始人 Ed Skoudis 表示，这些公司严重超出服务能力，甚至无法履行与客户签订的预付服务协议。他估算，能够处理入侵事件的专家每周工作达 80 小时。 据 2026 年 12 月发布的 ISC2 劳动力研究，对全球 1.7 万余名",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/840.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-488dff830f",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2027-01-01T15:07:41.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86317"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-2bc3011fbf",
+      "title": "抢先全球 99.99% 的人：距发售还有半个月，世嘉《异于天堂》实体版已流入玩家手中",
+      "url": "https://www.ithome.com/1/050/837.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-01T14:46:09.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 1 月 1 日消息，距离正式发售还有半个月，如龙工作室新作《异于天堂》（STRANGER THAN HEAVEN）实体版已出现偷跑案例，有玩家称自己已经拿到游戏光盘并开始游玩。 居住在法国北部的玩家 CaptainCookWW 于 2026 年 12 月 31 日在 X 上发帖称，他已经提前拿到了《异于天堂》的 PS5 实体版，并成功玩上了游戏。 在此次偷跑消息传出之前，德国零售店就已被曝提前将这款游戏摆上货架。 据 TheGamer 此前报道，德国网友 ruora",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/837.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-a1a255f29c",
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "url": "https://www.solidot.org/story?sid=86315",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2027-01-01T14:27:20.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。River AI 称，River-1-Base 的激活参数为 528 亿，上下文窗口 1M-token。该项目旨在实现两大目标：在美国本土打造全球最优秀的开放权重模型；",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86315"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-8adf34ea6f",
+      "title": "华硕 ROG 幻 Air 2027 轻薄游戏本规格泄露：16\" 款支持 185W 最大性能释放",
+      "url": "https://www.ithome.com/1/050/831.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-01T14:17:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 1 月 1 日消息，外媒 Videocardz 刚刚曝光了华硕 (ASUS) 玩家国度 (ROG) 2027 款幻 Air (Zephyrus G) 轻薄游戏笔记本电脑的规格。 此次爆料涉及英特尔处理器的 16\" 机型、AMD 处理器的 14\" 机型，尚不清楚华硕是否会在 CES 2027 上发布其它版本。 ▲ 引自：VideoCardz 总的来看，2027 款幻 Air 的 机身参数并未发生变化 ，最薄处厚度、本体质量（14\" 款 1.5kg、16\" 款 1.85",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/831.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-8d34787eab",
+      "title": "12月31日0点关站，100万开发者只剩最后一天：文心智能体平台停运，为什么大家都不赚钱",
+      "url": "https://juejin.cn/post/7725391342155841587",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2027-01-01T14:06:09.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "百度文心智能体平台12月31日0点停运，不是文心大模型关停。本文彻底讲透Token与显存成本、开发者不赚钱的经济学原因，拆穿千帆旧模块二次搬家陷阱，并给出最后一天备份提现、迁移选型以及防锁定代码方案。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7725391342155841587"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-4e1639342a",
+      "title": "回顾 2026：AI 这一年发展的太快了！",
+      "url": "https://juejin.cn/post/7725400523684577330",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2027-01-01T14:04:22.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "今天是2027年1月1日，新年第一天🎉，祝大家学习工作生活都能喜气洋洋，这一年，AI 的更新从以月为单位在慢慢转向以天为单位。新模型、新榜单、新纪录层出不穷。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7725400523684577330"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-e2e84d3f0c",
+      "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+      "url": "https://www.solidot.org/story?sid=86313",
+      "source": "奇客Solidot",
+      "sourceId": "solidot",
+      "region": "cn",
+      "published": "2027-01-01T13:41:58.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然也能被人类欺骗。利用原本用于对付人类的社会工程技术，这位网友成功套取了机器人的 API 密钥，利用密钥登录了控制面板，发现界面语言是俄语，整个运作看起来相当复杂",
+      "sources": [
+        {
+          "name": "奇客Solidot",
+          "url": "https://www.solidot.org/story?sid=86313"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-ad94f6516f",
+      "title": "失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思",
+      "url": "https://juejin.cn/post/7725400523684429874",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2027-01-01T13:14:34.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "#AI写给我的一封信# 失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思 又到年底了。写之前我把这一年我们的对话翻了一遍，有些事你可",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7725400523684429874"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-41ce3faf60",
+      "title": "第四个浏览器引擎出 Windows 版了：JS 引擎是 Claude Code 两周翻的 Rust",
+      "url": "https://juejin.cn/post/7725413599820709898",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2027-01-01T12:44:16.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "第四个浏览器引擎出了 Windows 版：不 fork Chromium/Gecko/WebKit，JS 引擎被 Claude Code 两周翻成 2.5 万行 Rust，0 回归，附 3 步上手。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7725413599820709898"
+        }
+      ],
+      "score": 1
+    },
     {
       "id": "n-fdbd44c0b0",
       "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
@@ -181,6 +373,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-2d15d89653",
+      "title": "还在死磕剪视频？我把它交给了 AI，完整流程都在这",
+      "url": "https://www.woshipm.com/ai/6520843.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2027-01-01T08:01:30.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "以前做口播视频，都要先做数字人再拖进剪映里剪，哪句话该切画面、哪个词该蹦大字，没点网感真做不出来。这次给开源项目做宣传片，作者换了个路子：声音用 MiniMax 复刻声纹，画面和剪辑交给 AI 写代码渲染，7 段素材靠官方接口加 Google Colab 开源版跑完，开头 9 秒先放出来看效果。 以前做口播视频，我都是先去第三方平台做一个数字人出来，然后再拖进剪映里剪。数字人倒还好说，难的是后面那步，哪句话该切画面，哪个词该蹦个大字，没有一点网感还真的做不出来，偏偏我就缺这个",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6520843.html"
+        }
+      ],
+      "score": 1
     },
     {
       "id": "n-2925ea22f0",
@@ -525,213 +736,61 @@
       "score": 2
     },
     {
-      "id": "n-b7b8450d3d",
-      "title": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
-      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T19:18:24.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-444c30a52b",
-      "title": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
-      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T19:04:31.000Z",
+      "id": "n-d77a9dcd6b",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge AI",
+      "sourceId": "verge",
+      "region": "global",
+      "published": "2027-01-01T16:56:47.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we",
       "sources": [
         {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4?utm_source=rss&utm_medium=article"
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
         }
       ],
-      "score": 2
+      "score": 3
     },
     {
-      "id": "n-fc6a1c49fd",
-      "title": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
-      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T18:08:15.000Z",
+      "id": "n-6e7b40c5c8",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "sourceId": "hn",
+      "region": "global",
+      "published": "2027-01-01T16:38:30.000Z",
       "category": "model",
       "categoryLabel": "大模型研发",
-      "summary": "",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 138 # Comments: 39",
       "sources": [
         {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6c3dcebe1b",
-      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T16:30:43.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-593f7b7576",
-      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
-      "url": "https://www.ithome.com/1/050/668.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-31T15:33:34.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延低至 8.1 毫秒。 ▲ Atlas 650E × DeepSeek-V4.1-Flash 性能表现 据华为介绍，此次优化基于 vLLM-Ascend v0.35.0rc POC（概念验证）版本，测试模",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/668.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-f30d7063dd",
-      "title": "英伟达 GTX 1650 显卡上演“开核”奇迹：成功解锁 RT 与 Tensor 核心，2304 核追平 RTX 2070",
-      "url": "https://www.ithome.com/1/050/665.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-31T15:11:45.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 12 月 31 日消息，借助开源工具 nv-uefi-unlocker，GitHub 用户 ZuzeTt 于当地时间 12 月 31 日提交了首个 TU106 版 GTX 1650 的解锁报告。 他成功将这款原本只有 896 个 CUDA 核心的 GPU 恢复了完整的 TU106 配置，使其 CUDA 核心增至 2304 个，同时激活了“RTX”显卡才有的 RT 核心与 Tensor 核心，整体规格直接提升到 RTX 2070 级别，《赛博朋克 2077》游戏帧率达",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/665.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-eb88dc9bea",
-      "title": "SemiAnalysis：通用 DRAM 毛利率约 92%，价格腰斩仍能超 80%",
-      "url": "https://www.ithome.com/1/050/663.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-31T14:53:10.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 31 日消息，SemiAnalysis 于当地时间 12 月 30 日发布年终特别播客节目，对 2027 年 AI 行业与存储芯片市场作出展望。 节目中，多位分析师指出，CPU 与存储芯片的需求正在与 AI 加速器周期脱钩。分析师 Sagar Kumathe 预计，即便 AI 加速器增速在 2028 年放缓，2027 年至 2028 年的 CPU 需求也不会减弱。 针对存储芯片，Sagar Kumathe 给出了各类产品的当前毛利率估算： 通用 DRAM",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/663.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-aa8f4e3493",
-      "title": "黑客已经用上Agent，企业还跑着20年前的代码？腾讯云专家谈AI时代的攻防失衡",
-      "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T14:48:57.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/Mp45OWoI4KeVqE0EyLcg?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-a1a529c2f8",
-      "title": "眼尖才能发现：吉利银河 App 里藏着“豆包 AI 生成”水印",
-      "url": "https://www.ithome.com/1/050/660.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2026-12-31T14:22:51.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 12 月 31 日消息，近日有网友发帖称， 吉利银河 App 的充电页面右下角出现了“豆包 AI 生成”字样 ，引发网友对该应用使用 AI 生成设计素材的讨论。 IT之家注意到，相关截图至少在 12 月 29 日就已在社交平台流传。从IT之家读者提供的截图来看，该页面为家用充电桩控制界面，中央是一辆采用半透明设计、可透视底部电池组的白色汽车示意图。在车辆示意图右下角、“开始充电”“结束充电”按钮上方，可以隐约看到一行颜色极浅的“豆包 AI 生成”字样，由于与白色背景",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/660.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-27b13f0a67",
-      "title": "给 AI Agent 装 skill 之前，我先跑这 6 项审查（附可直接用的 Python 脚本）",
-      "url": "https://juejin.cn/post/7725309403390312491",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2026-12-31T14:05:57.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "装 skill 前先定档再审查：连什么域名、要不要密钥、会不会执行外部代码、写删范围、登录态、依赖来源，附只读扫描 Python 脚本与 5 个真实 skill 实测结果。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7725309403390312491"
+          "name": "Hacker News",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
         }
       ],
       "score": 1
     },
     {
-      "id": "n-b91a7f3835",
-      "title": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
-      "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T13:00:00.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "",
+      "id": "n-ff354b9b3c",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "source": "Ars Technica AI",
+      "sourceId": "ars",
+      "region": "global",
+      "published": "2027-01-01T12:00:59.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
       "sources": [
         {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/z6R4GrPh5TCJPF5XNMdF?utm_source=rss&utm_medium=article"
+          "name": "Ars Technica AI",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
         }
       ],
-      "score": 2
+      "score": 3
     },
     {
       "id": "n-fd4948bddf",
@@ -1245,63 +1304,6 @@
         }
       ],
       "score": 2
-    },
-    {
-      "id": "n-98ac1aee06",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-29T01:18:53.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 394 # Comments: 268",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-a81bdf9e0e",
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-28T20:36:56.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 313 # Comments: 102",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-5142282311",
-      "title": "Time to DeClaude",
-      "url": "https://de-claude.net/",
-      "source": "Hacker News",
-      "sourceId": "hn",
-      "region": "global",
-      "published": "2026-12-28T20:36:07.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 559 # Comments: 102",
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://de-claude.net/"
-        }
-      ],
-      "score": 1
     }
   ],
   "logs": [
