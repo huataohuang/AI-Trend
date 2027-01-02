@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T19:56:43.787Z",
+  "updated": "2027-01-02T06:35:35.339Z",
   "windowHours": 12,
   "sources": [
     {
@@ -139,18 +139,19 @@
   "stats": {
     "total": 60,
     "byCategory": {
-      "model": 41,
-      "agent": 10,
-      "industry": 9
+      "model": 38,
+      "agent": 8,
+      "industry": 14
     },
     "bySource": {
+      "InfoQ中国": 2,
+      "人人都是产品经理": 4,
       "IT之家": 7,
-      "奇客Solidot": 3,
-      "掘金": 8,
-      "InfoQ中国": 3,
-      "人人都是产品经理": 6,
-      "钛媒体": 2,
+      "掘金": 6,
       "极客公园": 1,
+      "钛媒体": 1,
+      "奇客Solidot": 3,
+      "量子位": 6,
       "The Verge AI": 7,
       "Hacker News": 13,
       "Ars Technica AI": 1,
@@ -165,6 +166,215 @@
     }
   },
   "items": [
+    {
+      "id": "n-23464ac6d9",
+      "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+      "source": "InfoQ中国",
+      "sourceId": "infoq",
+      "region": "cn",
+      "published": "2027-01-02T10:00:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "",
+      "sources": [
+        {
+          "name": "InfoQ中国",
+          "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-c8a5f5cc6b",
+      "title": "有手就会，教你用WorkBuddy制作2D横版游戏",
+      "url": "https://www.woshipm.com/ai/6521028.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2027-01-02T06:20:09.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "AI 制作游戏今年也算挺火的一个领域。老马观察下来，不少人手搓出微信小游戏或各种沙雕游戏，在社交媒体上收获了不少流量；小红书、B站都上线了小游戏板块，抖音还给小游戏官方投流。这篇教你用 WorkBuddy 和开源 Skill「Agent Sprite Forge」，做出雨夜信差横版卷轴游戏。 AI制作游戏今年也算是挺火的一个领域，当然没有短剧跟漫剧那么火。但老马观察下来，也有不少人手搓出微信小游戏，或者各种沙雕游戏，在社交媒体上收获了不少流量。 小红书、B站都上线了这种小游戏",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6521028.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-591d1b6f39",
+      "title": "2027 年 AI 往哪走？三强分立，OpenAI 迎生死年",
+      "url": "https://www.woshipm.com/ai/6521009.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2027-01-02T06:12:06.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "过去这一年，硅谷和华尔街对 AI 的判断几乎正好相反：硅谷觉得外界严重低估了模型进步的速度，华尔街觉得硅谷严重高估了全世界愿意为 AI 能力付多少钱。Foundation Capital 合伙人 Ashu Garg 年底发了一篇对 2027 年 AI 格局的预测，在他看来，这两边大概率都是对的。 过去这一年，硅谷和华尔街对 AI 的判断几乎正好相反。硅谷觉得，外界严重低估了模型进步的速度；华尔街觉得，硅谷严重高估了全世界愿意为 AI 能力付多少钱。进 2027 年之前，Fou",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6521009.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-5125e8e958",
+      "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
+      "url": "https://www.ithome.com/1/050/945.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-02T05:49:30.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。 马斯克还给出了 Op",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/945.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-80b67e16a8",
+      "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
+      "url": "https://www.ithome.com/1/050/943.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-02T05:23:02.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。 据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。 具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试版",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/943.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-cb27308a8a",
+      "title": "撕开AI产品的“壳”：KFC、美团与第三方平台的灰色生意",
+      "url": "https://www.woshipm.com/ai/6520948.html",
+      "source": "人人都是产品经理",
+      "sourceId": "woshipm",
+      "region": "cn",
+      "published": "2027-01-02T05:17:40.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "你花钱买的AI会员，可能只是个“二道贩子”在背后偷梁换柱。本文用开饭馆的比喻，撕开大模型行业的“壳、芯、算、坑”，从第三方平台的灰色生意到模型智商的四大核心因素，帮你彻底看清AI产品背后的商业逻辑与技术真相。 你有没有遇到过这种诡异的事？ 同样是号称接入了顶级大模型的AI工具，前三天写出来的方案惊为天人，逻辑严密得像个十年老兵；到了第四天，它突然开始车轱辘话来回说，连你刚发过去的几百字背景资料都理解错了。 先别急着怀疑是不是自己提示词（Prompt）没写好。 作为一个在移动互",
+      "sources": [
+        {
+          "name": "人人都是产品经理",
+          "url": "https://www.woshipm.com/ai/6520948.html"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-42755ba130",
+      "title": "口述即可开发应用：Khadas 公布氛围编程终端 VIM 5 Block",
+      "url": "https://www.ithome.com/1/050/936.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-02T04:53:11.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 1 月 2 日消息，开源软硬件制造商 Khadas 本周四宣布将在 CES 2027 首次正式展示 AI 氛围编程终端 VIM 5 Block，宣称 用户仅需口述就能借助这款设备和 AI 的力量开发出应用程序 。 VIM 5 Block 基于晶晨 (Amlogic) 去年 9 月发布的 6nm 边缘 AI 处理器 A123X 。该芯片集成 4 个 Arm Cortex A320 CPU 内核，提供算力分别为 4 TOPS 和 8 TOPS 的两颗 NPU，具备低功耗",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/936.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-5524c80422",
+      "title": "砸千亿美元建数据中心还不够，印度首富阿达尼盯上 AI 模型和算力生意",
+      "url": "https://www.ithome.com/1/050/935.htm",
+      "source": "IT之家",
+      "sourceId": "ithome",
+      "region": "cn",
+      "published": "2027-01-02T04:40:45.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "IT之家 1 月 2 日消息，据彭博社报道，印度亿万富翁、阿达尼集团董事长高塔姆 · 阿达尼公布了决定集团未来扩张方向的五项“跨世代押注”，其中之一便是将 AI 业务从建设数据中心拓展至 对外提供 AI 模型和算力服务 。 ▲ 图源阿达尼集团官网 当地时间 1 月 1 日，阿达尼在 X 平台透露，另外四大布局方向分别是 可再生能源与电池储能、核电、铝业和飞机制造 。 阿达尼集团此前承诺斥资 1,000 亿美元 （IT之家注：现汇率约合 6,679.5 亿元人民币） ，到 20",
+      "sources": [
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/050/935.htm"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-febc622ba5",
+      "title": "Agent 改 1 行，diff 红了 2000 行",
+      "url": "https://juejin.cn/post/7725573452879134755",
+      "source": "掘金",
+      "sourceId": "juejin",
+      "region": "cn",
+      "published": "2027-01-02T02:23:50.000Z",
+      "category": "agent",
+      "categoryLabel": "智能体应用",
+      "summary": "Agent 改 1 行，diff 记 2000 增 2000 删。实测换行、GBK、BOM、尾行四类 diff 膨胀。",
+      "sources": [
+        {
+          "name": "掘金",
+          "url": "https://juejin.cn/post/7725573452879134755"
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "n-4fa7418e3e",
+      "title": "苹果 iPhone 18 标准版曝光；华强北二手 DDR4 内存价格跳水；马斯克称 Grok 5 正在高速进化｜极客早知道",
+      "url": "http://www.geekpark.net/news/376246",
+      "source": "极客公园",
+      "sourceId": "geekpark",
+      "region": "cn",
+      "published": "2027-01-02T00:15:10.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "马斯克开年放话：Grok 5 几乎每天都在进化，通往全球第一 AI 的路已清晰 1 月 1 日，伊隆 &middot; 马斯克（Elon Musk）在 X 平台发布推文，Grok 5 模型开发已进入高速路，几乎每天都在快速改进，并称目前已拥有一条「通往第一的清晰路径」。 昨日，SpaceXSI 今天发布 Grok 5 测试版，定位为面向编程、工程和知识工作的新一代前沿模型，目前已经向部分企业团队开放 API 调用。 SpaceXSI 称，在针对 SpaceX 和特斯拉真实工程",
+      "sources": [
+        {
+          "name": "极客公园",
+          "url": "http://www.geekpark.net/news/376246"
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "n-fa11f8cef8",
+      "title": "Edge AI Daily 早报（1月2日）",
+      "url": "https://www.tmtpost.com/8260236.html",
+      "source": "钛媒体",
+      "sourceId": "tmtpost",
+      "region": "cn",
+      "published": "2027-01-02T00:12:08.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。",
+      "sources": [
+        {
+          "name": "钛媒体",
+          "url": "https://www.tmtpost.com/8260236.html"
+        }
+      ],
+      "score": 2
+    },
     {
       "id": "n-f303734920",
       "title": "AI 辅助攻击 4 个月增 91 倍：网安团队满负荷，超六成从业者称缺人",
@@ -221,6 +431,25 @@
         }
       ],
       "score": 2
+    },
+    {
+      "id": "n-32b68661e5",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T14:33:22.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520632.html"
+        }
+      ],
+      "score": 3
     },
     {
       "id": "n-a1a255f29c",
@@ -375,6 +604,44 @@
       "score": 2
     },
     {
+      "id": "n-24044b4fdb",
+      "title": "把AI训疯的研究，顶会ICLR给全满分",
+      "url": "https://www.qbitai.com/2027/01/520618.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T08:24:00.000Z",
+      "category": "industry",
+      "categoryLabel": "行业应用",
+      "summary": "岁月静好的数据也能训出“降临派”AI。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520618.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-83a6a0ca59",
+      "title": "一家一直盈利的AI Infra企业，竟然把自家推理引擎代码全开源了",
+      "url": "https://www.qbitai.com/2027/01/520603.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T08:22:55.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "16张卡单月抠出10万利润",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520603.html"
+        }
+      ],
+      "score": 3
+    },
+    {
       "id": "n-2d15d89653",
       "title": "还在死磕剪视频？我把它交给了 AI，完整流程都在这",
       "url": "https://www.woshipm.com/ai/6520843.html",
@@ -394,6 +661,63 @@
       "score": 1
     },
     {
+      "id": "n-dcb8a8b31a",
+      "title": "越扒越有！停用Claude后隐私聊天外泄，哈佛教授揪出隐藏追踪器",
+      "url": "https://www.qbitai.com/2027/01/520542.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T07:36:24.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "刚道歉又翻车了……",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520542.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-31a5d262f2",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T07:35:00.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520518.html"
+        }
+      ],
+      "score": 3
+    },
+    {
+      "id": "n-a94fee970a",
+      "title": "开源第一！蚂蚁LLaDA3.0-Live把语音AI卷进全双工，扩散自回归双轨并行",
+      "url": "https://www.qbitai.com/2027/01/520456.html",
+      "source": "量子位",
+      "sourceId": "qbitai",
+      "region": "cn",
+      "published": "2027-01-01T07:31:09.000Z",
+      "category": "model",
+      "categoryLabel": "大模型研发",
+      "summary": "Siri这下怕是真要提前退休了。",
+      "sources": [
+        {
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2027/01/520456.html"
+        }
+      ],
+      "score": 3
+    },
+    {
       "id": "n-2925ea22f0",
       "title": "单卡华为昇腾 910C 跑通世界模型 Matrix-Game 4.0：4 轮优化冲至 47.07 FPS（+22.3% 超 A100）",
       "url": "https://juejin.cn/post/7725351532724682767",
@@ -411,329 +735,6 @@
         }
       ],
       "score": 1
-    },
-    {
-      "id": "n-0353922cc4",
-      "title": "开特斯拉飞跃前车：Grok 5 造出旧金山赛道、1609 公里任你飙，马斯克直呼“要成爆款”",
-      "url": "https://www.ithome.com/1/050/764.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2027-01-01T06:32:41.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 1 月 1 日消息，全球首富埃隆 · 马斯克旗下 SpaceXSI 公司昨日（2026 年 12 月 31 日）以测试版，发布 Grok 5 模型。 在官方演示中， 团队制作了一款浏览器竞速游戏 ，把整座旧金山做成了赛道，马斯克随后评论称： “这是一款很有潜力成为爆款游戏的作品”。 根据官方博文介绍，Grok 5 构建了整座旧金山，路线沿朗伯德街（九曲花街）的连续弯道展开，街上还有缆车。 模型调度了 350 多个 AI 智能体，参考城市蓝图、美国国家海洋和大气管理局",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/764.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-a1b9427c24",
-      "title": "Codex、OpenCode 和 DeepSeek Harness 共用记忆库，怎么验证会话隔离？",
-      "url": "https://juejin.cn/post/7725386304263471130",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2027-01-01T06:20:36.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "用两条虚构记录和本地回环服务，检查三个编程助手之间的授权隔离。分别验证拒绝、单次交付和跨会话读取，再看为什么旧消息可能让一次性授权测试误报。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7725386304263471130"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-2bdde9ca23",
-      "title": "拒绝“偷师”标签：马斯克回应“ Grok 蒸馏 Claude”，转发 AI 实测数据自证",
-      "url": "https://www.ithome.com/1/050/761.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2027-01-01T06:02:44.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 1 月 1 日消息，围绕 SpaceXSI 旗下 Grok 模型是否“蒸馏”Anthropic 的 Claude，马斯克在 X 平台转发了一份第三方模型能力对比分析， 认同 Grok 5 并非由 Claude 蒸馏而来，并配文“完全正确”（Exactly）。 半导体与人工智能研究机构 SemiAnalysis 创始人迪伦 · 帕特尔（Dylan Patel）今天（1 月 1 日）在 X 平台发布推文，表示外界一直有声音称 Grok 5 源自 Anthropic 的模",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/761.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-5fee1d52d1",
-      "title": "从零看懂 RAG：向量库存了什么，又是怎么查的？",
-      "url": "https://juejin.cn/post/7725346378769727515",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2027-01-01T05:32:15.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "Embedding 不是压缩包，向量也不能还原成文字。本文从 GPT-2 的矩阵、一次真实的池化、一行点积和四类索引出发，把 RAG 向量库的「存」与「查」讲到能自己写出来，再补上对比学习、混合检索.",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7725346378769727515"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-4a1e20cc70",
-      "title": "刚调侃完对手“间谍软件”，OpenAI 就被曝偷传本地代码",
-      "url": "https://www.ithome.com/1/050/743.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2027-01-01T05:19:47.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "IT之家 1 月 1 日消息，在调侃 Claude Desktop 为“间谍软件”后， OpenAI 公司就被爆出偷传本地代码行为。 网络安全公司 Mooth 昨日（2026 年 12 月 31 日）发布博文，在测试 macOS 版 ChatGPT Desktop 应用之后，发现存在隐私控制失效的问题。 用户即便关闭了模型训练权限和本地分析功能，应用仍会把本地代码的改动上传到 OpenAI 的分析端点。报告同时强调，测试无法证明这些数据是否被 OpenAI 保留，也无法证明数",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/743.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6e4c64febf",
-      "title": "两年半才发现：Anthropic 承认长期错误向合作方共享聊天标题、位置等用户信息",
-      "url": "https://www.ithome.com/1/050/742.htm",
-      "source": "IT之家",
-      "sourceId": "ithome",
-      "region": "cn",
-      "published": "2027-01-01T05:17:07.000Z",
-      "category": "industry",
-      "categoryLabel": "行业应用",
-      "summary": "IT之家 1 月 1 日消息，Anthropic 今日表示，该企业近期发现错误地向欺诈防控服务提供商 Sift 共享了一系列本无必要提供的用户信息，包括聊天标题、网页地址、位置。 此类错误行为最早可追溯到 2024 年 6 月 ，距今约两年半。 Anthropic 表示其正为所有用户修复这一问题。用户需将 Claude 移动端应用程序更新至 1.260709 或更高版本；对于网页版或 Claude Desktop 用户，则应刷新所有标签页并重启 Claude Desktop。",
-      "sources": [
-        {
-          "name": "IT之家",
-          "url": "https://www.ithome.com/1/050/742.htm"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-927842f145",
-      "title": "关了训练和 analytics，ChatGPT 桌面端还是把 .env 传回了 OpenAI：3 步自查",
-      "url": "https://juejin.cn/post/7725355185447813147",
-      "source": "掘金",
-      "sourceId": "juejin",
-      "region": "cn",
-      "published": "2027-01-01T04:52:28.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "ChatGPT 桌面端在训练和 analytics 都关着时，仍把本地 Git diff 每轮最多 1 MiB 发给 OpenAI。12-31 已下线：3 步自查和该做的 4 件事。",
-      "sources": [
-        {
-          "name": "掘金",
-          "url": "https://juejin.cn/post/7725355185447813147"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-23a0444bde",
-      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
-      "url": "https://www.tmtpost.com/8259885.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2027-01-01T02:34:06.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "22万卡狂飙11天，更大的还在路上。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8259885.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6953e2ea1e",
-      "title": "三个办公 AI 的免费额度一对比还是workbuddy靠谱",
-      "url": "https://www.woshipm.com/ai/6520710.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2027-01-01T02:20:11.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "办公AI免费额度哪家强？数字大不代表耐用。WorkBuddy、豆包、千问三家免费版对比，同样签到领额度，实际使用体验天差地别。本文拆解积分计价规则与模型倍率，揭示“一分钱一分货”的真相，帮你找到最划算的白嫖姿势。 最近同时用了几个办公AI，最终发现workbuddy在AI办公中能领先是真有原因的，就说免费版，给的额度只有workbuddy是最高的。 同样签到送积分额度，WorkBuddy 账上 3500 积分，豆包工作 8800 额度。数字上豆包是 WorkBuddy 的 2",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6520710.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-7506778f63",
-      "title": "货拉拉MOSS-基于Harness在数据开发AI Agent的落地实践",
-      "url": "https://www.woshipm.com/ai/6520731.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2027-01-01T01:44:20.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "从 SQL 生成到可信交付：AI 自主完成率 98+% 背后，是一套「证据即交付」的数据开发框架 摘要 本文以大数据数据开发领域AI Agent产品 MOSS 为背景，介绍其背后的 Harness 工程在数据开发领域的落地实践。Harness 面向数据开发全场景，保证数据开发端到端可信交付的交付框架：把分散在多个系统里的动作，收敛为「项目—任务」两级交付模型；所有阶段产物由脚本产出并保留证据链，所有生产写操作经过「注册 → 预检 → 闸门」三道前置校验。 按上线实测对比传统基",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6520731.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-b6074c39f9",
-      "title": "产品经理做到超低消耗Token的AI原生出海合规知识库？",
-      "url": "https://www.woshipm.com/ai/6520662.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2027-01-01T01:17:03.000Z",
-      "category": "agent",
-      "categoryLabel": "智能体应用",
-      "summary": "面对出海合规的高频政策变动与高昂Token成本，作者弃用重型框架，用Python标准库自研Publisher Copilot，将成本压至日均不足5分钱。本文从6个Sub-Agent拆分、沙箱双闸门质检到飞书卡片交互，完整拆解一套低耗、高可用的AI原生知识库落地路径。 上个月和做出海项目的朋友做项目复盘的时候，我在想当前量少，Token消耗不是最关注的，但是后续业务量增大，那么成本是一个大问题，那么如何用最少的Token消耗来做性价比最高AI原生知识库呢？ 我本来是做 B 端体",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6520662.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-2233dc4e23",
-      "title": "Edge AI Daily 早报（1月1日）",
-      "url": "https://www.tmtpost.com/8259821.html",
-      "source": "钛媒体",
-      "sourceId": "tmtpost",
-      "region": "cn",
-      "published": "2027-01-01T01:12:00.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。",
-      "sources": [
-        {
-          "name": "钛媒体",
-          "url": "https://www.tmtpost.com/8259821.html"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-a63d37a4ba",
-      "title": "AI的转折之年：资本重估、入口重构与人的价值",
-      "url": "https://www.woshipm.com/ai/6520399.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2027-01-01T01:01:53.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "2026年末回望AI，技术浪漫主义正在退潮。Anthropic万亿美元上市、英伟达变身“算力央行”、大厂集体收缩入口，资本、组织与商业模式的全面校准已经开始。本文从资本定价、变现悖论、入口之争等十大维度，拆解AI产业从信仰走向现实的关键转折。 站在2026年年末回望AI发展，如果还在重复“Agent元年”“开源追平闭源”“多模态爆发”，多少有些拿上半年的发布会PPT解释下半年的真实世界。 真正值得放在一起审视的，是岁末几件看似互不相干的事：Anthropic以万亿美元级估值登",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/ai/6520399.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-6c596c4924",
-      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
-      "url": "http://www.geekpark.net/news/376244",
-      "source": "极客公园",
-      "sourceId": "geekpark",
-      "region": "cn",
-      "published": "2027-01-01T00:44:12.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试版页面，点击「Request beta」，并用 Grok 账号登录提交申请。在 iPhone 上订阅 Ultra 的用户，通过网页注册可以每月节省近 60 美元",
-      "sources": [
-        {
-          "name": "极客公园",
-          "url": "http://www.geekpark.net/news/376244"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-1b5804a3e7",
-      "title": "回顾半年AI实践，重新思考AI时代的知行合一",
-      "url": "https://www.woshipm.com/zhichang/6517970.html",
-      "source": "人人都是产品经理",
-      "sourceId": "woshipm",
-      "region": "cn",
-      "published": "2027-01-01T00:14:31.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "从“知道”到“做到”，中间隔着什么？本文作者通过三个AI使用中的真实经历，揭示了认知与行动之间的鸿沟。当技术能力早已具备，为何方案迟迟不落地？当交互方式改变，为何曾经的好习惯会退化？本文不仅反思了知行合一的本质，更提炼出一套指导自我实践的模型，值得每一位AI重度使用者深思。 以为自己学会了，其实只是知道了 借助 AI 使用中的三个真实经历，我重新思考了什么是知行合一，并尝试提炼出一套指导自己的模型。 一、一个容易被忽略的错觉 我发现，人很容易产生一种错觉： 把“我知道”当成“",
-      "sources": [
-        {
-          "name": "人人都是产品经理",
-          "url": "https://www.woshipm.com/zhichang/6517970.html"
-        }
-      ],
-      "score": 1
-    },
-    {
-      "id": "n-0c0aef9f4e",
-      "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
-      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T22:53:46.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
-    },
-    {
-      "id": "n-6913901bb7",
-      "title": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
-      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article",
-      "source": "InfoQ中国",
-      "sourceId": "infoq",
-      "region": "cn",
-      "published": "2026-12-31T19:18:43.000Z",
-      "category": "model",
-      "categoryLabel": "大模型研发",
-      "summary": "",
-      "sources": [
-        {
-          "name": "InfoQ中国",
-          "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X?utm_source=rss&utm_medium=article"
-        }
-      ],
-      "score": 2
     },
     {
       "id": "n-d77a9dcd6b",
